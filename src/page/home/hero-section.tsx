@@ -74,11 +74,11 @@ export default function HeroSection() {
 
         <div ref={ctaRef} className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href={`tel:${companyInfo.phone}`}
+            href="#contact"
             className="flex items-center justify-center gap-2 bg-orange-500 hover:bg-orange-600 text-white font-bold px-8 py-4 text-base transition-all duration-200 hover:scale-105"
           >
             <Phone size={18} />
-            {companyInfo.phone} 바로 전화
+            3초만에 견적문의
           </a>
           <a
             href="#contact"

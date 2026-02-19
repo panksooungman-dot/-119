@@ -54,11 +54,11 @@ export default function CtaBanner() {
         </p>
         <div className="cta-anim flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href={`tel:${companyInfo.phone}`}
+            href="#contact"
             className="inline-flex items-center justify-center gap-2 bg-white text-orange-600 font-black px-8 py-4 text-base hover:bg-orange-50 transition-colors"
           >
             <Phone size={18} />
-            {companyInfo.phone}
+            3초만에 견적문의
           </a>
           <a
             href="#contact"
