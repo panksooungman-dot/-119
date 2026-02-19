@@ -110,9 +110,8 @@ const faqs = [
 ]
 
 function FaqItem({ q, a }: { q: string; a: string }) {
-  const ref = useRef<HTMLDetailsElement>(null)
   return (
-    <details ref={ref} className="group border-b border-gray-100 last:border-0">
+    <details className="group border-b border-gray-100 last:border-0">
       <summary className="flex items-center justify-between py-4 cursor-pointer list-none">
         <span className="text-sm font-bold text-gray-900 pr-4">{q}</span>
         <ChevronDown size={16} className="text-orange-500 flex-shrink-0 group-open:rotate-180 transition-transform duration-200" />
