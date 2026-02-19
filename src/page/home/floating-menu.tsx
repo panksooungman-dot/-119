@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from 'react'
 import { gsap } from 'gsap'
-import { Phone, FileText, Hammer, ChevronLeft, ChevronRight } from 'lucide-react'
+import { Phone, FileText, Hammer, ChevronLeft, ChevronRight, CircleDollarSign } from 'lucide-react'
 import { companyInfo } from '@/state/company'
 
 const menuItems = [
@@ -29,6 +29,15 @@ const menuItems = [
     label: '시공사례',
     icon: Hammer,
     href: '#portfolio',
+    highlight: false,
+    color: 'bg-white hover:bg-gray-50',
+    textColor: 'text-gray-800',
+  },
+  {
+    id: 'closure',
+    label: '폐업지원금',
+    icon: CircleDollarSign,
+    href: '#contact',
     highlight: false,
     color: 'bg-white hover:bg-gray-50',
     textColor: 'text-gray-800',
@@ -86,7 +95,7 @@ export default function FloatingMenu() {
       {/* Toggle button */}
       <button
         onClick={() => setExpanded((v) => !v)}
-        className="w-7 h-20 bg-gray-800 hover:bg-gray-700 text-white flex items-center justify-center transition-colors shadow-lg flex-shrink-0"
+        className="w-7 h-28 bg-gray-800 hover:bg-gray-700 text-white flex items-center justify-center transition-colors shadow-lg flex-shrink-0"
         aria-label={expanded ? '메뉴 닫기' : '메뉴 열기'}
       >
         {expanded ? <ChevronRight size={14} /> : <ChevronLeft size={14} />}
