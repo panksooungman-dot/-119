@@ -55,7 +55,8 @@ const createDevDb = () => {
           withRetry((d1) => {
             let stmt = d1.prepare(query);
             if (boundValues.length > 0) stmt = stmt.bind(...boundValues);
-            return (stmt as any)[method](...args);
+            // eslint-disable-next-line @typescript-eslint/no-explicit-any
+            return (stmt as any)[method as string](...args) as Promise<unknown>;
           });
       },
     });
@@ -66,7 +67,8 @@ const createDevDb = () => {
         return (query: string) => createStmtProxy(query);
       }
       return (...args: unknown[]) =>
-        withRetry((d1) => (d1 as any)[prop](...args));
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
+        withRetry((d1) => (d1 as any)[prop](...args) as Promise<unknown>);
     },
   });
 

@@ -8,6 +8,6 @@ export default defineConfig({
   dbCredentials: {
     accountId: process.env.CLOUDFLARE_ACCOUNT_ID!,
     token: process.env.CLOUDFLARE_API_TOKEN!,
-    databaseId: "{{DATABASE_ID}}"
+    databaseId: "2ee89971-65c8-42ff-ab71-17e6d6856c1a"
   },
 });

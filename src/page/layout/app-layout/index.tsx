@@ -49,13 +49,21 @@ function Header() {
           ))}
         </nav>
 
-        <Link
-          href="/application"
-          className="hidden md:flex items-center gap-2 bg-orange-500 text-white px-4 py-2 text-sm font-bold hover:bg-orange-600 transition-colors"
-        >
-          <Phone size={15} />
-          3초만에 견적문의
-        </Link>
+        <div className="hidden md:flex items-center gap-2">
+          <Link
+            href="/admin"
+            className={`text-xs font-bold px-3 py-2 transition-colors hover:opacity-70 ${scrolled ? 'text-gray-500' : 'text-white/70'}`}
+          >
+            관리자
+          </Link>
+          <Link
+            href="/application"
+            className="flex items-center gap-2 bg-orange-500 text-white px-4 py-2 text-sm font-bold hover:bg-orange-600 transition-colors"
+          >
+            <Phone size={15} />
+            3초만에 견적문의
+          </Link>
+        </div>
 
         {/* Mobile menu button */}
         <button

@@ -18,6 +18,7 @@ import {
   MessageCircle,
 } from 'lucide-react'
 import { companyInfo, stats } from '@/state/company'
+import { useInquiry } from '@/state/inquiry'
 
 const serviceTypes = [
   { id: 'full', label: '건물 완전 철거', icon: Building2, desc: '건물 전체 해체 및 철거' },
@@ -41,6 +42,7 @@ const reviews = [
 ]
 
 export default function ApplicationPage() {
+  const createInquiry = useInquiry((s) => s.actions.create)
   const [step, setStep] = useState(1)
   const [serviceType, setServiceType] = useState('')
   const [name, setName] = useState('')
@@ -72,8 +74,9 @@ export default function ApplicationPage() {
     }
   }, [step])
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
+    await createInquiry({ serviceType, name, phone, address, detail })
     setSubmitted(true)
     gsap.fromTo(
       '.success-anim',
