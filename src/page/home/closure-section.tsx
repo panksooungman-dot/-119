@@ -85,13 +85,18 @@ export default function ClosureSection() {
         <div className="grid md:grid-cols-2 gap-8 mb-14">
 
           {/* Image */}
-          <div className="closure-anim relative overflow-hidden rounded-2xl bg-[#111111] flex items-center justify-center">
+          <div className="closure-anim relative overflow-hidden rounded-2xl">
             <img
-              src="/closure-fund-hero.webp"
-              alt="폐업지원금 600만원"
-              className="w-full h-80 object-contain object-bottom"
+              src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80"
+              alt="폐업 상가"
+              className="w-full h-80 object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/60 via-transparent to-transparent rounded-2xl pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-t from-gray-900/80 via-gray-900/30 to-transparent rounded-2xl" />
+            <div className="absolute bottom-6 left-6 right-6 text-white">
+              <p className="text-xs font-bold text-orange-400 mb-1">지원 안내</p>
+              <p className="text-lg font-black">폐업지원금 최대 600만원</p>
+              <p className="text-sm text-gray-300 mt-1">정부 희망리턴패키지 신청 대행</p>
+            </div>
           </div>
 
           {/* Benefits */}
