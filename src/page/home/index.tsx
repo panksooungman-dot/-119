@@ -8,10 +8,12 @@ import ProcessSection from './process-section'
 import CtaBanner from './cta-banner'
 import AboutSection from './about-section'
 import ContactSection from './contact-section'
+import FloatingMenu from './floating-menu'
 
 export default function HomePage() {
   return (
     <>
+      <FloatingMenu />
       <HeroSection />
       <StatsSection />
       <ServicesSection />
