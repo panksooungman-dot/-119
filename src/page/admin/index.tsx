@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useEffect, useCallback } from 'react'
+import Link from 'next/link'
 import { adminLogout, changeAdminPassword } from '@/app/(admin)/admin/login/actions'
 
 import { useInquiry } from '@/state/inquiry'
@@ -18,6 +19,7 @@ import {
   LogOut,
   KeyRound,
   X,
+  Home,
 } from 'lucide-react'
 
 const STATUS_LABEL: Record<InquiryStatus, string> = {
@@ -124,6 +126,13 @@ export default function AdminPage({ initialInquiries }: { initialInquiries: Inqu
           </div>
         </div>
         <div className="flex items-center gap-4">
+          <Link
+            href="/"
+            className="flex items-center gap-2 text-xs text-gray-400 hover:text-white transition-colors"
+          >
+            <Home size={14} />
+            홈으로
+          </Link>
           <button
             onClick={refresh}
             disabled={isLoading}
