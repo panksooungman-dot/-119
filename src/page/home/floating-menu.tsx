@@ -3,7 +3,6 @@
 import { useState, useEffect, useRef } from 'react'
 import { gsap } from 'gsap'
 import { Phone, FileText, Hammer, CircleDollarSign } from 'lucide-react'
-import { companyInfo } from '@/state/company'
 
 const menuItems = [
   {
@@ -17,7 +16,7 @@ const menuItems = [
     id: 'phone',
     label: '전화문의',
     icon: Phone,
-    href: `tel:${companyInfo.phone}`,
+    href: '#contact',
     highlight: false,
   },
   {
@@ -92,13 +91,6 @@ export default function FloatingMenu() {
         )
       })}
 
-      {/* Phone number pill */}
-      <a
-        href={`tel:${companyInfo.phone}`}
-        className="float-btn bg-gray-900 hover:bg-gray-800 text-white rounded-full px-3 py-2 shadow-lg text-center transition-all duration-200 hover:scale-105 opacity-0 translate-x-16"
-      >
-        <p className="text-[9px] font-black leading-tight whitespace-nowrap">{companyInfo.phone}</p>
-      </a>
     </div>
   )
 }
