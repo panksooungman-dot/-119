@@ -139,10 +139,10 @@ export default function ClosureSection() {
         {/* CTA */}
         <div className="closure-anim mt-8 text-center">
           <a
-            href="#contact"
+            href="/closure-fund"
             className="inline-flex items-center gap-2 bg-orange-500 hover:bg-orange-600 text-white font-black px-10 py-4 rounded-full text-base transition-all duration-200 hover:scale-105 shadow-lg shadow-orange-200"
           >
-            폐업 지원 무료 상담 신청 <ArrowRight size={16} />
+            폐업지원금 자세히 보기 <ArrowRight size={16} />
           </a>
           <p className="text-gray-400 text-xs mt-3">상담 후 지원 가능한 금액을 안내해드립니다</p>
         </div>

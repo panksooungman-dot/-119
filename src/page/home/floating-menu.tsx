@@ -30,7 +30,7 @@ const menuItems = [
     id: 'closure',
     label: '폐업지원금',
     icon: CircleDollarSign,
-    href: '#closure',
+    href: '/closure-fund',
     highlight: false,
   },
 ]
