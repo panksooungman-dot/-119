@@ -9,6 +9,7 @@ import CtaBanner from './cta-banner'
 import AboutSection from './about-section'
 import ContactSection from './contact-section'
 import FloatingMenu from './floating-menu'
+import ClosureSection from './closure-section'
 
 export default function HomePage() {
   return (
@@ -19,6 +20,7 @@ export default function HomePage() {
       <ServicesSection />
       <PortfolioSection />
       <ProcessSection />
+      <ClosureSection />
       <CtaBanner />
       <AboutSection />
       <ContactSection />
