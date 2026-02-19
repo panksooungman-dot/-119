@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useEffect, useCallback } from 'react'
-import { adminLogout } from '@/app/(admin)/admin/login/actions'
+import { adminLogout, changeAdminPassword } from '@/app/(admin)/admin/login/actions'
 
 import { useInquiry } from '@/state/inquiry'
 import type { InquirySimple, InquiryStatus } from '@/state/inquiry'
@@ -16,6 +16,8 @@ import {
   AlertCircle,
   Building2,
   LogOut,
+  KeyRound,
+  X,
 } from 'lucide-react'
 
 const STATUS_LABEL: Record<InquiryStatus, string> = {
@@ -53,6 +55,11 @@ export default function AdminPage({ initialInquiries }: { initialInquiries: Inqu
   const inquiries = stateInquiries.length > 0 ? stateInquiries : initialInquiries
   const [filter, setFilter] = useState<InquiryStatus | 'all'>('all')
   const [selected, setSelected] = useState<InquirySimple | null>(null)
+  const [showPwModal, setShowPwModal] = useState(false)
+  const [pwForm, setPwForm] = useState({ current: '', next: '', confirm: '' })
+  const [pwError, setPwError] = useState('')
+  const [pwSuccess, setPwSuccess] = useState(false)
+  const [pwLoading, setPwLoading] = useState(false)
 
   const refresh = useCallback(async () => {
     await actions.load()
@@ -66,6 +73,28 @@ export default function AdminPage({ initialInquiries }: { initialInquiries: Inqu
   const handleStatusChange = async (id: number, status: InquiryStatus) => {
     await actions.updateStatus(id, status)
     if (selected?.id === id) setSelected((prev) => prev ? { ...prev, status } : null)
+  }
+
+  const handlePasswordChange = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault()
+    setPwLoading(true)
+    setPwError('')
+    const formData = new FormData()
+    formData.set('current', pwForm.current)
+    formData.set('next', pwForm.next)
+    formData.set('confirm', pwForm.confirm)
+    const result = await changeAdminPassword(formData)
+    setPwLoading(false)
+    if (result?.error) {
+      setPwError(result.error)
+    } else {
+      setPwSuccess(true)
+      setPwForm({ current: '', next: '', confirm: '' })
+      setTimeout(() => {
+        setShowPwModal(false)
+        setPwSuccess(false)
+      }, 1500)
+    }
   }
 
   const handleDelete = async (id: number) => {
@@ -102,6 +131,13 @@ export default function AdminPage({ initialInquiries }: { initialInquiries: Inqu
           >
             <RefreshCw size={14} className={isLoading ? 'animate-spin' : ''} />
             새로고침
+          </button>
+          <button
+            onClick={() => { setShowPwModal(true); setPwError(''); setPwSuccess(false) }}
+            className="flex items-center gap-2 text-xs text-gray-400 hover:text-white transition-colors"
+          >
+            <KeyRound size={14} />
+            비밀번호 변경
           </button>
           <form action={adminLogout}>
             <button
@@ -265,6 +301,76 @@ export default function AdminPage({ initialInquiries }: { initialInquiries: Inqu
           </div>
         </div>
       </div>
+      {/* 비밀번호 변경 모달 */}
+      {showPwModal && (
+        <div className="fixed inset-0 bg-black/60 flex items-center justify-center z-50 px-4">
+          <div className="bg-white rounded-3xl p-8 w-full max-w-sm shadow-2xl">
+            <div className="flex items-center justify-between mb-6">
+              <h2 className="text-base font-black text-gray-900 flex items-center gap-2">
+                <KeyRound size={16} className="text-orange-500" />
+                비밀번호 변경
+              </h2>
+              <button
+                onClick={() => setShowPwModal(false)}
+                className="text-gray-400 hover:text-gray-600 transition-colors"
+              >
+                <X size={18} />
+              </button>
+            </div>
+
+            {pwSuccess ? (
+              <div className="text-center py-6">
+                <CheckCircle2 size={40} className="text-green-500 mx-auto mb-3" />
+                <p className="text-sm font-bold text-gray-800">비밀번호가 변경되었습니다</p>
+              </div>
+            ) : (
+              <form onSubmit={handlePasswordChange} className="space-y-4">
+                <div>
+                  <label className="block text-xs font-bold text-gray-500 mb-1">현재 비밀번호</label>
+                  <input
+                    type="password"
+                    required
+                    value={pwForm.current}
+                    onChange={(e) => setPwForm((f) => ({ ...f, current: e.target.value }))}
+                    className="w-full border-2 border-gray-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-orange-500 transition-colors"
+                  />
+                </div>
+                <div>
+                  <label className="block text-xs font-bold text-gray-500 mb-1">새 비밀번호</label>
+                  <input
+                    type="password"
+                    required
+                    value={pwForm.next}
+                    onChange={(e) => setPwForm((f) => ({ ...f, next: e.target.value }))}
+                    placeholder="6자 이상"
+                    className="w-full border-2 border-gray-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-orange-500 transition-colors placeholder:text-gray-300"
+                  />
+                </div>
+                <div>
+                  <label className="block text-xs font-bold text-gray-500 mb-1">새 비밀번호 확인</label>
+                  <input
+                    type="password"
+                    required
+                    value={pwForm.confirm}
+                    onChange={(e) => setPwForm((f) => ({ ...f, confirm: e.target.value }))}
+                    className="w-full border-2 border-gray-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-orange-500 transition-colors"
+                  />
+                </div>
+                {pwError && (
+                  <p className="text-red-500 text-xs font-bold text-center">{pwError}</p>
+                )}
+                <button
+                  type="submit"
+                  disabled={pwLoading}
+                  className="w-full bg-orange-500 hover:bg-orange-600 disabled:bg-gray-300 text-white font-bold py-3 rounded-xl text-sm transition-all"
+                >
+                  {pwLoading ? '변경 중...' : '변경하기'}
+                </button>
+              </form>
+            )}
+          </div>
+        </div>
+      )}
     </div>
   )
 }
