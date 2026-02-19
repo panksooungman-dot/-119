@@ -50,11 +50,11 @@ function Header() {
         </nav>
 
         <a
-          href={`tel:${companyInfo.phone}`}
+          href="#contact"
           className="hidden md:flex items-center gap-2 bg-orange-500 text-white px-4 py-2 text-sm font-bold hover:bg-orange-600 transition-colors"
         >
           <Phone size={15} />
-          {companyInfo.phone}
+          3초만에 견적문의
         </a>
 
         {/* Mobile menu button */}
@@ -80,11 +80,11 @@ function Header() {
             </a>
           ))}
           <a
-            href={`tel:${companyInfo.phone}`}
+            href="#contact"
             className="flex items-center gap-2 px-6 py-4 text-orange-500 font-bold text-sm"
           >
             <Phone size={15} />
-            {companyInfo.phone}
+            3초만에 견적문의
           </a>
         </div>
       )}
