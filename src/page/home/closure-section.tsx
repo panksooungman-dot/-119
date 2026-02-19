@@ -87,7 +87,7 @@ export default function ClosureSection() {
           {/* Image */}
           <div className="closure-anim relative overflow-hidden rounded-2xl">
             <img
-              src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80"
+              src="https://images.unsplash.com/photo-1528698827591-e19ccd7bc23d?w=800&q=80"
               alt="폐업 지원금"
               className="w-full h-80 object-cover"
             />
