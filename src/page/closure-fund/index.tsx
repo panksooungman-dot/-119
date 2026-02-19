@@ -160,7 +160,7 @@ export default function ClosureFundPage() {
           className="absolute inset-0 w-full h-full object-cover"
         />
         {/* 어두운 오버레이 */}
-        <div className="absolute inset-0 bg-gray-950/50" />
+        <div className="absolute inset-0 bg-gray-950/30" />
         {/* 노란 광원 */}
         <div className="absolute inset-0 pointer-events-none">
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[400px] bg-yellow-400/10 rounded-full blur-3xl" />
