@@ -1,10 +1,13 @@
 'use client'
 
 import { useState } from 'react'
+import Link from 'next/link'
+import { useRouter } from 'next/navigation'
 import { adminLogin } from '@/app/(admin)/admin/login/actions'
-import { Lock, Building2 } from 'lucide-react'
+import { Lock, Building2, ArrowLeft, Home } from 'lucide-react'
 
 export default function AdminLoginPage() {
+  const router = useRouter()
   const [error, setError] = useState('')
   const [loading, setLoading] = useState(false)
 
@@ -22,6 +25,23 @@ export default function AdminLoginPage() {
 
   return (
     <div className="min-h-screen bg-gray-950 flex items-center justify-center px-4">
+      {/* 상단 뒤로가기 / 홈으로 */}
+      <div className="fixed top-0 left-0 right-0 flex items-center justify-between px-6 py-4">
+        <button
+          onClick={() => router.back()}
+          className="flex items-center gap-2 text-sm text-white bg-white/10 hover:bg-white/20 px-4 py-2 rounded-full font-bold transition-colors"
+        >
+          <ArrowLeft size={15} />
+          뒤로가기
+        </button>
+        <Link
+          href="/"
+          className="flex items-center gap-2 text-sm text-white bg-white/10 hover:bg-white/20 px-4 py-2 rounded-full font-bold transition-colors"
+        >
+          <Home size={15} />
+          홈으로
+        </Link>
+      </div>
       <div className="w-full max-w-sm">
         <div className="text-center mb-8">
           <div className="w-14 h-14 bg-orange-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
