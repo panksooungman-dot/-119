@@ -152,44 +152,57 @@ export default function ClosureFundPage() {
     <div className="pt-16">
 
       {/* Hero */}
-      <section className="relative overflow-hidden bg-[#111111]">
-        {/* 배경 광원 효과 */}
+      <section className="relative min-h-[85vh] flex items-center overflow-hidden">
+        {/* 배경 이미지 — 폐업 상가 */}
+        <img
+          src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1600&q=85"
+          alt="폐업 상가"
+          className="absolute inset-0 w-full h-full object-cover"
+        />
+        {/* 어두운 오버레이 */}
+        <div className="absolute inset-0 bg-gray-950/75" />
+        {/* 노란 광원 */}
         <div className="absolute inset-0 pointer-events-none">
-          <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-yellow-400/10 rounded-full blur-3xl" />
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[400px] bg-yellow-400/10 rounded-full blur-3xl" />
         </div>
 
-        <div ref={heroRef} className="relative z-10 max-w-2xl mx-auto px-6 pt-24 pb-0 text-center text-white">
-          <p className="hero-anim text-3xl md:text-4xl font-black text-white mb-1">2026년</p>
-          <h1 className="hero-anim text-5xl md:text-7xl font-black text-yellow-400 mb-8 leading-tight"
-            style={{ textShadow: '0 0 40px rgba(250,204,21,0.4)' }}>
+        <div ref={heroRef} className="relative z-10 w-full max-w-3xl mx-auto px-6 py-32 text-center text-white">
+          <div className="hero-anim inline-flex items-center gap-2 bg-yellow-400/20 border border-yellow-400/40 rounded-full px-4 py-1.5 mb-6">
+            <span className="text-yellow-400 text-xs font-bold tracking-widest uppercase">2026년 최신 정보</span>
+          </div>
+
+          <p className="hero-anim text-2xl md:text-3xl font-black text-white mb-2">2026년</p>
+          <h1
+            className="hero-anim text-5xl md:text-7xl font-black text-yellow-400 mb-8 leading-tight"
+            style={{ textShadow: '0 0 60px rgba(250,204,21,0.5)' }}
+          >
             폐업지원금
           </h1>
 
-          <p className="hero-anim text-lg md:text-xl font-bold text-white mb-2 leading-relaxed">
+          <p className="hero-anim text-xl md:text-2xl font-bold text-white mb-3 leading-relaxed">
             경기금속.철거로{' '}
-            <span className="bg-yellow-400 text-gray-900 px-2 py-0.5 rounded">600만원 지원</span>
+            <span className="bg-yellow-400 text-gray-900 px-3 py-0.5 rounded-lg">600만원 지원</span>
             받고
           </p>
-          <p className="hero-anim text-lg md:text-xl font-bold text-white mb-10">
+          <p className="hero-anim text-xl md:text-2xl font-bold text-white mb-12">
             <span className="text-yellow-400">무료로</span> 폐업하세요!
           </p>
 
-          <div className="hero-anim flex flex-col sm:flex-row gap-4 justify-center mb-12">
+          <div className="hero-anim flex flex-col sm:flex-row gap-4 justify-center">
             <a
               href="#contact-section"
-              className="inline-flex items-center justify-center gap-2 bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-black px-8 py-4 rounded-full text-base transition-all hover:scale-105 shadow-lg shadow-yellow-400/30"
+              className="inline-flex items-center justify-center gap-2 bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-black px-10 py-4 rounded-full text-base transition-all hover:scale-105 shadow-2xl shadow-yellow-400/30"
             >
               무료 상담 신청 <ArrowRight size={16} />
             </a>
             <a
               href={`tel:${companyInfo.phone}`}
-              className="inline-flex items-center justify-center gap-2 border-2 border-white/30 text-white hover:border-yellow-400 hover:text-yellow-400 font-bold px-8 py-4 rounded-full text-base transition-all"
+              className="inline-flex items-center justify-center gap-2 border-2 border-white/40 text-white hover:border-yellow-400 hover:text-yellow-400 font-bold px-10 py-4 rounded-full text-base transition-all"
             >
               <Phone size={16} /> {companyInfo.phone}
             </a>
           </div>
         </div>
-
       </section>
 
       {/* Problems */}
