@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useCallback } from 'react'
 import Link from 'next/link'
+import { useRouter } from 'next/navigation'
 import { adminLogout, changeAdminPassword } from '@/app/(admin)/admin/login/actions'
 
 import { useInquiry } from '@/state/inquiry'
@@ -20,6 +21,7 @@ import {
   KeyRound,
   X,
   Home,
+  ArrowLeft,
 } from 'lucide-react'
 
 const STATUS_LABEL: Record<InquiryStatus, string> = {
@@ -49,6 +51,7 @@ function formatDate(iso: string) {
 }
 
 export default function AdminPage({ initialInquiries }: { initialInquiries: InquirySimple[] }) {
+  const router = useRouter()
   const { inquiries: stateInquiries, isLoading, actions } = useInquiry((s) => ({
     inquiries: s.inquiries,
     isLoading: s.isLoading,
@@ -126,6 +129,13 @@ export default function AdminPage({ initialInquiries }: { initialInquiries: Inqu
           </div>
         </div>
         <div className="flex items-center gap-4">
+          <button
+            onClick={() => router.back()}
+            className="flex items-center gap-2 text-xs text-gray-400 hover:text-white transition-colors"
+          >
+            <ArrowLeft size={14} />
+            뒤로가기
+          </button>
           <Link
             href="/"
             className="flex items-center gap-2 text-xs text-gray-400 hover:text-white transition-colors"
