@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useRef, useEffect } from 'react'
+import { useRouter } from 'next/navigation'
 import { gsap } from 'gsap'
 import Link from 'next/link'
 import {
@@ -16,6 +17,7 @@ import {
   Star,
   ArrowLeft,
   MessageCircle,
+  Home,
 } from 'lucide-react'
 import { companyInfo, stats } from '@/state/company'
 import { useInquiry } from '@/state/inquiry'
@@ -42,6 +44,7 @@ const reviews = [
 ]
 
 export default function ApplicationPage() {
+  const router = useRouter()
   const createInquiry = useInquiry((s) => s.actions.create)
   const [step, setStep] = useState(1)
   const [serviceType, setServiceType] = useState('')
@@ -88,13 +91,30 @@ export default function ApplicationPage() {
   return (
     <div className="min-h-screen bg-gray-50">
 
+      {/* Top Nav */}
+      <div className="fixed top-0 left-0 right-0 z-50 bg-gray-900/95 backdrop-blur-sm border-b border-white/10">
+        <div className="max-w-3xl mx-auto px-4 h-14 flex items-center justify-between">
+          <button
+            onClick={() => router.back()}
+            className="flex items-center gap-2 text-gray-400 hover:text-white text-sm transition-colors font-bold"
+          >
+            <ArrowLeft size={16} />
+            뒤로가기
+          </button>
+          <Link
+            href="/"
+            className="flex items-center gap-2 text-gray-400 hover:text-white text-sm transition-colors font-bold"
+          >
+            <Home size={16} />
+            홈으로
+          </Link>
+        </div>
+      </div>
+
       {/* Hero */}
       <section className="bg-gray-900 pt-24 pb-16 px-6 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-orange-600/20 to-transparent" />
         <div className="max-w-3xl mx-auto text-center relative" ref={heroRef}>
-          <Link href="/" className="hero-anim inline-flex items-center gap-2 text-gray-400 hover:text-white text-sm mb-6 transition-colors">
-            <ArrowLeft size={14} /> 홈으로 돌아가기
-          </Link>
           <p className="hero-anim text-orange-400 text-sm font-bold tracking-widest uppercase mb-3">무료 견적 신청</p>
           <h1 className="hero-anim text-3xl md:text-5xl font-black text-white mb-4 leading-tight">
             3초만에 견적문의<br />
