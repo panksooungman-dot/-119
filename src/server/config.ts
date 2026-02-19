@@ -12,8 +12,5 @@ import "server-only";
  */
 
 export const config = {
-  // Add your sensitive environment variables here
-  // Example:
-  // OPENAI_API_KEY: "sk-xxx...",
-  // DATABASE_SECRET: "xxx...",
+  ADMIN_PASSWORD: "gyeonggi1587!",
 } as const;

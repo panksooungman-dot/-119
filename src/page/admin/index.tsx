@@ -1,9 +1,7 @@
 'use client'
 
 import { useState, useEffect, useCallback } from 'react'
-
-
-
+import { adminLogout } from '@/app/(admin)/admin/login/actions'
 
 import { useInquiry } from '@/state/inquiry'
 import type { InquirySimple, InquiryStatus } from '@/state/inquiry'
@@ -17,6 +15,7 @@ import {
   Clock,
   AlertCircle,
   Building2,
+  LogOut,
 } from 'lucide-react'
 
 const STATUS_LABEL: Record<InquiryStatus, string> = {
@@ -95,14 +94,25 @@ export default function AdminPage({ initialInquiries }: { initialInquiries: Inqu
             <p className="text-xs text-gray-400">문의 관리 대시보드</p>
           </div>
         </div>
-        <button
-          onClick={refresh}
-          disabled={isLoading}
-          className="flex items-center gap-2 text-xs text-gray-400 hover:text-white transition-colors"
-        >
-          <RefreshCw size={14} className={isLoading ? 'animate-spin' : ''} />
-          새로고침
-        </button>
+        <div className="flex items-center gap-4">
+          <button
+            onClick={refresh}
+            disabled={isLoading}
+            className="flex items-center gap-2 text-xs text-gray-400 hover:text-white transition-colors"
+          >
+            <RefreshCw size={14} className={isLoading ? 'animate-spin' : ''} />
+            새로고침
+          </button>
+          <form action={adminLogout}>
+            <button
+              type="submit"
+              className="flex items-center gap-2 text-xs text-gray-400 hover:text-red-400 transition-colors"
+            >
+              <LogOut size={14} />
+              로그아웃
+            </button>
+          </form>
+        </div>
       </header>
 
       <div className="max-w-6xl mx-auto px-4 py-6">

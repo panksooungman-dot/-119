@@ -31,7 +31,18 @@ import type { NextRequest } from "next/server";
 // ============================================================
 
 export function middleware(request: NextRequest) {
-  // 여기에 리다이렉트/인증 로직 작성
+  const { pathname } = request.nextUrl
+
+  // 관리자 경로 보호
+  if (pathname.startsWith('/admin')) {
+    // 로그인 페이지는 통과
+    if (pathname === '/admin/login') return NextResponse.next()
+
+    const token = request.cookies.get('admin_token')?.value
+    if (token !== 'authenticated') {
+      return NextResponse.redirect(new URL('/admin/login', request.url))
+    }
+  }
 
   return NextResponse.next();
 }
