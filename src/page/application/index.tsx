@@ -32,6 +32,12 @@ const reviews = [
   { name: '김사장님', location: '인천 남동구', text: '연락하고 당일에 바로 현장 방문해주셔서 너무 좋았어요. 비용도 합리적이고 깔끔하게 처리해주셨습니다.', stars: 5 },
   { name: '이대표님', location: '경기 부천시', text: '철거 후 스크랩 정산까지 해주셔서 실제로 비용이 많이 절감됐어요. 다음에도 꼭 연락드릴게요.', stars: 5 },
   { name: '박원장님', location: '인천 미추홀구', text: '폐업 정리 전체를 맡겼는데 정말 꼼꼼하게 처리해주셨어요. 직원분들도 친절하셔서 감사했습니다.', stars: 5 },
+  { name: '최점장님', location: '경기 수원시', text: '오래된 건물 완전 철거였는데 안전하게 작업해주셔서 안심이 됐습니다. 일정도 딱 맞게 마무리해주셨어요.', stars: 5 },
+  { name: '정관장님', location: '인천 서구', text: '인테리어 철거 후 원상복구까지 한 번에 해결했어요. 보증금 전액 돌려받았습니다. 강력 추천합니다!', stars: 5 },
+  { name: '윤사장님', location: '경기 안양시', text: '금속 스크랩 정산 덕분에 철거 비용이 거의 안 들었어요. 이런 업체가 있다는 게 신기할 정도입니다.', stars: 5 },
+  { name: '강대표님', location: '인천 계양구', text: '급하게 연락했는데 다음 날 바로 작업 시작해주셨어요. 빠른 대응과 깔끔한 마무리에 매우 만족합니다.', stars: 5 },
+  { name: '오원장님', location: '경기 광명시', text: '폐업지원금 신청 안내까지 해주셔서 정말 도움이 많이 됐어요. 복잡한 절차를 대신 해결해 주셔서 감사해요.', stars: 5 },
+  { name: '신점주님', location: '인천 부평구', text: '카페 철거였는데 하루 만에 깔끔하게 끝내주셨어요. 이웃 상가에도 피해 없이 조용히 작업해주셔서 좋았습니다.', stars: 5 },
 ]
 
 export default function ApplicationPage() {
@@ -367,20 +373,27 @@ export default function ApplicationPage() {
 
       {/* 고객 후기 */}
       <section className="py-14 px-6 bg-white">
-        <div className="max-w-2xl mx-auto">
-          <h2 className="text-xl font-black text-gray-900 text-center mb-8">
+        <div className="max-w-4xl mx-auto">
+          <p className="text-orange-500 text-xs font-bold tracking-widest uppercase text-center mb-2">REVIEWS</p>
+          <h2 className="text-2xl font-black text-gray-900 text-center mb-2">
             고객 후기
           </h2>
-          <div className="space-y-4">
+          <p className="text-gray-400 text-sm text-center mb-10">실제 고객분들의 생생한 후기입니다</p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {reviews.map((r) => (
-              <div key={r.name} className="bg-gray-50 rounded-2xl p-5">
-                <div className="flex items-center gap-1 mb-2">
+              <div key={r.name} className="bg-gray-50 rounded-2xl p-5 flex flex-col">
+                <div className="flex items-center gap-1 mb-3">
                   {Array.from({ length: r.stars }).map((_, i) => (
                     <Star key={i} size={13} className="fill-orange-400 text-orange-400" />
                   ))}
                 </div>
-                <p className="text-gray-700 text-sm leading-relaxed mb-3">&ldquo;{r.text}&rdquo;</p>
-                <p className="text-xs text-gray-400 font-bold">{r.name} · {r.location}</p>
+                <p className="text-gray-700 text-sm leading-relaxed flex-1 mb-4">&ldquo;{r.text}&rdquo;</p>
+                <div className="flex items-center gap-2 pt-3 border-t border-gray-200">
+                  <div className="w-7 h-7 rounded-full bg-orange-100 flex items-center justify-center text-orange-600 text-xs font-black flex-shrink-0">
+                    {r.name[0]}
+                  </div>
+                  <p className="text-xs text-gray-500 font-bold">{r.name} · {r.location}</p>
+                </div>
               </div>
             ))}
           </div>
