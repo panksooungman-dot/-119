@@ -190,15 +190,6 @@ export default function ClosureFundPage() {
           </div>
         </div>
 
-        {/* 돈다발 이미지 */}
-        <div className="hero-anim relative max-w-sm mx-auto px-6">
-          <img
-            src="/closure-fund-hero.webp"
-            alt="폐업지원금 600만원"
-            className="w-full object-contain"
-            style={{ marginBottom: '-2px' }}
-          />
-        </div>
       </section>
 
       {/* Problems */}
