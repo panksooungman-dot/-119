@@ -194,12 +194,12 @@ export default function ClosureFundPage() {
             >
               무료 상담 신청 <ArrowRight size={16} />
             </a>
-            <a
+            <Link
               href="/application"
               className="inline-flex items-center justify-center gap-2 border-2 border-white/40 text-white hover:border-yellow-400 hover:text-yellow-400 font-bold px-10 py-4 rounded-full text-base transition-all"
             >
               <Phone size={16} /> 3초만에 견적문의
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -351,12 +351,12 @@ export default function ClosureFundPage() {
             상담은 무료입니다. 지원 가능한 금액과 철거 비용을 동시에 안내해드립니다.
           </p>
           <div className="scroll-anim flex flex-col sm:flex-row gap-4 justify-center">
-            <a
+            <Link
               href="/application"
               className="inline-flex items-center justify-center gap-2 bg-orange-500 hover:bg-orange-600 text-white font-black px-8 py-4 rounded-full text-base transition-all hover:scale-105"
             >
               <Phone size={18} /> 3초만에 견적문의
-            </a>
+            </Link>
             <Link
               href="/"
               className="inline-flex items-center justify-center gap-2 border-2 border-gray-600 text-gray-300 hover:border-white hover:text-white font-bold px-8 py-4 rounded-full text-base transition-all"

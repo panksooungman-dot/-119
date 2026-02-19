@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useRef } from 'react'
+import Link from 'next/link'
 import { gsap } from 'gsap'
 import { Phone, ChevronDown } from 'lucide-react'
 import { companyInfo } from '@/state/company'
@@ -73,13 +74,13 @@ export default function HeroSection() {
         </p>
 
         <div ref={ctaRef} className="flex flex-col sm:flex-row gap-4 justify-center">
-          <a
+          <Link
             href="/application"
             className="flex items-center justify-center gap-2 bg-orange-500 hover:bg-orange-600 text-white font-bold px-8 py-4 text-base transition-all duration-200 hover:scale-105"
           >
             <Phone size={18} />
             3초만에 견적문의
-          </a>
+          </Link>
           <a
             href="#contact"
             className="flex items-center justify-center gap-2 border-2 border-white text-white hover:bg-white hover:text-gray-900 font-bold px-8 py-4 text-base transition-all duration-200"

@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useRef } from 'react'
+import Link from 'next/link'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { Phone, ArrowRight } from 'lucide-react'
@@ -53,13 +54,13 @@ export default function CtaBanner() {
           현장 방문 견적은 완전 무료입니다. 전화 한 통으로 빠르게 해결하세요.
         </p>
         <div className="cta-anim flex flex-col sm:flex-row gap-4 justify-center">
-          <a
+          <Link
             href="/application"
             className="inline-flex items-center justify-center gap-2 bg-white text-orange-600 font-black px-8 py-4 text-base hover:bg-orange-50 transition-colors"
           >
             <Phone size={18} />
             3초만에 견적문의
-          </a>
+          </Link>
           <a
             href="#contact"
             className="inline-flex items-center justify-center gap-2 border-2 border-white text-white font-bold px-8 py-4 text-base hover:bg-white/10 transition-colors"
