@@ -67,23 +67,6 @@ export default function FloatingMenu() {
       {menuItems.map((item) => {
         const Icon = item.icon
 
-        // 폐업지원금 버튼은 이미지로 표시
-        if (item.id === 'closure') {
-          return (
-            <a
-              key={item.id}
-              href={item.href}
-              className="float-btn group opacity-0 translate-x-16 transition-all duration-200 hover:scale-110"
-            >
-              <img
-                src="/closure-fund-hero.webp"
-                alt="폐업지원금"
-                className="w-14 h-14 rounded-full object-cover shadow-lg border-2 border-yellow-400 group-hover:border-yellow-300"
-              />
-            </a>
-          )
-        }
-
         return (
           <a
             key={item.id}
