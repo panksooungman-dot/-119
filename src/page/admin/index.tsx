@@ -120,53 +120,59 @@ export default function AdminPage({ initialInquiries }: { initialInquiries: Inqu
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Header */}
-      <header className="bg-gray-900 text-white px-6 py-4 flex items-center justify-between">
-        <div className="flex items-center gap-3">
-          <Building2 size={22} className="text-orange-400" />
-          <div>
-            <h1 className="text-base font-black">경기금속.철거 관리자</h1>
-            <p className="text-xs text-gray-400">문의 관리 대시보드</p>
-          </div>
-        </div>
-        <div className="flex items-center gap-4">
+      <header className="bg-gray-900 text-white px-6 py-3">
+        {/* 첫째 줄: 뒤로가기 / 홈으로 */}
+        <div className="flex items-center justify-between border-b border-white/10 pb-2 mb-2">
           <button
             onClick={() => router.back()}
-            className="flex items-center gap-2 text-xs text-gray-400 hover:text-white transition-colors"
+            className="flex items-center gap-1.5 text-xs text-gray-400 hover:text-white transition-colors font-bold"
           >
             <ArrowLeft size={14} />
             뒤로가기
           </button>
           <Link
             href="/"
-            className="flex items-center gap-2 text-xs text-gray-400 hover:text-white transition-colors"
+            className="flex items-center gap-1.5 text-xs text-gray-400 hover:text-white transition-colors font-bold"
           >
             <Home size={14} />
             홈으로
           </Link>
-          <button
-            onClick={refresh}
-            disabled={isLoading}
-            className="flex items-center gap-2 text-xs text-gray-400 hover:text-white transition-colors"
-          >
-            <RefreshCw size={14} className={isLoading ? 'animate-spin' : ''} />
-            새로고침
-          </button>
-          <button
-            onClick={() => { setShowPwModal(true); setPwError(''); setPwSuccess(false) }}
-            className="flex items-center gap-2 text-xs text-gray-400 hover:text-white transition-colors"
-          >
-            <KeyRound size={14} />
-            비밀번호 변경
-          </button>
-          <form action={adminLogout}>
+        </div>
+        {/* 둘째 줄: 타이틀 / 액션 버튼 */}
+        <div className="flex items-center justify-between">
+          <div className="flex items-center gap-3">
+            <Building2 size={20} className="text-orange-400" />
+            <div>
+              <h1 className="text-sm font-black">경기금속.철거 관리자</h1>
+              <p className="text-xs text-gray-400">문의 관리 대시보드</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-3">
             <button
-              type="submit"
-              className="flex items-center gap-2 text-xs text-gray-400 hover:text-red-400 transition-colors"
+              onClick={refresh}
+              disabled={isLoading}
+              className="flex items-center gap-1.5 text-xs text-gray-400 hover:text-white transition-colors"
             >
-              <LogOut size={14} />
-              로그아웃
+              <RefreshCw size={13} className={isLoading ? 'animate-spin' : ''} />
+              새로고침
             </button>
-          </form>
+            <button
+              onClick={() => { setShowPwModal(true); setPwError(''); setPwSuccess(false) }}
+              className="flex items-center gap-1.5 text-xs text-gray-400 hover:text-white transition-colors"
+            >
+              <KeyRound size={13} />
+              비밀번호 변경
+            </button>
+            <form action={adminLogout}>
+              <button
+                type="submit"
+                className="flex items-center gap-1.5 text-xs text-gray-400 hover:text-red-400 transition-colors"
+              >
+                <LogOut size={13} />
+                로그아웃
+              </button>
+            </form>
+          </div>
         </div>
       </header>
 
