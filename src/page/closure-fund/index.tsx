@@ -155,7 +155,7 @@ export default function ClosureFundPage() {
       <section className="relative min-h-[85vh] flex items-center overflow-hidden">
         {/* 배경 이미지 — 폐업 상가 */}
         <img
-          src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600&q=85"
+          src="/closure-bg.jpg"
           alt="폐업 지원금"
           className="absolute inset-0 w-full h-full object-cover"
         />
