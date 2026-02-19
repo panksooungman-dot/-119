@@ -152,42 +152,55 @@ export default function ClosureFundPage() {
     <div className="pt-16">
 
       {/* Hero */}
-      <section className="relative min-h-[70vh] flex items-center overflow-hidden bg-gray-950">
-        <img
-          src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=1600&q=80"
-          alt="폐업 철거"
-          className="absolute inset-0 w-full h-full object-cover opacity-30"
-        />
-        <div className="absolute left-0 top-0 bottom-0 w-1.5 bg-orange-500" />
-        <div ref={heroRef} className="relative z-10 max-w-5xl mx-auto px-6 py-20 text-white">
-          <div className="hero-anim inline-flex items-center gap-2 bg-orange-500 text-white text-xs font-bold tracking-widest px-4 py-1.5 mb-6 uppercase rounded-full">
-            <AlertTriangle size={12} />
-            폐업을 고민 중이시라면
-          </div>
-          <h1 className="hero-anim text-4xl md:text-6xl font-black leading-tight mb-6">
-            폐업지원금 최대
-            <span className="text-orange-400"> 600만원</span>,
-            <br />
-            철거 비용까지 줄이세요
+      <section className="relative overflow-hidden bg-[#111111]">
+        {/* 배경 광원 효과 */}
+        <div className="absolute inset-0 pointer-events-none">
+          <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-yellow-400/10 rounded-full blur-3xl" />
+        </div>
+
+        <div ref={heroRef} className="relative z-10 max-w-2xl mx-auto px-6 pt-24 pb-0 text-center text-white">
+          {/* 연도 + 제목 */}
+          <p className="hero-anim text-3xl md:text-4xl font-black text-white mb-1">2026년</p>
+          <h1 className="hero-anim text-5xl md:text-7xl font-black text-yellow-400 mb-8 leading-tight"
+            style={{ textShadow: '0 0 40px rgba(250,204,21,0.4)' }}>
+            폐업지원금
           </h1>
-          <p className="hero-anim text-lg text-gray-300 mb-10 max-w-2xl leading-relaxed">
-            정부 지원금 안내부터 철거·원상복구까지 경기금속.철거가 원스톱으로 해결합니다.
-            금속 스크랩 정산으로 실제 부담 비용도 크게 줄어듭니다.
+
+          {/* 설명 텍스트 */}
+          <p className="hero-anim text-lg md:text-xl font-bold text-white mb-2 leading-relaxed">
+            경기금속.철거로{' '}
+            <span className="bg-yellow-400 text-gray-900 px-2 py-0.5 rounded">600만원 지원</span>
+            받고
           </p>
-          <div className="hero-anim flex flex-col sm:flex-row gap-4">
+          <p className="hero-anim text-lg md:text-xl font-bold text-white mb-10">
+            <span className="text-yellow-400">무료로</span> 폐업하세요!
+          </p>
+
+          {/* CTA 버튼 */}
+          <div className="hero-anim flex flex-col sm:flex-row gap-4 justify-center mb-12">
             <a
               href="#contact-section"
-              className="inline-flex items-center justify-center gap-2 bg-orange-500 hover:bg-orange-600 text-white font-black px-8 py-4 rounded-full text-base transition-all hover:scale-105"
+              className="inline-flex items-center justify-center gap-2 bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-black px-8 py-4 rounded-full text-base transition-all hover:scale-105 shadow-lg shadow-yellow-400/30"
             >
               무료 상담 신청 <ArrowRight size={16} />
             </a>
             <a
               href={`tel:${companyInfo.phone}`}
-              className="inline-flex items-center justify-center gap-2 border-2 border-white text-white hover:bg-white hover:text-gray-900 font-bold px-8 py-4 rounded-full text-base transition-all"
+              className="inline-flex items-center justify-center gap-2 border-2 border-white/30 text-white hover:border-yellow-400 hover:text-yellow-400 font-bold px-8 py-4 rounded-full text-base transition-all"
             >
               <Phone size={16} /> {companyInfo.phone}
             </a>
           </div>
+        </div>
+
+        {/* 돈다발 이미지 */}
+        <div className="hero-anim relative max-w-sm mx-auto px-6">
+          <img
+            src="/closure-fund-hero.webp"
+            alt="폐업지원금 600만원"
+            className="w-full object-contain"
+            style={{ marginBottom: '-2px' }}
+          />
         </div>
       </section>
 
