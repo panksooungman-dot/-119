@@ -49,13 +49,13 @@ function Header() {
           ))}
         </nav>
 
-        <a
-          href="#contact"
+        <Link
+          href="/application"
           className="hidden md:flex items-center gap-2 bg-orange-500 text-white px-4 py-2 text-sm font-bold hover:bg-orange-600 transition-colors"
         >
           <Phone size={15} />
           3초만에 견적문의
-        </a>
+        </Link>
 
         {/* Mobile menu button */}
         <button
@@ -79,13 +79,14 @@ function Header() {
               {link.label}
             </a>
           ))}
-          <a
-            href="#contact"
+          <Link
+            href="/application"
             className="flex items-center gap-2 px-6 py-4 text-orange-500 font-bold text-sm"
+            onClick={() => setMenuOpen(false)}
           >
             <Phone size={15} />
             3초만에 견적문의
-          </a>
+          </Link>
         </div>
       )}
     </header>

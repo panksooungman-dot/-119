@@ -196,7 +196,7 @@ export default function ClosureFundPage() {
               무료 상담 신청 <ArrowRight size={16} />
             </a>
             <a
-              href="#contact-section"
+              href="/application"
               className="inline-flex items-center justify-center gap-2 border-2 border-white/40 text-white hover:border-yellow-400 hover:text-yellow-400 font-bold px-10 py-4 rounded-full text-base transition-all"
             >
               <Phone size={16} /> 3초만에 견적문의
@@ -353,7 +353,7 @@ export default function ClosureFundPage() {
           </p>
           <div className="scroll-anim flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="#contact-section"
+              href="/application"
               className="inline-flex items-center justify-center gap-2 bg-orange-500 hover:bg-orange-600 text-white font-black px-8 py-4 rounded-full text-base transition-all hover:scale-105"
             >
               <Phone size={18} /> 3초만에 견적문의

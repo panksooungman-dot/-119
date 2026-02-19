@@ -9,7 +9,7 @@ const menuItems = [
     id: 'estimate',
     label: '무료견적',
     icon: FileText,
-    href: '#contact',
+    href: '/application',
     highlight: true,
   },
   {
