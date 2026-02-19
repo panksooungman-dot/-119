@@ -122,19 +122,19 @@ export default function AdminPage({ initialInquiries }: { initialInquiries: Inqu
       {/* Header */}
       <header className="bg-gray-900 text-white px-6 py-3">
         {/* 첫째 줄: 뒤로가기 / 홈으로 */}
-        <div className="flex items-center justify-between border-b border-white/10 pb-2 mb-2">
+        <div className="flex items-center justify-between border-b border-white/10 pb-3 mb-3">
           <button
             onClick={() => router.back()}
-            className="flex items-center gap-1.5 text-xs text-gray-400 hover:text-white transition-colors font-bold"
+            className="flex items-center gap-2 text-sm text-white bg-white/10 hover:bg-white/20 px-4 py-1.5 rounded-full transition-colors font-bold"
           >
-            <ArrowLeft size={14} />
+            <ArrowLeft size={15} />
             뒤로가기
           </button>
           <Link
             href="/"
-            className="flex items-center gap-1.5 text-xs text-gray-400 hover:text-white transition-colors font-bold"
+            className="flex items-center gap-2 text-sm text-white bg-white/10 hover:bg-white/20 px-4 py-1.5 rounded-full transition-colors font-bold"
           >
-            <Home size={14} />
+            <Home size={15} />
             홈으로
           </Link>
         </div>
