@@ -151,20 +151,30 @@ export default function ClosureFundPage() {
   return (
     <div className="pt-16">
 
-      {/* Hero — 이미지 풀스크린 */}
-      <section ref={heroRef} className="relative overflow-hidden bg-[#111111]">
-        {/* 메인 이미지 */}
-        <div className="hero-anim max-w-lg mx-auto">
-          <img
-            src="/closure-fund-hero.webp"
-            alt="2026년 폐업지원금 600만원"
-            className="w-full object-contain"
-          />
+      {/* Hero */}
+      <section className="relative overflow-hidden bg-[#111111]">
+        {/* 배경 광원 효과 */}
+        <div className="absolute inset-0 pointer-events-none">
+          <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-yellow-400/10 rounded-full blur-3xl" />
         </div>
 
-        {/* 하단 그라디언트 + CTA */}
-        <div className="hero-anim absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#111111] via-[#111111]/80 to-transparent pt-20 pb-10 px-6 text-center">
-          <div className="flex flex-col sm:flex-row gap-4 justify-center max-w-md mx-auto">
+        <div ref={heroRef} className="relative z-10 max-w-2xl mx-auto px-6 pt-24 pb-0 text-center text-white">
+          <p className="hero-anim text-3xl md:text-4xl font-black text-white mb-1">2026년</p>
+          <h1 className="hero-anim text-5xl md:text-7xl font-black text-yellow-400 mb-8 leading-tight"
+            style={{ textShadow: '0 0 40px rgba(250,204,21,0.4)' }}>
+            폐업지원금
+          </h1>
+
+          <p className="hero-anim text-lg md:text-xl font-bold text-white mb-2 leading-relaxed">
+            경기금속.철거로{' '}
+            <span className="bg-yellow-400 text-gray-900 px-2 py-0.5 rounded">600만원 지원</span>
+            받고
+          </p>
+          <p className="hero-anim text-lg md:text-xl font-bold text-white mb-10">
+            <span className="text-yellow-400">무료로</span> 폐업하세요!
+          </p>
+
+          <div className="hero-anim flex flex-col sm:flex-row gap-4 justify-center mb-12">
             <a
               href="#contact-section"
               className="inline-flex items-center justify-center gap-2 bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-black px-8 py-4 rounded-full text-base transition-all hover:scale-105 shadow-lg shadow-yellow-400/30"
@@ -173,11 +183,21 @@ export default function ClosureFundPage() {
             </a>
             <a
               href={`tel:${companyInfo.phone}`}
-              className="inline-flex items-center justify-center gap-2 border-2 border-white/40 text-white hover:border-yellow-400 hover:text-yellow-400 font-bold px-8 py-4 rounded-full text-base transition-all"
+              className="inline-flex items-center justify-center gap-2 border-2 border-white/30 text-white hover:border-yellow-400 hover:text-yellow-400 font-bold px-8 py-4 rounded-full text-base transition-all"
             >
               <Phone size={16} /> {companyInfo.phone}
             </a>
           </div>
+        </div>
+
+        {/* 돈다발 이미지 */}
+        <div className="hero-anim relative max-w-sm mx-auto px-6">
+          <img
+            src="/closure-fund-hero.webp"
+            alt="폐업지원금 600만원"
+            className="w-full object-contain"
+            style={{ marginBottom: '-2px' }}
+          />
         </div>
       </section>
 
