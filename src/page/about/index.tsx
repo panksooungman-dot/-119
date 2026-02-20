@@ -316,6 +316,106 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Company History */}
+      <section className="py-20 px-6 bg-white">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12">
+            <p className="text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">
+              HISTORY
+            </p>
+            <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-4">
+              회사 연혁
+            </h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              20년 이상 쌓아온 신뢰와 전문성의 역사
+            </p>
+          </div>
+
+          <div className="max-w-3xl mx-auto">
+            <div className="space-y-6">
+              {/* Timeline Item */}
+              <div className="flex gap-6 group">
+                <div className="flex flex-col items-center">
+                  <div className="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center text-white font-black text-sm group-hover:scale-110 transition-transform">
+                    2003
+                  </div>
+                  <div className="w-0.5 h-full bg-gradient-to-b from-orange-500 to-gray-200 mt-2" />
+                </div>
+                <div className="flex-1 pb-8">
+                  <h3 className="text-xl font-black text-gray-900 mb-2">경기금속.철거 설립</h3>
+                  <p className="text-gray-600">
+                    인천·경기 지역 철거 전문 업체로 시작. 건물 철거, 인테리어 철거 사업 개시
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex gap-6 group">
+                <div className="flex flex-col items-center">
+                  <div className="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center text-white font-black text-sm group-hover:scale-110 transition-transform">
+                    2008
+                  </div>
+                  <div className="w-0.5 h-full bg-gradient-to-b from-orange-500 to-gray-200 mt-2" />
+                </div>
+                <div className="flex-1 pb-8">
+                  <h3 className="text-xl font-black text-gray-900 mb-2">사업 영역 확장</h3>
+                  <p className="text-gray-600">
+                    금속 스크랩 처리 및 폐기물 처리 사업 진출. 원스톱 서비스 체계 구축
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex gap-6 group">
+                <div className="flex flex-col items-center">
+                  <div className="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center text-white font-black text-sm group-hover:scale-110 transition-transform">
+                    2015
+                  </div>
+                  <div className="w-0.5 h-full bg-gradient-to-b from-orange-500 to-gray-200 mt-2" />
+                </div>
+                <div className="flex-1 pb-8">
+                  <h3 className="text-xl font-black text-gray-900 mb-2">누적 시공 2,000건 돌파</h3>
+                  <p className="text-gray-600">
+                    고객 만족도 95% 달성. 인천·경기 대표 철거 전문 업체로 자리매김
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex gap-6 group">
+                <div className="flex flex-col items-center">
+                  <div className="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center text-white font-black text-sm group-hover:scale-110 transition-transform">
+                    2020
+                  </div>
+                  <div className="w-0.5 h-full bg-gradient-to-b from-orange-500 to-gray-200 mt-2" />
+                </div>
+                <div className="flex-1 pb-8">
+                  <h3 className="text-xl font-black text-gray-900 mb-2">전문 인력 40명 돌파</h3>
+                  <p className="text-gray-600">
+                    폐업지원금 컨설팅 서비스 개시. 원상복구 전문팀 구축
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex gap-6 group">
+                <div className="flex flex-col items-center">
+                  <div className="w-12 h-12 bg-gradient-to-br from-orange-500 to-orange-600 rounded-full flex items-center justify-center text-white font-black text-sm shadow-lg group-hover:scale-110 transition-transform">
+                    2024
+                  </div>
+                </div>
+                <div className="flex-1">
+                  <h3 className="text-xl font-black text-gray-900 mb-2">누적 시공 3,800건 달성</h3>
+                  <p className="text-gray-600 mb-3">
+                    고객 만족도 98% 기록. 전문 인력 45명 보유. 인천·경기 최고의 철거 전문 기업으로 성장
+                  </p>
+                  <div className="inline-flex items-center gap-2 bg-orange-50 text-orange-700 px-4 py-2 rounded-full text-sm font-bold border border-orange-200">
+                    <CheckCircle2 size={16} />
+                    현재
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Core Values */}
       <section className="py-20 px-6 bg-gray-50" ref={valuesRef}>
         <div className="max-w-7xl mx-auto">
