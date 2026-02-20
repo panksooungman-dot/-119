@@ -40,7 +40,7 @@ export default function HeroSection() {
     <section className="relative h-screen flex items-center justify-center overflow-hidden">
       {/* Background YouTube Video */}
       <iframe
-        src="https://www.youtube.com/embed/R-e5AnlOFZk?autoplay=1&mute=1&loop=1&playlist=R-e5AnlOFZk&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1"
+        src="https://www.youtube.com/embed/C7hr3cqvzEc?autoplay=1&mute=1&loop=1&playlist=C7hr3cqvzEc&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1"
         allow="autoplay; encrypted-media"
         className="absolute inset-0 w-full h-full object-cover pointer-events-none"
         style={{
