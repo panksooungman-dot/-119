@@ -45,11 +45,8 @@ export default function HeroSection() {
         className="absolute inset-0 w-full h-full object-cover"
       />
 
-      {/* Gradient overlay for modern look */}
-      <div
-        ref={overlayRef}
-        className="absolute inset-0 bg-gradient-to-b from-gray-950/70 via-gray-950/60 to-gray-950/80"
-      />
+      {/* Dark overlay */}
+      <div ref={overlayRef} className="absolute inset-0 bg-gray-950" />
 
       <div className="relative z-10 text-center text-white px-6 max-w-7xl mx-auto">
         {/* Badge */}
