@@ -19,7 +19,7 @@ function Header() {
     { href: '#services', label: '서비스' },
     { href: '#portfolio', label: '시공사례' },
     { href: '#process', label: '진행절차' },
-    { href: '#about', label: '회사소개' },
+    { href: '/about', label: '회사소개' },
     { href: '#contact', label: '문의하기' },
   ]
 
@@ -36,17 +36,30 @@ function Header() {
 
         {/* Desktop Nav */}
         <nav className="hidden md:flex items-center gap-8">
-          {navLinks.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              className={`text-sm font-medium transition-colors hover:opacity-70 ${
-                scrolled ? 'text-gray-700' : 'text-white'
-              }`}
-            >
-              {link.label}
-            </a>
-          ))}
+          {navLinks.map((link) => {
+            const isExternal = link.href.startsWith('#')
+            return isExternal ? (
+              <a
+                key={link.href}
+                href={link.href}
+                className={`text-sm font-medium transition-colors hover:opacity-70 ${
+                  scrolled ? 'text-gray-700' : 'text-white'
+                }`}
+              >
+                {link.label}
+              </a>
+            ) : (
+              <Link
+                key={link.href}
+                href={link.href}
+                className={`text-sm font-medium transition-colors hover:opacity-70 ${
+                  scrolled ? 'text-gray-700' : 'text-white'
+                }`}
+              >
+                {link.label}
+              </Link>
+            )
+          })}
         </nav>
 
         <div className="hidden md:flex items-center gap-2">
@@ -77,16 +90,28 @@ function Header() {
       {/* Mobile Menu */}
       {menuOpen && (
         <div className="md:hidden bg-white border-t">
-          {navLinks.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              onClick={() => setMenuOpen(false)}
-              className="block px-6 py-3 text-gray-700 text-sm font-medium border-b border-gray-100 hover:bg-gray-50"
-            >
-              {link.label}
-            </a>
-          ))}
+          {navLinks.map((link) => {
+            const isExternal = link.href.startsWith('#')
+            return isExternal ? (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={() => setMenuOpen(false)}
+                className="block px-6 py-3 text-gray-700 text-sm font-medium border-b border-gray-100 hover:bg-gray-50"
+              >
+                {link.label}
+              </a>
+            ) : (
+              <Link
+                key={link.href}
+                href={link.href}
+                onClick={() => setMenuOpen(false)}
+                className="block px-6 py-3 text-gray-700 text-sm font-medium border-b border-gray-100 hover:bg-gray-50"
+              >
+                {link.label}
+              </Link>
+            )
+          })}
           <Link
             href="/application"
             className="flex items-center gap-2 px-6 py-4 text-orange-500 font-bold text-sm"
