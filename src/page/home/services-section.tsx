@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { Building2, Hammer, Wrench, Recycle, RefreshCw, Trash2, ArrowRight } from 'lucide-react'
@@ -19,6 +19,8 @@ const iconMap: Record<string, React.ElementType> = {
 
 export default function ServicesSection() {
   const sectionRef = useRef<HTMLDivElement>(null)
+  const scrollContainerRef = useRef<HTMLDivElement>(null)
+  const [activeIndex, setActiveIndex] = useState(0)
 
   useEffect(() => {
     const cards = sectionRef.current?.querySelectorAll('.service-card')
@@ -41,6 +43,21 @@ export default function ServicesSection() {
     )
   }, [])
 
+  useEffect(() => {
+    const container = scrollContainerRef.current
+    if (!container) return
+
+    const handleScroll = () => {
+      const scrollLeft = container.scrollLeft
+      const cardWidth = 320 + 16 // card width + gap
+      const index = Math.round(scrollLeft / cardWidth)
+      setActiveIndex(index)
+    }
+
+    container.addEventListener('scroll', handleScroll)
+    return () => container.removeEventListener('scroll', handleScroll)
+  }, [])
+
   return (
     <section id="services" className="py-24 px-6 bg-white">
       <div className="max-w-7xl mx-auto">
@@ -59,7 +76,7 @@ export default function ServicesSection() {
         </div>
 
         <div
-          ref={sectionRef}
+          ref={scrollContainerRef}
           className="flex overflow-x-auto gap-4 pb-8 snap-x snap-mandatory scroll-smooth hide-scrollbar px-4 -mx-4"
           style={{
             scrollbarWidth: 'none',
@@ -71,6 +88,7 @@ export default function ServicesSection() {
             return (
               <div
                 key={service.id}
+                ref={index === 0 ? sectionRef : null}
                 className="service-card group relative overflow-hidden bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 flex-shrink-0 w-[320px] snap-center"
               >
                 {/* Image */}
@@ -130,8 +148,8 @@ export default function ServicesSection() {
           {services.map((_, index) => (
             <div
               key={index}
-              className={`h-2 rounded-full transition-all ${
-                index === 0 ? 'w-8 bg-orange-500' : 'w-2 bg-gray-300'
+              className={`h-2 rounded-full transition-all duration-300 ${
+                index === activeIndex ? 'w-8 bg-orange-500' : 'w-2 bg-gray-300'
               }`}
             />
           ))}
