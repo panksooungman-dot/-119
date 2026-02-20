@@ -52,11 +52,11 @@ export default function HeroSection() {
             position: 'absolute',
             top: '50%',
             left: '50%',
-            transform: 'translate(-50%, -54%) scale(1.3)',
+            transform: 'translate(-50%, -58%) scale(1.3)',
           }}
         />
         {/* Bottom gradient to hide subtitles */}
-        <div className="absolute bottom-0 left-0 right-0 h-52 bg-gradient-to-t from-gray-950 via-gray-950/80 to-transparent pointer-events-none" />
+        <div className="absolute bottom-0 left-0 right-0 h-50 bg-gradient-to-t from-gray-950 via-gray-950/80 to-transparent pointer-events-none" />
       </div>
 
       {/* Dark overlay */}
