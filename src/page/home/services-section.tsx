@@ -58,13 +58,20 @@ export default function ServicesSection() {
           </div>
         </div>
 
-        <div ref={sectionRef} className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div
+          ref={sectionRef}
+          className="flex overflow-x-auto gap-6 pb-4 snap-x snap-mandatory scroll-smooth hide-scrollbar"
+          style={{
+            scrollbarWidth: 'none',
+            msOverflowStyle: 'none',
+          }}
+        >
           {services.map((service) => {
             const Icon = iconMap[service.icon]
             return (
               <div
                 key={service.id}
-                className="service-card group relative overflow-hidden bg-gray-50 hover:bg-gray-900 transition-colors duration-300"
+                className="service-card group relative overflow-hidden bg-gray-50 hover:bg-gray-900 transition-colors duration-300 flex-shrink-0 w-[85vw] sm:w-[400px] snap-center"
               >
                 {/* Image */}
                 <div className="h-48 overflow-hidden">
