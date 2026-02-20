@@ -44,10 +44,12 @@ export default function HeroSection() {
         allow="autoplay; encrypted-media"
         className="absolute inset-0 w-full h-full object-cover pointer-events-none"
         style={{
-          width: '100vw',
-          height: '100vh',
+          width: '150%',
+          height: '150%',
           objectFit: 'cover',
-          transform: 'scale(1.5)',
+          transform: 'scale(1.3) translateY(-10%)',
+          left: '-25%',
+          top: '-25%',
         }}
       />
 
