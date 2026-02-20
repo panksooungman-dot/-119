@@ -99,18 +99,19 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto" ref={heroRef}>
           <div className="text-center mb-12">
             <p className="hero-anim text-orange-400 text-sm font-bold tracking-widest uppercase mb-4">
-              ABOUT US
+              COMPANY INTRODUCTION
             </p>
             <h1 className="hero-anim text-4xl md:text-6xl font-black leading-tight mb-6">
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600">
                 경기금속.철거
               </span>
-              <br />
-              회사소개
             </h1>
+            <p className="hero-anim text-2xl md:text-3xl font-black text-white mb-6">
+              함께 성장하는 파트너로서의 약속
+            </p>
             <p className="hero-anim text-gray-400 text-lg max-w-3xl mx-auto leading-relaxed">
-              20년 이상의 풍부한 경험과 전문성으로 고객의 신뢰를 받는 철거 전문 기업입니다.
-              안전하고 신속한 시공, 투명한 견적으로 최상의 서비스를 제공합니다.
+              20년 이상의 풍부한 경험과 전문성으로 모든 이해관계자로부터 신뢰받는 최고의 파트너로 인정받으며,
+              안전하고 신속한 시공, 투명한 견적으로 최상의 서비스를 제공하는 우수한 기업이 되겠습니다.
             </p>
           </div>
 
@@ -132,53 +133,184 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Mission & Vision */}
+      {/* Business Areas */}
       <section className="py-20 px-6 bg-white" ref={missionRef}>
-        <div className="max-w-6xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-12">
-            <div className="mission-anim">
-              <div className="w-14 h-14 bg-orange-500 rounded-2xl flex items-center justify-center mb-4">
-                <Target size={28} className="text-white" />
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-12">
+            <p className="mission-anim text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">
+              BUSINESS AREAS
+            </p>
+            <h2 className="mission-anim text-3xl md:text-4xl font-black text-gray-900 mb-4">
+              전문 분야
+            </h2>
+            <p className="mission-anim text-gray-600 max-w-2xl mx-auto">
+              20년 이상 축적된 노하우로 다양한 철거·복구 서비스를 제공합니다
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-4 gap-6">
+            <div className="mission-anim bg-gradient-to-br from-orange-50 to-white border-2 border-orange-100 rounded-2xl p-6 hover:shadow-xl transition-all group">
+              <div className="w-12 h-12 bg-orange-500 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                <Shield size={24} className="text-white" />
               </div>
-              <h2 className="text-3xl font-black text-gray-900 mb-4">우리의 미션</h2>
-              <p className="text-gray-600 text-lg leading-relaxed mb-6">
-                고객의 안전과 만족을 최우선으로 하며, 전문적이고 신속한 철거 서비스를 통해
-                고객의 새로운 시작을 돕습니다.
+              <h3 className="text-xl font-black text-gray-900 mb-2">건물 철거</h3>
+              <p className="text-sm text-gray-600 leading-relaxed">
+                노후 건물, 공장, 창고 등 모든 규모의 건물 완전 철거 및 해체 전문
               </p>
-              <div className="space-y-3">
-                <div className="flex items-start gap-3">
-                  <Shield size={20} className="text-orange-500 flex-shrink-0 mt-0.5" />
-                  <p className="text-gray-700">안전을 최우선으로 하는 시공</p>
-                </div>
-                <div className="flex items-start gap-3">
-                  <Users size={20} className="text-orange-500 flex-shrink-0 mt-0.5" />
-                  <p className="text-gray-700">고객 만족을 위한 끊임없는 노력</p>
-                </div>
-                <div className="flex items-start gap-3">
-                  <Award size={20} className="text-orange-500 flex-shrink-0 mt-0.5" />
-                  <p className="text-gray-700">전문성과 신뢰를 바탕으로 한 서비스</p>
-                </div>
-              </div>
             </div>
 
-            <div className="mission-anim">
-              <div className="w-14 h-14 bg-orange-500 rounded-2xl flex items-center justify-center mb-4">
-                <Award size={28} className="text-white" />
+            <div className="mission-anim bg-gradient-to-br from-orange-50 to-white border-2 border-orange-100 rounded-2xl p-6 hover:shadow-xl transition-all group">
+              <div className="w-12 h-12 bg-orange-500 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                <Target size={24} className="text-white" />
               </div>
-              <h2 className="text-3xl font-black text-gray-900 mb-4">우리의 비전</h2>
-              <p className="text-gray-600 text-lg leading-relaxed mb-6">
-                인천·경기 지역을 넘어 대한민국을 대표하는 철거 전문 기업으로 성장하여,
-                업계의 새로운 기준을 제시하는 선도 기업이 되겠습니다.
+              <h3 className="text-xl font-black text-gray-900 mb-2">인테리어 철거</h3>
+              <p className="text-sm text-gray-600 leading-relaxed">
+                사무실, 상가, 주택 내부 인테리어 철거 및 리모델링 전 단계 처리
               </p>
-              <div className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-2xl p-6 border border-gray-200">
-                <p className="text-gray-800 font-bold mb-2">2030 목표</p>
-                <ul className="space-y-2 text-gray-600 text-sm">
-                  <li>• 연간 시공 건수 500건 달성</li>
-                  <li>• 고객 만족도 99% 달성</li>
-                  <li>• 친환경 철거 기술 선도</li>
-                  <li>• 전문 인력 100명 이상 보유</li>
-                </ul>
+            </div>
+
+            <div className="mission-anim bg-gradient-to-br from-orange-50 to-white border-2 border-orange-100 rounded-2xl p-6 hover:shadow-xl transition-all group">
+              <div className="w-12 h-12 bg-orange-500 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                <Users size={24} className="text-white" />
               </div>
+              <h3 className="text-xl font-black text-gray-900 mb-2">원상복구</h3>
+              <p className="text-sm text-gray-600 leading-relaxed">
+                임대차 종료, 폐업 시 원상복구 공사 전문. 보증금 반환 지원
+              </p>
+            </div>
+
+            <div className="mission-anim bg-gradient-to-br from-orange-50 to-white border-2 border-orange-100 rounded-2xl p-6 hover:shadow-xl transition-all group">
+              <div className="w-12 h-12 bg-orange-500 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                <Award size={24} className="text-white" />
+              </div>
+              <h3 className="text-xl font-black text-gray-900 mb-2">금속 스크랩</h3>
+              <p className="text-sm text-gray-600 leading-relaxed">
+                철거 시 발생하는 금속 분리 수거 및 현금 정산으로 비용 절감
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Company Strength */}
+      <section className="py-20 px-6 bg-gray-50">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12">
+            <p className="text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">
+              OUR STRENGTH
+            </p>
+            <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-4">
+              경기금속.철거의 강점
+            </h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            <div className="bg-white rounded-2xl p-8 border-2 border-gray-100 hover:border-orange-500 transition-all">
+              <h3 className="text-2xl font-black text-gray-900 mb-4 flex items-center gap-3">
+                <div className="w-10 h-10 bg-orange-500 rounded-xl flex items-center justify-center">
+                  <CheckCircle2 size={20} className="text-white" />
+                </div>
+                20년 경험과 전문성
+              </h3>
+              <p className="text-gray-600 leading-relaxed mb-4">
+                인천·경기 지역에서 20년 이상 철거 사업을 운영하며 쌓은 풍부한 경험과 노하우로
+                어떤 현장도 안전하고 완벽하게 처리합니다.
+              </p>
+              <ul className="space-y-2 text-sm text-gray-600">
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>3,800건 이상의 누적 시공 실적</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>45명의 전문 인력 보유</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>98% 고객 만족도 달성</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-white rounded-2xl p-8 border-2 border-gray-100 hover:border-orange-500 transition-all">
+              <h3 className="text-2xl font-black text-gray-900 mb-4 flex items-center gap-3">
+                <div className="w-10 h-10 bg-orange-500 rounded-xl flex items-center justify-center">
+                  <CheckCircle2 size={20} className="text-white" />
+                </div>
+                표준화된 시공 프로세스
+              </h3>
+              <p className="text-gray-600 leading-relaxed mb-4">
+                검증된 품질의 표준화된 시공 및 투명하고 합리적인 견적으로
+                고객이 신뢰할 수 있는 서비스를 제공합니다.
+              </p>
+              <ul className="space-y-2 text-sm text-gray-600">
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>숨김 비용 없는 투명한 견적서</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>안전 관리 계획 수립 및 준수</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>합법적 폐기물 처리 증빙 제공</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-white rounded-2xl p-8 border-2 border-gray-100 hover:border-orange-500 transition-all">
+              <h3 className="text-2xl font-black text-gray-900 mb-4 flex items-center gap-3">
+                <div className="w-10 h-10 bg-orange-500 rounded-xl flex items-center justify-center">
+                  <CheckCircle2 size={20} className="text-white" />
+                </div>
+                신속한 대응 시스템
+              </h3>
+              <p className="text-gray-600 leading-relaxed mb-4">
+                당일 현장 방문 가능. 고객의 긴급한 요청에도 빠르게 대응하여
+                시간을 절약해드립니다.
+              </p>
+              <ul className="space-y-2 text-sm text-gray-600">
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>전화 한 통이면 무료 견적 가능</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>당일 현장 방문 및 견적 산출</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>신속한 일정 조율 및 시공</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-white rounded-2xl p-8 border-2 border-gray-100 hover:border-orange-500 transition-all">
+              <h3 className="text-2xl font-black text-gray-900 mb-4 flex items-center gap-3">
+                <div className="w-10 h-10 bg-orange-500 rounded-xl flex items-center justify-center">
+                  <CheckCircle2 size={20} className="text-white" />
+                </div>
+                합리적인 비용 절감
+              </h3>
+              <p className="text-gray-600 leading-relaxed mb-4">
+                금속 스크랩 현금 정산 서비스로 철거 비용을 절감하고,
+                최저가 보장으로 합리적인 가격을 제시합니다.
+              </p>
+              <ul className="space-y-2 text-sm text-gray-600">
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>스크랩 현금 정산으로 비용 절감</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>최저가 보장 시스템</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>추가 비용 발생 없음</span>
+                </li>
+              </ul>
             </div>
           </div>
         </div>
