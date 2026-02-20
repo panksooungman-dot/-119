@@ -94,15 +94,15 @@ export default function PortfolioSection() {
           </h2>
 
           {/* Category filter */}
-          <div className="flex overflow-x-auto gap-2 pb-2 hide-scrollbar">
+          <div className="grid grid-cols-2 md:grid-cols-5 gap-3 md:gap-4">
             {categories.map((cat) => (
               <button
                 key={cat}
                 onClick={() => setActiveCategory(cat)}
-                className={`px-6 py-2.5 text-sm font-bold transition-all duration-200 rounded-full whitespace-nowrap ${
+                className={`px-6 py-4 md:py-5 text-base md:text-lg font-bold transition-all duration-300 rounded-lg whitespace-nowrap ${
                   activeCategory === cat
-                    ? 'bg-orange-500 text-white shadow-lg'
-                    : 'bg-white text-gray-600 hover:bg-gray-100 border border-gray-200'
+                    ? 'bg-orange-500 text-white shadow-lg scale-105'
+                    : 'bg-gray-900 text-white hover:bg-gray-800 shadow-md'
                 }`}
               >
                 {cat}
