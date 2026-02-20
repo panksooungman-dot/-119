@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import { Building2, Hammer, Wrench, Recycle, RefreshCw, Trash2, ArrowRight } from 'lucide-react'
+import { Building2, Hammer, Wrench, Recycle, RefreshCw, Trash2, ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react'
 import { services } from '@/state/company'
 
 gsap.registerPlugin(ScrollTrigger)
@@ -21,6 +21,21 @@ export default function ServicesSection() {
   const sectionRef = useRef<HTMLDivElement>(null)
   const scrollContainerRef = useRef<HTMLDivElement>(null)
   const [activeIndex, setActiveIndex] = useState(0)
+  const [canScrollLeft, setCanScrollLeft] = useState(false)
+  const [canScrollRight, setCanScrollRight] = useState(true)
+
+  const scrollTo = (direction: 'left' | 'right') => {
+    const container = scrollContainerRef.current
+    if (!container) return
+
+    const cardWidth = 320 + 16 // card width + gap
+    const scrollAmount = direction === 'left' ? -cardWidth : cardWidth
+
+    container.scrollBy({
+      left: scrollAmount,
+      behavior: 'smooth',
+    })
+  }
 
   useEffect(() => {
     const cards = sectionRef.current?.querySelectorAll('.service-card')
@@ -52,9 +67,14 @@ export default function ServicesSection() {
       const cardWidth = 320 + 16 // card width + gap
       const index = Math.round(scrollLeft / cardWidth)
       setActiveIndex(index)
+
+      // Update arrow button states
+      setCanScrollLeft(scrollLeft > 10)
+      setCanScrollRight(scrollLeft < container.scrollWidth - container.clientWidth - 10)
     }
 
     container.addEventListener('scroll', handleScroll)
+    handleScroll() // Initial check
     return () => container.removeEventListener('scroll', handleScroll)
   }, [])
 
@@ -75,14 +95,37 @@ export default function ServicesSection() {
           </div>
         </div>
 
-        <div
-          ref={scrollContainerRef}
-          className="flex overflow-x-auto gap-4 pb-8 snap-x snap-mandatory scroll-smooth hide-scrollbar px-4 -mx-4"
-          style={{
-            scrollbarWidth: 'none',
-            msOverflowStyle: 'none',
-          }}
-        >
+        <div className="relative">
+          {/* Left Arrow */}
+          {canScrollLeft && (
+            <button
+              onClick={() => scrollTo('left')}
+              className="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 hover:bg-white shadow-lg rounded-full p-3 transition-all duration-200 hover:scale-110"
+              aria-label="이전"
+            >
+              <ChevronLeft size={24} className="text-gray-900" />
+            </button>
+          )}
+
+          {/* Right Arrow */}
+          {canScrollRight && (
+            <button
+              onClick={() => scrollTo('right')}
+              className="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 hover:bg-white shadow-lg rounded-full p-3 transition-all duration-200 hover:scale-110"
+              aria-label="다음"
+            >
+              <ChevronRight size={24} className="text-gray-900" />
+            </button>
+          )}
+
+          <div
+            ref={scrollContainerRef}
+            className="flex overflow-x-auto gap-4 pb-8 snap-x snap-mandatory scroll-smooth hide-scrollbar px-4 -mx-4"
+            style={{
+              scrollbarWidth: 'none',
+              msOverflowStyle: 'none',
+            }}
+          >
           {services.map((service, index) => {
             const Icon = iconMap[service.icon]
             return (
@@ -141,6 +184,7 @@ export default function ServicesSection() {
               </div>
             )
           })}
+          </div>
         </div>
 
         {/* Scroll indicator dots */}
