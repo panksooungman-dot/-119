@@ -612,15 +612,23 @@ export default function AboutPage() {
             <h3 className="text-2xl font-black mb-3">폐업 관련 지원이 필요하신가요?</h3>
             <p className="text-orange-100 mb-6 max-w-2xl mx-auto">
               철거부터 폐업지원금, 정산까지 모든 과정을 전문가가 함께 합니다.
-              지금 바로 상담받으세요.
+              폐업지원금에 대해 더 알아보세요.
             </p>
-            <Link
-              href="/application"
-              className="inline-flex items-center gap-2 bg-white text-orange-600 font-black px-8 py-3 rounded-xl hover:bg-orange-50 transition-colors"
-            >
-              <Phone size={20} />
-              무료 상담 신청하기
-            </Link>
+            <div className="flex flex-col sm:flex-row gap-3 justify-center">
+              <Link
+                href="/closure-fund"
+                className="inline-flex items-center justify-center gap-2 bg-white text-orange-600 font-black px-8 py-3 rounded-xl hover:bg-orange-50 transition-colors"
+              >
+                폐업지원금 자세히 보기
+              </Link>
+              <Link
+                href="/application"
+                className="inline-flex items-center justify-center gap-2 bg-white/20 backdrop-blur-sm text-white font-black px-8 py-3 rounded-xl hover:bg-white/30 transition-colors border-2 border-white/30"
+              >
+                <Phone size={20} />
+                무료 상담 신청하기
+              </Link>
+            </div>
           </div>
         </div>
       </section>
