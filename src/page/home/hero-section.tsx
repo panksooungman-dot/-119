@@ -52,7 +52,7 @@ export default function HeroSection() {
             position: 'absolute',
             top: '50%',
             left: '50%',
-            transform: 'translate(-50%, -60%) scale(1.3)',
+            transform: 'translate(-50%, -54%) scale(1.3)',
           }}
         />
         {/* Bottom gradient to hide subtitles */}
