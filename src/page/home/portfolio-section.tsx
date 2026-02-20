@@ -90,7 +90,7 @@ export default function PortfolioSection() {
         <div className="mb-12">
           <p className="title-anim text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">시공사례</p>
           <h2 className="title-anim text-3xl md:text-5xl font-black text-gray-900 mb-6">
-            완성된 프로젝트
+            완성된 시공사례
           </h2>
 
           {/* Category filter */}
