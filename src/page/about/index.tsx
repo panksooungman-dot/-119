@@ -192,6 +192,124 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Service Promise */}
+      <section className="py-20 px-6 bg-gradient-to-br from-orange-50 to-white">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12">
+            <p className="text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">
+              OUR PROMISE
+            </p>
+            <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-4">
+              우리의 약속
+            </h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              20년 경력을 바탕으로 고객과의 약속을 최우선으로 지킵니다
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-6 mb-8">
+            <div className="bg-white rounded-2xl p-6 border-2 border-orange-200 shadow-lg">
+              <div className="w-14 h-14 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Shield size={28} className="text-white" />
+              </div>
+              <h3 className="text-xl font-black text-gray-900 text-center mb-3">안전</h3>
+              <p className="text-sm text-gray-600 text-center leading-relaxed">
+                안전을 최대한 준수하여 서비스를 제공합니다
+              </p>
+            </div>
+
+            <div className="bg-white rounded-2xl p-6 border-2 border-orange-200 shadow-lg">
+              <div className="w-14 h-14 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Target size={28} className="text-white" />
+              </div>
+              <h3 className="text-xl font-black text-gray-900 text-center mb-3">환경</h3>
+              <p className="text-sm text-gray-600 text-center leading-relaxed">
+                환경을 최대한 준수하여 작업을 진행합니다
+              </p>
+            </div>
+
+            <div className="bg-white rounded-2xl p-6 border-2 border-orange-200 shadow-lg">
+              <div className="w-14 h-14 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                <CheckCircle2 size={28} className="text-white" />
+              </div>
+              <h3 className="text-xl font-black text-gray-900 text-center mb-3">주의법규</h3>
+              <p className="text-sm text-gray-600 text-center leading-relaxed">
+                주의법규를 최대한 준수하며 조심히 작업합니다
+              </p>
+            </div>
+          </div>
+
+          {/* Main Promise Box */}
+          <div className="bg-gradient-to-r from-orange-500 to-orange-600 rounded-3xl p-10 text-center shadow-2xl">
+            <div className="max-w-3xl mx-auto">
+              <h3 className="text-3xl md:text-4xl font-black text-white mb-4">
+                점검에서 완성물까지 한번에 합니다
+              </h3>
+              <p className="text-orange-100 text-lg mb-6">
+                공사 약속시간을 일석이 지켜주로 노력하며, 원칙으로 하며 작업을 하겠습니다
+              </p>
+              <div className="inline-flex items-center gap-3 bg-white/20 backdrop-blur-sm text-white px-6 py-3 rounded-full border-2 border-white/30">
+                <Award size={24} />
+                <span className="font-black text-lg">경력 20년의 전문성</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Safety & Complaint Management */}
+      <section className="py-20 px-6 bg-gray-950 text-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-5xl font-black mb-6 leading-tight">
+              시공만큼 중요한 건 바로,<br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600">
+                안전 민원관리
+              </span>
+            </h2>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-6 mb-10">
+            <div className="bg-gray-900 border border-gray-800 rounded-2xl p-8 hover:border-orange-500 transition-all">
+              <div className="mb-4">
+                <span className="text-4xl font-black text-orange-400">01</span>
+              </div>
+              <h3 className="text-2xl font-black mb-4">시공의 시작은 &ldquo;안전계획&rdquo;부터</h3>
+              <p className="text-gray-400 leading-relaxed">
+                현장 주변의 위험 요소 분석부터 동선 파악, 공정별 위험 예측까지 사고를 사전에 방지할 수 있도록 철저한 안전 기반을 마련합니다.
+              </p>
+            </div>
+
+            <div className="bg-gray-900 border border-gray-800 rounded-2xl p-8 hover:border-orange-500 transition-all">
+              <div className="mb-4">
+                <span className="text-4xl font-black text-orange-400">02</span>
+              </div>
+              <h3 className="text-2xl font-black mb-4">시공 중 &ldquo;현장 안전관리&rdquo;는 기본</h3>
+              <p className="text-gray-400 leading-relaxed">
+                안전장비 착용 확인, 진입 금지구역 통제, 위험 작업 상시 감독까지 모든 공정에서 사고 없이 마무리될 수 있도록 철저히 관리합니다.
+              </p>
+            </div>
+
+            <div className="bg-gray-900 border border-gray-800 rounded-2xl p-8 hover:border-orange-500 transition-all">
+              <div className="mb-4">
+                <span className="text-4xl font-black text-orange-400">03</span>
+              </div>
+              <h3 className="text-2xl font-black mb-4">시공 품질만큼 중요한 &ldquo;민원관리&rdquo;</h3>
+              <p className="text-gray-400 leading-relaxed">
+                소음, 분진, 차량 통행 문제 등으로 인한 민원을 최소화하기 위해 이웃 주민 관리와 현장 상황까지 현장 작업자가 철저히 관리합니다.
+              </p>
+            </div>
+          </div>
+
+          {/* Bottom Banner */}
+          <div className="bg-gradient-to-r from-blue-600 to-blue-700 rounded-2xl p-8 text-center">
+            <h3 className="text-2xl md:text-3xl font-black text-white">
+              시공 시작부터 마무리까지 완벽하고 확실하게 책임집니다.
+            </h3>
+          </div>
+        </div>
+      </section>
+
       {/* Company Strength */}
       <section className="py-20 px-6 bg-gray-50">
         <div className="max-w-6xl mx-auto">
@@ -416,71 +534,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Service Promise */}
-      <section className="py-20 px-6 bg-gradient-to-br from-orange-50 to-white">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-12">
-            <p className="text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">
-              OUR PROMISE
-            </p>
-            <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-4">
-              우리의 약속
-            </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              20년 경력을 바탕으로 고객과의 약속을 최우선으로 지킵니다
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-6 mb-8">
-            <div className="bg-white rounded-2xl p-6 border-2 border-orange-200 shadow-lg">
-              <div className="w-14 h-14 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Shield size={28} className="text-white" />
-              </div>
-              <h3 className="text-xl font-black text-gray-900 text-center mb-3">안전</h3>
-              <p className="text-sm text-gray-600 text-center leading-relaxed">
-                안전을 최대한 준수하여 서비스를 제공합니다
-              </p>
-            </div>
-
-            <div className="bg-white rounded-2xl p-6 border-2 border-orange-200 shadow-lg">
-              <div className="w-14 h-14 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Target size={28} className="text-white" />
-              </div>
-              <h3 className="text-xl font-black text-gray-900 text-center mb-3">환경</h3>
-              <p className="text-sm text-gray-600 text-center leading-relaxed">
-                환경을 최대한 준수하여 작업을 진행합니다
-              </p>
-            </div>
-
-            <div className="bg-white rounded-2xl p-6 border-2 border-orange-200 shadow-lg">
-              <div className="w-14 h-14 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-4">
-                <CheckCircle2 size={28} className="text-white" />
-              </div>
-              <h3 className="text-xl font-black text-gray-900 text-center mb-3">주의법규</h3>
-              <p className="text-sm text-gray-600 text-center leading-relaxed">
-                주의법규를 최대한 준수하며 조심히 작업합니다
-              </p>
-            </div>
-          </div>
-
-          {/* Main Promise Box */}
-          <div className="bg-gradient-to-r from-orange-500 to-orange-600 rounded-3xl p-10 text-center shadow-2xl">
-            <div className="max-w-3xl mx-auto">
-              <h3 className="text-3xl md:text-4xl font-black text-white mb-4">
-                점검에서 완성물까지 한번에 합니다
-              </h3>
-              <p className="text-orange-100 text-lg mb-6">
-                공사 약속시간을 일석이 지켜주로 노력하며, 원칙으로 하며 작업을 하겠습니다
-              </p>
-              <div className="inline-flex items-center gap-3 bg-white/20 backdrop-blur-sm text-white px-6 py-3 rounded-full border-2 border-white/30">
-                <Award size={24} />
-                <span className="font-black text-lg">경력 20년의 전문성</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Support Services */}
       <section className="py-20 px-6 bg-gray-50">
         <div className="max-w-6xl mx-auto">
@@ -568,59 +621,6 @@ export default function AboutPage() {
               <Phone size={20} />
               무료 상담 신청하기
             </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* Safety & Complaint Management */}
-      <section className="py-20 px-6 bg-gray-950 text-white">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-5xl font-black mb-6 leading-tight">
-              시공만큼 중요한 건 바로,<br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600">
-                안전 민원관리
-              </span>
-            </h2>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-6 mb-10">
-            <div className="bg-gray-900 border border-gray-800 rounded-2xl p-8 hover:border-orange-500 transition-all">
-              <div className="mb-4">
-                <span className="text-4xl font-black text-orange-400">01</span>
-              </div>
-              <h3 className="text-2xl font-black mb-4">시공의 시작은 &ldquo;안전계획&rdquo;부터</h3>
-              <p className="text-gray-400 leading-relaxed">
-                현장 주변의 위험 요소 분석부터 동선 파악, 공정별 위험 예측까지 사고를 사전에 방지할 수 있도록 철저한 안전 기반을 마련합니다.
-              </p>
-            </div>
-
-            <div className="bg-gray-900 border border-gray-800 rounded-2xl p-8 hover:border-orange-500 transition-all">
-              <div className="mb-4">
-                <span className="text-4xl font-black text-orange-400">02</span>
-              </div>
-              <h3 className="text-2xl font-black mb-4">시공 중 &ldquo;현장 안전관리&rdquo;는 기본</h3>
-              <p className="text-gray-400 leading-relaxed">
-                안전장비 착용 확인, 진입 금지구역 통제, 위험 작업 상시 감독까지 모든 공정에서 사고 없이 마무리될 수 있도록 철저히 관리합니다.
-              </p>
-            </div>
-
-            <div className="bg-gray-900 border border-gray-800 rounded-2xl p-8 hover:border-orange-500 transition-all">
-              <div className="mb-4">
-                <span className="text-4xl font-black text-orange-400">03</span>
-              </div>
-              <h3 className="text-2xl font-black mb-4">시공 품질만큼 중요한 &ldquo;민원관리&rdquo;</h3>
-              <p className="text-gray-400 leading-relaxed">
-                소음, 분진, 차량 통행 문제 등으로 인한 민원을 최소화하기 위해 이웃 주민 관리와 현장 상황까지 현장 작업자가 철저히 관리합니다.
-              </p>
-            </div>
-          </div>
-
-          {/* Bottom Banner */}
-          <div className="bg-gradient-to-r from-blue-600 to-blue-700 rounded-2xl p-8 text-center">
-            <h3 className="text-2xl md:text-3xl font-black text-white">
-              시공 시작부터 마무리까지 완벽하고 확실하게 책임집니다.
-            </h3>
           </div>
         </div>
       </section>
