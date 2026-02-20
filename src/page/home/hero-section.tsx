@@ -38,11 +38,17 @@ export default function HeroSection() {
 
   return (
     <section className="relative h-screen flex items-center justify-center overflow-hidden">
-      {/* Background image with darker overlay for better text contrast */}
-      <img
-        src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1920&q=85"
-        alt="철거 현장"
-        className="absolute inset-0 w-full h-full object-cover"
+      {/* Background YouTube Video */}
+      <iframe
+        src="https://www.youtube.com/embed/R-e5AnlOFZk?autoplay=1&mute=1&loop=1&playlist=R-e5AnlOFZk&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1"
+        allow="autoplay; encrypted-media"
+        className="absolute inset-0 w-full h-full object-cover pointer-events-none"
+        style={{
+          width: '100vw',
+          height: '100vh',
+          objectFit: 'cover',
+          transform: 'scale(1.5)',
+        }}
       />
 
       {/* Dark overlay */}
