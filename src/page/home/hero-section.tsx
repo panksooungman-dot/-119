@@ -39,19 +39,25 @@ export default function HeroSection() {
   return (
     <section className="relative h-screen flex items-center justify-center overflow-hidden">
       {/* Background YouTube Video */}
-      <iframe
-        src="https://www.youtube.com/embed/S95uqnd-7EU?autoplay=1&mute=1&loop=1&playlist=S95uqnd-7EU&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&cc_load_policy=0&iv_load_policy=3"
-        allow="autoplay; encrypted-media"
-        className="absolute inset-0 w-full h-full object-cover pointer-events-none"
-        style={{
-          width: '150%',
-          height: '150%',
-          objectFit: 'cover',
-          transform: 'scale(1.3) translateY(-10%)',
-          left: '-25%',
-          top: '-25%',
-        }}
-      />
+      <div className="absolute inset-0 overflow-hidden">
+        <iframe
+          src="https://www.youtube.com/embed/S95uqnd-7EU?autoplay=1&mute=1&loop=1&playlist=S95uqnd-7EU&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&cc_load_policy=0&iv_load_policy=3"
+          allow="autoplay; encrypted-media"
+          className="absolute pointer-events-none"
+          style={{
+            width: '177.77vh',
+            height: '56.25vw',
+            minHeight: '100%',
+            minWidth: '100%',
+            position: 'absolute',
+            top: '50%',
+            left: '50%',
+            transform: 'translate(-50%, -60%) scale(1.2)',
+          }}
+        />
+        {/* Bottom gradient to hide subtitles */}
+        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-gray-950 to-transparent pointer-events-none" />
+      </div>
 
       {/* Dark overlay */}
       <div ref={overlayRef} className="absolute inset-0 bg-gray-950" />
