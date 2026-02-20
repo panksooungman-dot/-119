@@ -416,6 +416,71 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Service Promise */}
+      <section className="py-20 px-6 bg-gradient-to-br from-orange-50 to-white">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12">
+            <p className="text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">
+              OUR PROMISE
+            </p>
+            <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-4">
+              우리의 약속
+            </h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              20년 경력을 바탕으로 고객과의 약속을 최우선으로 지킵니다
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-6 mb-8">
+            <div className="bg-white rounded-2xl p-6 border-2 border-orange-200 shadow-lg">
+              <div className="w-14 h-14 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Shield size={28} className="text-white" />
+              </div>
+              <h3 className="text-xl font-black text-gray-900 text-center mb-3">안전</h3>
+              <p className="text-sm text-gray-600 text-center leading-relaxed">
+                안전을 최대한 준수하여 서비스를 제공합니다
+              </p>
+            </div>
+
+            <div className="bg-white rounded-2xl p-6 border-2 border-orange-200 shadow-lg">
+              <div className="w-14 h-14 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Target size={28} className="text-white" />
+              </div>
+              <h3 className="text-xl font-black text-gray-900 text-center mb-3">환경</h3>
+              <p className="text-sm text-gray-600 text-center leading-relaxed">
+                환경을 최대한 준수하여 작업을 진행합니다
+              </p>
+            </div>
+
+            <div className="bg-white rounded-2xl p-6 border-2 border-orange-200 shadow-lg">
+              <div className="w-14 h-14 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                <CheckCircle2 size={28} className="text-white" />
+              </div>
+              <h3 className="text-xl font-black text-gray-900 text-center mb-3">주의법규</h3>
+              <p className="text-sm text-gray-600 text-center leading-relaxed">
+                주의법규를 최대한 준수하며 조심히 작업합니다
+              </p>
+            </div>
+          </div>
+
+          {/* Main Promise Box */}
+          <div className="bg-gradient-to-r from-orange-500 to-orange-600 rounded-3xl p-10 text-center shadow-2xl">
+            <div className="max-w-3xl mx-auto">
+              <h3 className="text-3xl md:text-4xl font-black text-white mb-4">
+                점검에서 완성물까지 한번에 합니다
+              </h3>
+              <p className="text-orange-100 text-lg mb-6">
+                공사 약속시간을 일석이 지켜주로 노력하며, 원칙으로 하며 작업을 하겠습니다
+              </p>
+              <div className="inline-flex items-center gap-3 bg-white/20 backdrop-blur-sm text-white px-6 py-3 rounded-full border-2 border-white/30">
+                <Award size={24} />
+                <span className="font-black text-lg">경력 20년의 전문성</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Core Values */}
       <section className="py-20 px-6 bg-white" ref={valuesRef}>
         <div className="max-w-7xl mx-auto">
