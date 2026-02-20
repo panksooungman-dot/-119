@@ -481,6 +481,97 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Support Services */}
+      <section className="py-20 px-6 bg-gray-50">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12">
+            <p className="text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">
+              SUPPORT SERVICES
+            </p>
+            <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-4">
+              추가 지원 서비스
+            </h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              철거뿐만 아니라 폐업 관련 다양한 지원 서비스를 제공합니다
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            <div className="bg-white rounded-2xl p-8 border-2 border-orange-100 hover:shadow-xl transition-all">
+              <div className="w-12 h-12 bg-orange-500 rounded-xl flex items-center justify-center mb-4">
+                <CheckCircle2 size={24} className="text-white" />
+              </div>
+              <h3 className="text-2xl font-black text-gray-900 mb-4">개인 사업자 지원</h3>
+              <p className="text-gray-600 leading-relaxed mb-4">
+                폐업 시 필요한 각종 지원금 신청부터 정산까지 전문 컨설팅을 제공합니다.
+              </p>
+              <ul className="space-y-2 text-sm text-gray-600">
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>폐업지원금 신청 대행 서비스</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>각종 정부 지원금 안내 및 신청</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>폐업 관련 서류 작성 지원</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>보증금 반환 절차 도움</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-white rounded-2xl p-8 border-2 border-orange-100 hover:shadow-xl transition-all">
+              <div className="w-12 h-12 bg-orange-500 rounded-xl flex items-center justify-center mb-4">
+                <Award size={24} className="text-white" />
+              </div>
+              <h3 className="text-2xl font-black text-gray-900 mb-4">원스톱 폐업 서비스</h3>
+              <p className="text-gray-600 leading-relaxed mb-4">
+                철거부터 폐업 정산까지 한 번에 처리하는 토탈 솔루션을 제공합니다.
+              </p>
+              <ul className="space-y-2 text-sm text-gray-600">
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>철거 + 원상복구 일괄 처리</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>폐기물 처리 및 정산</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>금속 스크랩 현금 정산</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-orange-500 font-bold">•</span>
+                  <span>사후 관리 및 상담</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          {/* CTA Box */}
+          <div className="mt-8 bg-gradient-to-br from-orange-500 to-orange-600 rounded-2xl p-8 text-center text-white">
+            <h3 className="text-2xl font-black mb-3">폐업 관련 지원이 필요하신가요?</h3>
+            <p className="text-orange-100 mb-6 max-w-2xl mx-auto">
+              철거부터 폐업지원금, 정산까지 모든 과정을 전문가가 함께 합니다.
+              지금 바로 상담받으세요.
+            </p>
+            <Link
+              href="/application"
+              className="inline-flex items-center gap-2 bg-white text-orange-600 font-black px-8 py-3 rounded-xl hover:bg-orange-50 transition-colors"
+            >
+              <Phone size={20} />
+              무료 상담 신청하기
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Core Values */}
       <section className="py-20 px-6 bg-white" ref={valuesRef}>
         <div className="max-w-7xl mx-auto">
