@@ -19,6 +19,7 @@ function Header() {
     { href: '#services', label: '서비스' },
     { href: '#portfolio', label: '시공사례' },
     { href: '#process', label: '진행절차' },
+    { href: '/closure-fund', label: '폐업지원금' },
     { href: '/about', label: '회사소개' },
     { href: '#contact', label: '문의하기' },
   ]
