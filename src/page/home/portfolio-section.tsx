@@ -87,22 +87,32 @@ export default function PortfolioSection() {
   return (
     <section id="portfolio" className="py-24 px-6 bg-gray-50">
       <div className="max-w-7xl mx-auto" ref={sectionRef}>
-        <div className="mb-12">
-          <p className="title-anim text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">경기금속.철거업체</p>
-          <h2 className="title-anim text-3xl md:text-5xl font-black text-gray-900 mb-6">
+        {/* Header */}
+        <div className="text-center mb-16">
+          <div className="inline-block mb-4">
+            <p className="title-anim text-orange-500 text-sm font-bold tracking-widest uppercase px-6 py-2 bg-orange-50 rounded-full border-2 border-orange-200">
+              경기금속.철거업체
+            </p>
+          </div>
+          <h2 className="title-anim text-4xl md:text-6xl font-black text-gray-900 mb-4 leading-tight">
             완성된 <span className="text-orange-500">시공사례</span>
           </h2>
+          <p className="text-gray-600 text-lg md:text-xl max-w-2xl mx-auto">
+            20년 경력의 전문성으로 완성한 3,800개 이상의 프로젝트
+          </p>
+        </div>
 
-          {/* Category filter */}
-          <div className="grid grid-cols-2 md:grid-cols-5 gap-3 md:gap-4">
+        {/* Category filter */}
+        <div className="mb-12">
+          <div className="grid grid-cols-2 md:grid-cols-5 gap-3 md:gap-4 max-w-5xl mx-auto">
             {categories.map((cat) => (
               <button
                 key={cat}
                 onClick={() => setActiveCategory(cat)}
-                className={`px-6 py-4 md:py-5 text-base md:text-lg font-bold transition-all duration-300 rounded-lg whitespace-nowrap ${
+                className={`px-6 py-4 md:py-5 text-base md:text-lg font-bold transition-all duration-300 rounded-xl whitespace-nowrap ${
                   activeCategory === cat
-                    ? 'bg-orange-500 text-white shadow-lg scale-105'
-                    : 'bg-gray-900 text-white hover:bg-gray-800 shadow-md'
+                    ? 'bg-orange-500 text-white shadow-xl scale-105 ring-4 ring-orange-200'
+                    : 'bg-gray-900 text-white hover:bg-gray-800 shadow-lg hover:scale-102'
                 }`}
               >
                 {cat}
