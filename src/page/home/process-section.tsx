@@ -59,7 +59,7 @@ export default function ProcessSection() {
   }, [])
 
   return (
-    <section id="process" className="py-24 px-6 bg-gray-900">
+    <section id="process" className="py-24 px-6 bg-gradient-to-b from-white via-gray-50 to-gray-100">
       <div className="max-w-7xl mx-auto">
         <div className="grid md:grid-cols-2 gap-16 items-center">
           {/* Left: Image */}
@@ -81,8 +81,8 @@ export default function ProcessSection() {
 
           {/* Right: Process steps */}
           <div ref={sectionRef}>
-            <p className="text-orange-400 text-sm font-bold tracking-widest uppercase mb-3">진행절차</p>
-            <h2 className="text-3xl md:text-4xl font-black text-white mb-10 leading-tight">
+            <p className="text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">진행절차</p>
+            <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-10 leading-tight">
               4단계로 완성되는
               <br />
               안심 철거 서비스
@@ -105,10 +105,10 @@ export default function ProcessSection() {
                       </div>
                       <div className="pt-1.5">
                         <div className="flex items-center gap-2 mb-1">
-                          <span className="text-xs font-black text-orange-400">STEP {step.step}</span>
+                          <span className="text-xs font-black text-orange-500">STEP {step.step}</span>
                         </div>
-                        <h3 className="text-lg font-black text-white mb-1">{step.title}</h3>
-                        <p className="text-gray-300 text-sm leading-relaxed">{step.description}</p>
+                        <h3 className="text-lg font-black text-gray-900 mb-1">{step.title}</h3>
+                        <p className="text-gray-600 text-sm leading-relaxed">{step.description}</p>
                       </div>
                     </div>
                   )
@@ -119,57 +119,57 @@ export default function ProcessSection() {
         </div>
 
         {/* 경기금속.철거업체의 약속 섹션 */}
-        <div className="mt-24">
+        <div className="mt-24 bg-gradient-to-b from-gray-100 to-white -mx-6 px-6 py-16 rounded-3xl">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-black text-white mb-3">
-              경기금속.철거업체의 <span className="text-orange-400">약속</span>
+            <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-3">
+              경기금속.철거업체의 <span className="text-orange-500">약속</span>
             </h2>
-            <p className="text-gray-400 text-base">
+            <p className="text-gray-600 text-base">
               첫 견적부터 마무리까지 책임감 있게 처리하겠습니다.
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-4 max-w-5xl mx-auto">
             {/* Card 01 */}
-            <div className="bg-gray-800 p-6 rounded-xl border border-gray-700">
-              <span className="text-3xl font-black text-blue-400">01</span>
-              <h3 className="text-lg font-bold text-white mt-2 mb-2">
-                <span className="text-blue-400">추가요금 없음</span>
+            <div className="bg-white p-6 rounded-xl border-2 border-orange-100 shadow-sm hover:shadow-md transition-shadow">
+              <span className="text-3xl font-black text-orange-500">01</span>
+              <h3 className="text-lg font-bold text-gray-900 mt-2 mb-2">
+                <span className="text-orange-500">추가요금 없음</span>
               </h3>
-              <p className="text-gray-400 text-sm">
+              <p className="text-gray-600 text-sm">
                 방문 견적 내에서 정직하게 시공하며, 고객님의 동의 없는 추가요금은 일절 발생하지 않습니다.
               </p>
             </div>
 
             {/* Card 02 */}
-            <div className="bg-gray-800 p-6 rounded-xl border border-gray-700">
-              <span className="text-3xl font-black text-blue-400">02</span>
-              <h3 className="text-lg font-bold text-white mt-2 mb-2">
-                <span className="text-blue-400">전문 시공 보장</span>
+            <div className="bg-white p-6 rounded-xl border-2 border-orange-100 shadow-sm hover:shadow-md transition-shadow">
+              <span className="text-3xl font-black text-orange-500">02</span>
+              <h3 className="text-lg font-bold text-gray-900 mt-2 mb-2">
+                <span className="text-orange-500">전문 시공 보장</span>
               </h3>
-              <p className="text-gray-400 text-sm">
+              <p className="text-gray-600 text-sm">
                 시공자격, 시공장비, 전문인력을 갖추고 저렴한 견적과 완성도 높은 작업을 책임집니다.
               </p>
             </div>
 
             {/* Card 03 */}
-            <div className="bg-gray-800 p-6 rounded-xl border border-gray-700">
-              <span className="text-3xl font-black text-blue-400">03</span>
-              <h3 className="text-lg font-bold text-white mt-2 mb-2">
-                <span className="text-blue-400">1:1 전담 매니저</span>
+            <div className="bg-white p-6 rounded-xl border-2 border-orange-100 shadow-sm hover:shadow-md transition-shadow">
+              <span className="text-3xl font-black text-orange-500">03</span>
+              <h3 className="text-lg font-bold text-gray-900 mt-2 mb-2">
+                <span className="text-orange-500">1:1 전담 매니저</span>
               </h3>
-              <p className="text-gray-400 text-sm">
+              <p className="text-gray-600 text-sm">
                 계약부터 시공 마무리, 사후 A/S까지 한순간도 놓치지 않고 전담 매니저가 함께합니다.
               </p>
             </div>
 
             {/* Card 04 */}
-            <div className="bg-gray-800 p-6 rounded-xl border border-gray-700">
-              <span className="text-3xl font-black text-blue-400">04</span>
-              <h3 className="text-lg font-bold text-white mt-2 mb-2">
-                <span className="text-blue-400">폐업지원금 600만원</span>
+            <div className="bg-white p-6 rounded-xl border-2 border-orange-100 shadow-sm hover:shadow-md transition-shadow">
+              <span className="text-3xl font-black text-orange-500">04</span>
+              <h3 className="text-lg font-bold text-gray-900 mt-2 mb-2">
+                <span className="text-orange-500">폐업지원금 600만원</span>
               </h3>
-              <p className="text-gray-400 text-sm">
+              <p className="text-gray-600 text-sm">
                 정부 지원금 신청 처리 절차부터 수령까지 전 과정을 책임집니다.
               </p>
             </div>
