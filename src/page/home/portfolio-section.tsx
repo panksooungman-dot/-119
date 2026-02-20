@@ -88,10 +88,15 @@ export default function PortfolioSection() {
     <section id="portfolio" className="py-24 px-6 bg-gray-50">
       <div className="max-w-7xl mx-auto" ref={sectionRef}>
         <div className="mb-12">
-          <p className="title-anim text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">시공사례</p>
-          <h2 className="title-anim text-3xl md:text-5xl font-black text-gray-900 mb-6">
-            완성된 시공사례
+          <p className="title-anim text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">PORTFOLIO</p>
+          <h2 className="title-anim text-3xl md:text-5xl font-black text-gray-900 mb-4">
+            3,800건 이상의 신뢰,
+            <br />
+            <span className="text-orange-500">실제 시공 현장</span>을 확인하세요
           </h2>
+          <p className="text-gray-600 text-base md:text-lg">
+            20년간 축적된 노하우와 전문성으로 완성한 프로젝트를 만나보세요
+          </p>
 
           {/* Category filter */}
           <div className="grid grid-cols-2 md:grid-cols-5 gap-3 md:gap-4">
