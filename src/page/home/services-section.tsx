@@ -67,10 +67,11 @@ export default function ServicesSection() {
           }}
         >
           {services.map((service, index) => {
+            const Icon = iconMap[service.icon]
             return (
               <div
                 key={service.id}
-                className="service-card group relative overflow-hidden bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 flex-shrink-0 w-[280px] snap-center"
+                className="service-card group relative overflow-hidden bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 flex-shrink-0 w-[320px] snap-center"
               >
                 {/* Image */}
                 <div className="h-[200px] overflow-hidden rounded-t-2xl">
@@ -82,23 +83,41 @@ export default function ServicesSection() {
                 </div>
 
                 {/* Content */}
-                <div className="p-6 text-center">
-                  <h3 className="text-lg font-bold text-gray-900 mb-4">
-                    {service.title}
-                  </h3>
+                <div className="p-6">
+                  <div className="flex items-center gap-3 mb-3">
+                    <div className="w-8 h-8 bg-orange-500 flex items-center justify-center flex-shrink-0">
+                      <Icon size={16} className="text-white" />
+                    </div>
+                    <h3 className="text-lg font-black text-gray-900">
+                      {service.title}
+                    </h3>
+                  </div>
+
+                  <p className="text-gray-600 text-sm leading-relaxed mb-4">
+                    {service.description}
+                  </p>
+
+                  <ul className="space-y-2 mb-4">
+                    {service.features.map((f) => (
+                      <li key={f} className="flex items-start gap-2 text-xs text-gray-500">
+                        <span className="w-1 h-1 bg-orange-500 rounded-full flex-shrink-0 mt-1.5" />
+                        <span>{f}</span>
+                      </li>
+                    ))}
+                  </ul>
 
                   {/* Divider */}
-                  <div className="w-12 h-0.5 bg-gray-300 mx-auto mb-4" />
+                  <div className="w-full h-px bg-gray-200 mb-4" />
 
                   {/* VIEW Button */}
                   <button
-                    className={`px-6 py-2 rounded-full text-xs font-bold uppercase transition-all duration-200 ${
+                    className={`w-full py-2.5 rounded-lg text-xs font-bold uppercase transition-all duration-200 ${
                       index === 3
                         ? 'bg-orange-500 text-white hover:bg-orange-600'
                         : 'bg-gray-900 text-white hover:bg-gray-800'
                     }`}
                   >
-                    VIEW
+                    자세히 보기
                   </button>
                 </div>
               </div>
