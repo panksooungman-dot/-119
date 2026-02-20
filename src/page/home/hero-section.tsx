@@ -57,9 +57,9 @@ export default function HeroSection() {
       {/* Orange accent line */}
       <div className="absolute left-0 top-0 bottom-0 w-1.5 bg-orange-500" />
 
-      <div className="relative z-10 text-center text-white px-6 max-w-6xl mx-auto">
-        <div className="inline-block bg-orange-500 text-white text-xs font-bold tracking-widest px-4 py-1.5 mb-6 uppercase rounded-sm">
-          인천·경기 NO.1 철거 전문
+      <div className="relative z-10 text-center text-white px-6 max-w-5xl mx-auto">
+        <div className="inline-block bg-orange-500 text-white text-xs font-bold tracking-widest px-4 py-1.5 mb-6 uppercase">
+          전문 철거 · 금속 처리
         </div>
 
         <h1
@@ -67,32 +67,32 @@ export default function HeroSection() {
           className="text-4xl md:text-6xl lg:text-7xl font-black leading-tight mb-6"
           style={{ textShadow: '0 4px 20px rgba(0,0,0,0.5)' }}
         >
-          20년 경력, 3,800건 이상 시공
+          안전하고 신속한 철거,
           <br />
-          <span className="text-orange-400">안전하고 확실한</span> 철거 전문가
+          <span className="text-orange-400">{companyInfo.name}</span>
         </h1>
 
         <p
           ref={subRef}
-          className="text-xl md:text-2xl text-gray-200 mb-8 max-w-3xl mx-auto leading-relaxed font-semibold"
+          className="text-lg md:text-xl text-gray-300 mb-10 max-w-2xl mx-auto leading-relaxed"
         >
-          안전한 시공과 합리적인 가격으로 신뢰받는 철거 전문 업체입니다
+          {companyInfo.subSlogan}
         </p>
 
         <div ref={ctaRef} className="flex flex-col sm:flex-row gap-4 justify-center">
-          <a
-            href={`tel:${companyInfo.phone}`}
-            className="flex items-center justify-center gap-2 bg-orange-500 hover:bg-orange-600 text-white font-black px-10 py-5 text-lg rounded-lg transition-all duration-200 hover:scale-105 shadow-xl"
-          >
-            <Phone size={22} />
-            바로 전화 문의
-          </a>
           <Link
             href="/application"
-            className="flex items-center justify-center gap-2 bg-white/10 backdrop-blur-sm hover:bg-white/20 text-white border-2 border-white/30 font-black px-10 py-5 text-lg rounded-lg transition-all duration-200 hover:scale-105 shadow-xl"
+            className="flex items-center justify-center gap-2 bg-orange-500 hover:bg-orange-600 text-white font-bold px-8 py-4 text-base transition-all duration-200 hover:scale-105"
           >
-            무료 견적 신청
+            <Phone size={18} />
+            3초만에 견적문의
           </Link>
+          <a
+            href="#contact"
+            className="flex items-center justify-center gap-2 border-2 border-white text-white hover:bg-white hover:text-gray-900 font-bold px-8 py-4 text-base transition-all duration-200"
+          >
+            무료 견적 문의
+          </a>
         </div>
       </div>
 
