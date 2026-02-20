@@ -88,7 +88,7 @@ export default function PortfolioSection() {
     <section id="portfolio" className="py-24 px-6 bg-gray-50">
       <div className="max-w-7xl mx-auto" ref={sectionRef}>
         <div className="mb-12">
-          <p className="title-anim text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">시공사례</p>
+          <p className="title-anim text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">경기금속.철거업체</p>
           <h2 className="title-anim text-3xl md:text-5xl font-black text-gray-900 mb-6">
             완성된 <span className="text-orange-500">시공사례</span>
           </h2>
