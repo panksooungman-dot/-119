@@ -60,56 +60,62 @@ export default function ServicesSection() {
 
         <div
           ref={sectionRef}
-          className="flex overflow-x-auto gap-6 pb-4 snap-x snap-mandatory scroll-smooth hide-scrollbar"
+          className="flex overflow-x-auto gap-4 pb-8 snap-x snap-mandatory scroll-smooth hide-scrollbar px-4 -mx-4"
           style={{
             scrollbarWidth: 'none',
             msOverflowStyle: 'none',
           }}
         >
-          {services.map((service) => {
-            const Icon = iconMap[service.icon]
+          {services.map((service, index) => {
             return (
               <div
                 key={service.id}
-                className="service-card group relative overflow-hidden bg-gray-50 hover:bg-gray-900 transition-colors duration-300 flex-shrink-0 w-[85vw] sm:w-[400px] snap-center"
+                className="service-card group relative overflow-hidden bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 flex-shrink-0 w-[280px] snap-center"
               >
                 {/* Image */}
-                <div className="h-48 overflow-hidden">
+                <div className="h-[200px] overflow-hidden rounded-t-2xl">
                   <img
                     src={service.image}
                     alt={service.title}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                   />
                 </div>
 
                 {/* Content */}
-                <div className="p-6">
-                  <div className="flex items-center gap-3 mb-3">
-                    <div className="w-8 h-8 bg-orange-500 flex items-center justify-center flex-shrink-0">
-                      <Icon size={16} className="text-white" />
-                    </div>
-                    <h3 className="text-lg font-black text-gray-900 group-hover:text-white transition-colors">
-                      {service.title}
-                    </h3>
-                  </div>
-                  <p className="text-gray-500 group-hover:text-gray-400 text-sm leading-relaxed mb-4 transition-colors">
-                    {service.description}
-                  </p>
-                  <ul className="space-y-1.5">
-                    {service.features.map((f) => (
-                      <li key={f} className="flex items-center gap-2 text-xs text-gray-400 group-hover:text-gray-500">
-                        <span className="w-1 h-1 bg-orange-500 rounded-full flex-shrink-0" />
-                        {f}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+                <div className="p-6 text-center">
+                  <h3 className="text-lg font-bold text-gray-900 mb-4">
+                    {service.title}
+                  </h3>
 
-                {/* Orange bottom accent */}
-                <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-orange-500 scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
+                  {/* Divider */}
+                  <div className="w-12 h-0.5 bg-gray-300 mx-auto mb-4" />
+
+                  {/* VIEW Button */}
+                  <button
+                    className={`px-6 py-2 rounded-full text-xs font-bold uppercase transition-all duration-200 ${
+                      index === 3
+                        ? 'bg-orange-500 text-white hover:bg-orange-600'
+                        : 'bg-gray-900 text-white hover:bg-gray-800'
+                    }`}
+                  >
+                    VIEW
+                  </button>
+                </div>
               </div>
             )
           })}
+        </div>
+
+        {/* Scroll indicator dots */}
+        <div className="flex justify-center gap-2 mt-6">
+          {services.map((_, index) => (
+            <div
+              key={index}
+              className={`h-2 rounded-full transition-all ${
+                index === 0 ? 'w-8 bg-orange-500' : 'w-2 bg-gray-300'
+              }`}
+            />
+          ))}
         </div>
 
         <div className="mt-10 text-center">
