@@ -45,16 +45,16 @@ export default function AboutSection() {
               <span className="text-orange-400">최고의 철거 전문팀</span>
             </h2>
             <p className="about-anim text-gray-400 text-base leading-relaxed mb-8">
-              {companyInfo.name}은 20년 이상의 풍부한 경험을 바탕으로 건물 철거, 인테리어 철거, 금속 스크랩 처리까지 모든 철거 분야에서 전문성을 인정받고 있습니다. 안전을 최우선으로 하며, 투명한 견적과 신속한 시공으로 고객 신뢰를 쌓아왔습니다.
+              {companyInfo.name}은 20년 이상의 풍부한 경험을 바탕으로 건물 철거, 인테리어 철거, 금속 스크랩 처리까지 모든 철거 분야에서 전문성을 인정받고 있습니다. 무료 견적, 합리적인 가격, 신속한 대응으로 고객 만족을 최우선으로 합니다.
             </p>
-            <div className="about-anim grid grid-cols-2 gap-4">
+            <div className="about-anim grid grid-cols-1 sm:grid-cols-2 gap-3">
               {reasons.map((reason) => (
-                <div key={reason.title} className="bg-gray-900 p-5">
-                  <div className="flex items-start gap-3 mb-2">
-                    <CheckCircle2 size={18} className="text-orange-500 flex-shrink-0 mt-0.5" />
-                    <h3 className="text-sm font-black">{reason.title}</h3>
+                <div key={reason.title} className="bg-gray-900 p-4 rounded-lg hover:bg-gray-800 transition-colors">
+                  <div className="flex items-start gap-2.5 mb-1.5">
+                    <CheckCircle2 size={16} className="text-orange-500 flex-shrink-0 mt-0.5" />
+                    <h3 className="text-sm font-black leading-tight">{reason.title}</h3>
                   </div>
-                  <p className="text-xs text-gray-400 leading-relaxed pl-7">{reason.description}</p>
+                  <p className="text-xs text-gray-400 leading-relaxed pl-6">{reason.description}</p>
                 </div>
               ))}
             </div>
