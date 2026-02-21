@@ -7,7 +7,7 @@ import { Phone, FileText, Hammer, CircleDollarSign } from 'lucide-react'
 const menuItems = [
   {
     id: 'estimate',
-    label: '3초견적',
+    label: '무료견적',
     icon: FileText,
     href: '/application',
     highlight: true,
