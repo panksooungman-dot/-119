@@ -270,6 +270,111 @@ export default function ServicesSection() {
                   </ul>
                 </div>
 
+                {/* Service Details - Only for 건물 완전 철거 */}
+                {selectedService.id === 1 && (
+                  <div className="border-t border-gray-200 pt-6 mb-8">
+                    <h3 className="text-xl font-black text-gray-900 mb-6">세부 서비스 안내</h3>
+                    <div className="space-y-8">
+                      {/* 01 건축물 완파 */}
+                      <div className="flex flex-col md:flex-row gap-6 items-start">
+                        <div className="flex-shrink-0 w-full md:w-[400px]">
+                          <img
+                            src="/services/building-01.jpg"
+                            alt="건축물 완파"
+                            className="w-full h-[250px] object-cover rounded-xl shadow-lg"
+                          />
+                        </div>
+                        <div className="flex-1">
+                          <div className="flex items-center gap-3 mb-3">
+                            <span className="text-4xl font-black text-orange-500">01</span>
+                            <h4 className="text-2xl font-black text-gray-900">
+                              <span className="text-orange-500">건축물</span> 완파
+                            </h4>
+                          </div>
+                          <p className="text-gray-700 leading-relaxed mb-3">
+                            "건물 완파"는 건물을 완전히 철거하거나 파괴하는 것을 의미합니다. 이는 일반적으로 건축물의 수명이 다했거나, 재건축, 안전 문제 등으로 인해 진행됩니다. 철거 과정은 내부 철거, 외장재 해체, 골조 해체, 기초 해체 등의 단계를 거치며, 마지막에는 폐기물 처리까지 완료해야 합니다.
+                          </p>
+                          <p className="text-gray-700 leading-relaxed">
+                            각종 폐기물 처리를 깔끔하게 수거하여 드립니다.
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* 02 공장 철거 */}
+                      <div className="flex flex-col md:flex-row gap-6 items-start">
+                        <div className="flex-shrink-0 w-full md:w-[400px]">
+                          <img
+                            src="/services/building-02.jpg"
+                            alt="공장 철거"
+                            className="w-full h-[250px] object-cover rounded-xl shadow-lg"
+                          />
+                        </div>
+                        <div className="flex-1">
+                          <div className="flex items-center gap-3 mb-3">
+                            <span className="text-4xl font-black text-orange-500">02</span>
+                            <h4 className="text-2xl font-black text-gray-900">
+                              <span className="text-orange-500">공장</span> 철거
+                            </h4>
+                          </div>
+                          <p className="text-gray-700 leading-relaxed mb-3">
+                            철거비용을 책정할때 작업환경, 장비사용여부, 인건비, 폐기물처리비 등 작업의 현태 및 난이도 등 여러가지 조건에 따라서 견적이 책정됩니다
+                          </p>
+                          <p className="text-gray-700 leading-relaxed">
+                            여기에 따른 폐기물 처리까지 완벽하게 처리하여드립니다.
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* 03 아파트 철거 */}
+                      <div className="flex flex-col md:flex-row gap-6 items-start">
+                        <div className="flex-shrink-0 w-full md:w-[400px]">
+                          <img
+                            src="/services/building-03.jpg"
+                            alt="아파트 철거"
+                            className="w-full h-[250px] object-cover rounded-xl shadow-lg"
+                          />
+                        </div>
+                        <div className="flex-1">
+                          <div className="flex items-center gap-3 mb-3">
+                            <span className="text-4xl font-black text-orange-500">03</span>
+                            <h4 className="text-2xl font-black text-gray-900">
+                              <span className="text-orange-500">아파트</span> 철거
+                            </h4>
+                          </div>
+                          <p className="text-gray-700 leading-relaxed">
+                            기계식 공법에 비해 철거 기간을 대폭 줄일 수 있고 비용도 30% 이상 절감되며 더 안전하다는 평가를 받습니다.
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* 04 주택 철거 */}
+                      <div className="flex flex-col md:flex-row gap-6 items-start">
+                        <div className="flex-shrink-0 w-full md:w-[400px]">
+                          <img
+                            src="/services/building-04.jpg"
+                            alt="주택 철거"
+                            className="w-full h-[250px] object-cover rounded-xl shadow-lg"
+                          />
+                        </div>
+                        <div className="flex-1">
+                          <div className="flex items-center gap-3 mb-3">
+                            <span className="text-4xl font-black text-orange-500">04</span>
+                            <h4 className="text-2xl font-black text-gray-900">
+                              <span className="text-orange-500">주택</span> 철거
+                            </h4>
+                          </div>
+                          <p className="text-gray-700 leading-relaxed mb-3">
+                            주택 철거는 건축물 해체 신고와 절차를 따라야 하며, 폐기물 처리와 안전 관리에 유의해야 합니다. 철거 비용은 건물의 규모, 구조, 폐기물 처리 등에 따라 달라질 수 있습니다.
+                          </p>
+                          <p className="text-gray-700 leading-relaxed">
+                            각종 폐기물처리를 깔끔하게 처리하여 드립니다.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                )}
+
                 {/* Service Details - Only for 인테리어 철거 */}
                 {selectedService.id === 2 && (
                   <div className="border-t border-gray-200 pt-6 mb-8">
