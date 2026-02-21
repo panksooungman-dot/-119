@@ -33,129 +33,87 @@ export default function ContactSection() {
   }, [])
 
   return (
-    <section id="contact" className="py-24 px-6 bg-white">
+    <section id="contact" className="py-24 px-6 bg-gradient-to-b from-gray-50 to-white">
       <div className="max-w-7xl mx-auto" ref={sectionRef}>
-        <div className="text-center mb-16">
-          <p className="contact-anim text-orange-500 text-sm font-bold tracking-widest uppercase mb-4">문의하기</p>
-          <h2 className="contact-anim text-4xl md:text-6xl font-black text-gray-900 mb-6">
-            지금 바로 <span className="text-orange-500">문의하세요</span>
+        <div className="text-center mb-20">
+          <p className="contact-anim text-orange-500 text-sm font-bold tracking-widest uppercase mb-4">CONTACT US</p>
+          <h2 className="contact-anim text-5xl md:text-7xl font-black text-gray-900 mb-6 leading-tight">
+            <span className="text-orange-500">무료 견적</span> 받아보세요
           </h2>
-          <p className="contact-anim text-gray-600 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
-            현장 방문 견적은 무료입니다. 부담 없이 연락주세요.
+          <p className="contact-anim text-gray-600 text-xl md:text-2xl max-w-3xl mx-auto leading-relaxed">
+            전화 한 통이면 끝! 지금 바로 상담받으세요
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8">
-          {/* Contact Info */}
-          <div className="contact-anim space-y-5">
-            <div className="bg-orange-500 p-10 text-white rounded-lg">
-              <h3 className="text-2xl font-black mb-8">연락처 정보</h3>
-              <div className="space-y-6">
-                <div className="flex items-start gap-4">
-                  <Phone size={24} className="flex-shrink-0 mt-1" />
-                  <div>
-                    <p className="text-sm font-bold text-orange-200 mb-2">전화 문의</p>
-                    <p className="text-2xl font-black">{companyInfo.phone}</p>
-                    <p className="text-sm text-orange-200 mt-2">전화 연결 즉시 상담 가능</p>
-                  </div>
+        {/* Main CTA Buttons - Featured */}
+        <div className="contact-anim grid md:grid-cols-2 gap-6 max-w-4xl mx-auto mb-20">
+          <a
+            href={`tel:${companyInfo.phone}`}
+            className="group relative bg-orange-500 hover:bg-orange-600 text-white p-10 rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-300 hover:scale-105 overflow-hidden"
+          >
+            <div className="absolute top-0 right-0 w-40 h-40 bg-white/10 rounded-full -mr-20 -mt-20 group-hover:scale-150 transition-transform duration-500" />
+            <div className="relative z-10">
+              <div className="flex items-center gap-4 mb-4">
+                <div className="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center">
+                  <Phone size={32} className="text-white" />
                 </div>
-                <div className="flex items-start gap-4">
-                  <MapPin size={24} className="flex-shrink-0 mt-1" />
-                  <div>
-                    <p className="text-sm font-bold text-orange-200 mb-2">주소</p>
-                    <p className="text-base font-bold leading-relaxed">{companyInfo.address}</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <Clock size={24} className="flex-shrink-0 mt-1" />
-                  <div>
-                    <p className="text-sm font-bold text-orange-200 mb-2">운영시간</p>
-                    <p className="text-base font-bold">{companyInfo.businessHours}</p>
-                    <p className="text-sm text-orange-200 mt-2">긴급 철거는 24시간 대응</p>
-                  </div>
+                <div className="text-left">
+                  <p className="text-sm font-bold text-orange-100 mb-1">지금 바로 전화</p>
+                  <p className="text-3xl font-black">{companyInfo.phone}</p>
                 </div>
               </div>
+              <p className="text-base text-orange-100">즉시 상담 가능 · 연중무휴</p>
             </div>
+          </a>
 
-            {/* CTA Buttons */}
-            <div className="grid grid-cols-2 gap-4">
-              <a
-                href={`tel:${companyInfo.phone}`}
-                className="flex flex-col items-center justify-center gap-3 bg-gray-900 text-white py-6 font-black hover:bg-gray-800 transition-colors rounded-lg shadow-lg hover:scale-105 duration-200"
-              >
-                <Phone size={24} />
-                <span className="text-base">전화 문의</span>
-              </a>
-              <a
-                href="https://open.kakao.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex flex-col items-center justify-center gap-3 bg-yellow-400 text-gray-900 py-6 font-black hover:bg-yellow-500 transition-colors rounded-lg shadow-lg hover:scale-105 duration-200"
-              >
-                <MessageCircle size={24} />
-                <span className="text-base">카카오톡 문의</span>
-              </a>
+          <a
+            href="https://open.kakao.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group relative bg-yellow-400 hover:bg-yellow-500 text-gray-900 p-10 rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-300 hover:scale-105 overflow-hidden"
+          >
+            <div className="absolute top-0 right-0 w-40 h-40 bg-black/5 rounded-full -mr-20 -mt-20 group-hover:scale-150 transition-transform duration-500" />
+            <div className="relative z-10">
+              <div className="flex items-center gap-4 mb-4">
+                <div className="w-16 h-16 bg-black/10 rounded-full flex items-center justify-center">
+                  <MessageCircle size={32} className="text-gray-900" />
+                </div>
+                <div className="text-left">
+                  <p className="text-sm font-bold text-gray-700 mb-1">카카오톡으로</p>
+                  <p className="text-3xl font-black">간편 상담</p>
+                </div>
+              </div>
+              <p className="text-base text-gray-700">24시간 메시지 접수</p>
             </div>
+          </a>
+        </div>
+
+        {/* Contact Info Cards */}
+        <div className="contact-anim grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+          <div className="bg-white p-8 rounded-xl shadow-lg border-2 border-gray-100 hover:border-orange-200 transition-colors">
+            <div className="w-14 h-14 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+              <Phone size={28} className="text-orange-500" />
+            </div>
+            <h3 className="text-sm font-bold text-orange-500 mb-2">전화번호</h3>
+            <p className="text-2xl font-black text-gray-900 mb-2">{companyInfo.phone}</p>
+            <p className="text-sm text-gray-600">평일 09:00 - 18:00</p>
           </div>
 
-          {/* Quick Inquiry Form */}
-          <div className="contact-anim bg-gray-50 p-8">
-            <h3 className="text-xl font-black text-gray-900 mb-6">빠른 견적 문의</h3>
-            <form
-              onSubmit={(e) => {
-                e.preventDefault()
-                alert('문의가 접수되었습니다. 빠른 시간 내에 연락드리겠습니다.')
-              }}
-              className="space-y-4"
-            >
-              <div>
-                <label className="block text-xs font-bold text-gray-700 mb-1.5">이름 *</label>
-                <input
-                  type="text"
-                  required
-                  placeholder="성함을 입력해주세요"
-                  className="w-full border border-gray-200 bg-white px-4 py-3 text-sm focus:outline-none focus:border-orange-500 transition-colors"
-                />
-              </div>
-              <div>
-                <label className="block text-xs font-bold text-gray-700 mb-1.5">연락처 *</label>
-                <input
-                  type="tel"
-                  required
-                  placeholder="010-0000-0000"
-                  className="w-full border border-gray-200 bg-white px-4 py-3 text-sm focus:outline-none focus:border-orange-500 transition-colors"
-                />
-              </div>
-              <div>
-                <label className="block text-xs font-bold text-gray-700 mb-1.5">철거 종류</label>
-                <select className="w-full border border-gray-200 bg-white px-4 py-3 text-sm focus:outline-none focus:border-orange-500 transition-colors appearance-none">
-                  <option value="">선택해주세요</option>
-                  <option>건물 완전 철거</option>
-                  <option>인테리어 철거</option>
-                  <option>부분 철거</option>
-                  <option>금속·스크랩 처리</option>
-                  <option>원상복구</option>
-                  <option>폐기물 처리</option>
-                </select>
-              </div>
-              <div>
-                <label className="block text-xs font-bold text-gray-700 mb-1.5">현장 위치 및 상세 내용</label>
-                <textarea
-                  rows={4}
-                  placeholder="현장 주소와 작업 내용을 간략히 알려주세요"
-                  className="w-full border border-gray-200 bg-white px-4 py-3 text-sm focus:outline-none focus:border-orange-500 transition-colors resize-none"
-                />
-              </div>
-              <button
-                type="submit"
-                className="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 text-base transition-colors"
-              >
-                무료 견적 신청하기
-              </button>
-              <p className="text-xs text-gray-400 text-center">
-                * 개인정보는 견적 상담 목적으로만 사용됩니다
-              </p>
-            </form>
+          <div className="bg-white p-8 rounded-xl shadow-lg border-2 border-gray-100 hover:border-orange-200 transition-colors">
+            <div className="w-14 h-14 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+              <MapPin size={28} className="text-orange-500" />
+            </div>
+            <h3 className="text-sm font-bold text-orange-500 mb-2">사업장 주소</h3>
+            <p className="text-base font-bold text-gray-900 leading-relaxed">{companyInfo.address}</p>
+          </div>
+
+          <div className="bg-white p-8 rounded-xl shadow-lg border-2 border-gray-100 hover:border-orange-200 transition-colors">
+            <div className="w-14 h-14 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+              <Clock size={28} className="text-orange-500" />
+            </div>
+            <h3 className="text-sm font-bold text-orange-500 mb-2">운영시간</h3>
+            <p className="text-base font-bold text-gray-900 mb-2">{companyInfo.businessHours}</p>
+            <p className="text-sm text-gray-600">긴급 철거 24시간 대응</p>
           </div>
         </div>
       </div>
