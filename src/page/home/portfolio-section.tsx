@@ -90,15 +90,15 @@ export default function PortfolioSection() {
         {/* Header */}
         <div className="text-center mb-16">
           <div className="inline-block mb-6">
-            <p className="title-anim text-orange-500 text-sm font-bold tracking-widest uppercase px-6 py-2 bg-orange-50 rounded-full border-2 border-orange-200">
-              경기금속.철거업체
+            <p className="title-anim text-orange-500 text-sm font-bold tracking-widest uppercase px-6 py-3 bg-orange-50 rounded-full border-2 border-orange-200">
+              Portfolio
             </p>
           </div>
-          <h2 className="title-anim text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">
+          <h2 className="title-anim text-5xl md:text-7xl font-black text-gray-900 mb-6 leading-tight">
             완성된 <span className="text-orange-500">시공사례</span>
           </h2>
-          <p className="text-gray-600 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
-            20년 경력의 전문성으로 완성한 3,800개 이상의 프로젝트
+          <p className="title-anim text-gray-600 text-xl md:text-2xl max-w-3xl mx-auto leading-relaxed font-semibold">
+            20년 경력의 전문성으로 완성한 <span className="text-orange-500 font-black">3,800개</span> 이상의 프로젝트
           </p>
         </div>
 
@@ -155,33 +155,45 @@ export default function PortfolioSection() {
             {filtered.map((item) => (
               <div
                 key={item.id}
-                className="portfolio-card group relative overflow-hidden bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 flex-shrink-0 w-[350px] snap-center"
+                className="portfolio-card group relative overflow-hidden bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 flex-shrink-0 w-[350px] snap-center border-2 border-gray-100 hover:border-orange-200"
               >
-                <div className="relative h-[240px] overflow-hidden rounded-t-2xl">
+                <div className="relative h-[280px] overflow-hidden">
                   <img
                     src={item.image}
                     alt={item.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                   />
-                  {/* Hover overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
-                    <div className="text-white">
-                      <p className="text-xs font-bold tracking-wider text-orange-400 mb-2 uppercase">{item.category}</p>
-                      <p className="text-xl font-black mb-2">{item.title}</p>
-                      <div className="flex gap-4 text-sm text-gray-300">
-                        <span>면적 {item.area}</span>
-                        <span>기간 {item.duration}</span>
+                  {/* Gradient overlay always visible */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+
+                  {/* Category badge on image */}
+                  <div className="absolute top-4 left-4">
+                    <span className="inline-block px-4 py-2 text-xs bg-orange-500 text-white font-black rounded-lg shadow-lg">
+                      {item.category}
+                    </span>
+                  </div>
+
+                  {/* Title overlay on image */}
+                  <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
+                    <h3 className="text-xl font-black mb-3 leading-tight">{item.title}</h3>
+                    <div className="flex gap-6 text-sm font-semibold">
+                      <div className="flex items-center gap-2">
+                        <span className="text-orange-400">📏</span>
+                        <span>{item.area}</span>
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <span className="text-orange-400">⏱️</span>
+                        <span>{item.duration}</span>
                       </div>
                     </div>
                   </div>
-                </div>
 
-                <div className="p-5">
-                  <span className="inline-block px-3 py-1 text-xs bg-orange-100 text-orange-600 font-bold rounded-full">{item.category}</span>
-                  <h3 className="text-lg font-black text-gray-900 mt-3 mb-2">{item.title}</h3>
-                  <div className="flex gap-4 text-xs text-gray-500">
-                    <span>📏 {item.area}</span>
-                    <span>⏱️ {item.duration}</span>
+                  {/* Hover detail overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-orange-600 via-orange-500/90 to-orange-400/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                    <div className="text-center text-white p-6">
+                      <p className="text-2xl font-black mb-3">프로젝트 상세</p>
+                      <p className="text-sm font-semibold opacity-90">클릭하여 자세히 보기</p>
+                    </div>
                   </div>
                 </div>
               </div>
