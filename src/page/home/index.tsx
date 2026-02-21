@@ -4,7 +4,6 @@ import HeroSection from './hero-section'
 import StatsSection from './stats-section'
 import ServicesSection from './services-section'
 import PortfolioSection from './portfolio-section'
-import LiveInquirySection from './live-inquiry-section'
 import ProcessSection from './process-section'
 import ContactSection from './contact-section'
 import ClosureSection from './closure-section'
@@ -19,7 +18,6 @@ export default function HomePage() {
       <StatsSection />
       <ServicesSection />
       <PortfolioSection />
-      <LiveInquirySection />
       <ProcessSection />
       <ClosureSection />
       <ContactSection />
