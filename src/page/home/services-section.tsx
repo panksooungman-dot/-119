@@ -279,7 +279,7 @@ export default function ServicesSection() {
                       <div className="flex flex-col md:flex-row gap-6 items-start">
                         <div className="flex-shrink-0 w-full md:w-[400px]">
                           <img
-                            src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80"
+                            src="http://samho79.com/theme/samho79/html/business/image/04_1.jpg"
                             alt="인테리어 철거"
                             className="w-full h-[250px] object-cover rounded-xl shadow-lg"
                           />
@@ -301,7 +301,7 @@ export default function ServicesSection() {
                       <div className="flex flex-col md:flex-row gap-6 items-start">
                         <div className="flex-shrink-0 w-full md:w-[400px]">
                           <img
-                            src="https://images.unsplash.com/photo-1590496793929-36417d3117de?w=600&q=80"
+                            src="http://samho79.com/theme/samho79/html/business/image/04_2.jpg"
                             alt="매장 철거"
                             className="w-full h-[250px] object-cover rounded-xl shadow-lg"
                           />
@@ -323,7 +323,7 @@ export default function ServicesSection() {
                       <div className="flex flex-col md:flex-row gap-6 items-start">
                         <div className="flex-shrink-0 w-full md:w-[400px]">
                           <img
-                            src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&q=80"
+                            src="http://samho79.com/theme/samho79/html/business/image/04_3.jpg"
                             alt="노래방 철거"
                             className="w-full h-[250px] object-cover rounded-xl shadow-lg"
                           />
@@ -345,7 +345,7 @@ export default function ServicesSection() {
                       <div className="flex flex-col md:flex-row gap-6 items-start">
                         <div className="flex-shrink-0 w-full md:w-[400px]">
                           <img
-                            src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=600&q=80"
+                            src="http://samho79.com/theme/samho79/html/business/image/04_4.jpg"
                             alt="아파트 인테리어철거"
                             className="w-full h-[250px] object-cover rounded-xl shadow-lg"
                           />
