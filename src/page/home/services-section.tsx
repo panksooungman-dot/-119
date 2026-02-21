@@ -279,7 +279,7 @@ export default function ServicesSection() {
                       <div className="flex flex-col md:flex-row gap-6 items-start">
                         <div className="flex-shrink-0 w-full md:w-[400px]">
                           <img
-                            src="http://samho79.com/theme/samho79/html/business/image/04_1.jpg"
+                            src="/services/interior-01.jpg"
                             alt="인테리어 철거"
                             className="w-full h-[250px] object-cover rounded-xl shadow-lg"
                           />
@@ -301,7 +301,7 @@ export default function ServicesSection() {
                       <div className="flex flex-col md:flex-row gap-6 items-start">
                         <div className="flex-shrink-0 w-full md:w-[400px]">
                           <img
-                            src="http://samho79.com/theme/samho79/html/business/image/04_2.jpg"
+                            src="/services/interior-02.jpg"
                             alt="매장 철거"
                             className="w-full h-[250px] object-cover rounded-xl shadow-lg"
                           />
@@ -323,7 +323,7 @@ export default function ServicesSection() {
                       <div className="flex flex-col md:flex-row gap-6 items-start">
                         <div className="flex-shrink-0 w-full md:w-[400px]">
                           <img
-                            src="http://samho79.com/theme/samho79/html/business/image/04_3.jpg"
+                            src="/services/interior-03.jpg"
                             alt="노래방 철거"
                             className="w-full h-[250px] object-cover rounded-xl shadow-lg"
                           />
@@ -345,7 +345,7 @@ export default function ServicesSection() {
                       <div className="flex flex-col md:flex-row gap-6 items-start">
                         <div className="flex-shrink-0 w-full md:w-[400px]">
                           <img
-                            src="http://samho79.com/theme/samho79/html/business/image/04_4.jpg"
+                            src="/services/interior-04.jpg"
                             alt="아파트 인테리어철거"
                             className="w-full h-[250px] object-cover rounded-xl shadow-lg"
                           />
