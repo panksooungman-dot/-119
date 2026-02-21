@@ -1,20 +1,30 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { X, ChevronUp, Phone, MessageCircle } from 'lucide-react'
 
 export default function FloatingInquiryForm() {
   const [isOpen, setIsOpen] = useState(false)
   const [isMinimized, setIsMinimized] = useState(false)
+  const [isVisible, setIsVisible] = useState(false)
+
+  useEffect(() => {
+    // Show button after page loads
+    const timer = setTimeout(() => {
+      setIsVisible(true)
+    }, 1000)
+    return () => clearTimeout(timer)
+  }, [])
+
+  if (!isVisible) return null
 
   return (
-    <div className="floating-form-container">
+    <>
       {/* Floating Button */}
       {!isOpen && (
         <button
           onClick={() => setIsOpen(true)}
-          className="fixed bottom-8 right-8 z-[100] bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-black px-6 py-4 rounded-full shadow-2xl transition-all duration-300 hover:scale-110 flex items-center gap-3"
-          style={{ animation: 'bounce 2s infinite' }}
+          className="fixed bottom-8 right-8 z-[9999] bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-black px-6 py-4 rounded-full shadow-2xl transition-all duration-300 hover:scale-110 flex items-center gap-3 animate-bounce"
         >
           <MessageCircle size={24} />
           <span className="text-base md:text-lg">빠른 견적 문의</span>
@@ -23,7 +33,7 @@ export default function FloatingInquiryForm() {
 
       {/* Floating Form */}
       {isOpen && (
-        <div className="fixed bottom-0 right-0 md:bottom-8 md:right-8 z-[100] w-full md:w-[450px] shadow-2xl">
+        <div className="fixed bottom-0 right-0 md:bottom-8 md:right-8 z-[9999] w-full md:w-[450px] shadow-2xl">
           {isMinimized ? (
             // Minimized Bar
             <div className="bg-gradient-to-r from-orange-500 to-orange-600 text-white px-6 py-4 rounded-t-2xl md:rounded-2xl flex items-center justify-between cursor-pointer hover:from-orange-600 hover:to-orange-700 transition-all"
@@ -175,6 +185,6 @@ export default function FloatingInquiryForm() {
           )}
         </div>
       )}
-    </div>
+    </>
   )
 }
