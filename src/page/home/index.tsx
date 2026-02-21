@@ -7,6 +7,7 @@ import PortfolioSection from './portfolio-section'
 import ProcessSection from './process-section'
 import ContactSection from './contact-section'
 import ClosureSection from './closure-section'
+import FloatingInquiryForm from './floating-inquiry-form'
 
 export default function HomePage() {
   return (
@@ -18,6 +19,7 @@ export default function HomePage() {
       <ProcessSection />
       <ClosureSection />
       <ContactSection />
+      <FloatingInquiryForm />
     </>
   )
 }
