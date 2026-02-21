@@ -121,99 +121,54 @@ export default function PortfolioSection() {
           </div>
         </div>
 
-        <div className="relative">
-          {/* Left Arrow */}
-          {canScrollLeft && filtered.length > 3 && (
-            <button
-              onClick={() => scrollTo('left')}
-              className="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 hover:bg-white shadow-lg rounded-full p-3 transition-all duration-200 hover:scale-110"
-              aria-label="이전"
+        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4 md:gap-6">
+          {filtered.slice(0, 20).map((item) => (
+            <div
+              key={item.id}
+              className="portfolio-card group relative overflow-hidden bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 border-2 border-gray-100 hover:border-orange-200"
             >
-              <ChevronLeft size={24} className="text-gray-900" />
-            </button>
-          )}
+              <div className="relative h-[220px] overflow-hidden">
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+                {/* Gradient overlay always visible */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
 
-          {/* Right Arrow */}
-          {canScrollRight && filtered.length > 3 && (
-            <button
-              onClick={() => scrollTo('right')}
-              className="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 hover:bg-white shadow-lg rounded-full p-3 transition-all duration-200 hover:scale-110"
-              aria-label="다음"
-            >
-              <ChevronRight size={24} className="text-gray-900" />
-            </button>
-          )}
+                {/* Category badge on image */}
+                <div className="absolute top-3 left-3">
+                  <span className="inline-block px-3 py-1.5 text-xs bg-orange-500 text-white font-black rounded-lg shadow-lg">
+                    {item.category}
+                  </span>
+                </div>
 
-          <div
-            ref={scrollContainerRef}
-            className="flex overflow-x-auto gap-4 pb-8 snap-x snap-mandatory scroll-smooth hide-scrollbar px-4 -mx-4"
-            style={{
-              scrollbarWidth: 'none',
-              msOverflowStyle: 'none',
-            }}
-          >
-            {filtered.map((item) => (
-              <div
-                key={item.id}
-                className="portfolio-card group relative overflow-hidden bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 flex-shrink-0 w-[350px] snap-center border-2 border-gray-100 hover:border-orange-200"
-              >
-                <div className="relative h-[280px] overflow-hidden">
-                  <img
-                    src={item.image}
-                    alt={item.title}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                  />
-                  {/* Gradient overlay always visible */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
-
-                  {/* Category badge on image */}
-                  <div className="absolute top-4 left-4">
-                    <span className="inline-block px-4 py-2 text-xs bg-orange-500 text-white font-black rounded-lg shadow-lg">
-                      {item.category}
-                    </span>
-                  </div>
-
-                  {/* Title overlay on image */}
-                  <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
-                    <h3 className="text-xl font-black mb-3 leading-tight">{item.title}</h3>
-                    <div className="flex gap-6 text-sm font-semibold">
-                      <div className="flex items-center gap-2">
-                        <span className="text-orange-400">📏</span>
-                        <span>{item.area}</span>
-                      </div>
-                      <div className="flex items-center gap-2">
-                        <span className="text-orange-400">⏱️</span>
-                        <span>{item.duration}</span>
-                      </div>
+                {/* Title overlay on image */}
+                <div className="absolute bottom-0 left-0 right-0 p-4 text-white">
+                  <h3 className="text-base font-black mb-2 leading-tight">{item.title}</h3>
+                  <div className="flex gap-4 text-xs font-semibold">
+                    <div className="flex items-center gap-1">
+                      <span className="text-orange-400">📏</span>
+                      <span>{item.area}</span>
                     </div>
-                  </div>
-
-                  {/* Hover detail overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-orange-600 via-orange-500/90 to-orange-400/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                    <div className="text-center text-white p-6">
-                      <p className="text-2xl font-black mb-3">프로젝트 상세</p>
-                      <p className="text-sm font-semibold opacity-90">클릭하여 자세히 보기</p>
+                    <div className="flex items-center gap-1">
+                      <span className="text-orange-400">⏱️</span>
+                      <span>{item.duration}</span>
                     </div>
                   </div>
                 </div>
-              </div>
-            ))}
-          </div>
-        </div>
 
-        {/* Scroll indicator dots */}
-        {filtered.length > 3 && (
-          <div className="flex justify-center gap-2 mt-6">
-            {filtered.slice(0, Math.min(filtered.length, 10)).map((_, index) => (
-              <div
-                key={index}
-                className={`h-2 rounded-full transition-all duration-300 ${
-                  index === activeIndex ? 'w-8 bg-orange-500' : 'w-2 bg-gray-300'
-                }`}
-              />
-            ))}
-          </div>
-        )}
+                {/* Hover detail overlay */}
+                <div className="absolute inset-0 bg-gradient-to-t from-orange-600 via-orange-500/90 to-orange-400/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <div className="text-center text-white p-4">
+                    <p className="text-lg font-black mb-2">프로젝트 상세</p>
+                    <p className="text-xs font-semibold opacity-90">클릭하여 자세히 보기</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   )
