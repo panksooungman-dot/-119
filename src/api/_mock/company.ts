@@ -23,7 +23,7 @@ export const services = [
     title: '건물 완전 철거',
     description: '노후 건물, 공장, 창고 등 모든 규모의 건물 완전 철거. 안전 관리 철저히 준수하며 신속하게 진행합니다.',
     icon: 'building',
-    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/5893-1770256005849.jpg',
+    image: '/services/building-demolition.jpg',
     features: ['건물 구조 안전 분석', '폐기물 처리 일괄 진행', '인허가 서류 대행'],
   },
   {
