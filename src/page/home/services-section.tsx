@@ -570,6 +570,129 @@ export default function ServicesSection() {
                   </div>
                 )}
 
+                {/* Service Details - Only for 폐기물 처리 */}
+                {selectedService.id === 6 && (
+                  <div className="border-t border-gray-200 pt-6 mb-8">
+                    <h3 className="text-xl font-black text-gray-900 mb-6">폐기물 처리 과정</h3>
+                    <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                      {/* 01 철거잔해물 */}
+                      <div className="relative overflow-hidden rounded-xl shadow-lg group">
+                        <img
+                          src="/services/waste-01.jpg"
+                          alt="철거잔해물"
+                          className="w-full h-[200px] object-cover"
+                        />
+                        <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-3">
+                          <h4 className="text-sm font-black text-white">01. 철거잔해물</h4>
+                        </div>
+                      </div>
+
+                      {/* 02 철거된 폐기물 */}
+                      <div className="relative overflow-hidden rounded-xl shadow-lg group">
+                        <img
+                          src="/services/waste-02.jpg"
+                          alt="철거된 폐기물"
+                          className="w-full h-[200px] object-cover"
+                        />
+                        <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-3">
+                          <h4 className="text-sm font-black text-white">02. 철거된 폐기물</h4>
+                        </div>
+                      </div>
+
+                      {/* 03 차로이동 */}
+                      <div className="relative overflow-hidden rounded-xl shadow-lg group">
+                        <img
+                          src="/services/waste-03.jpg"
+                          alt="차로이동"
+                          className="w-full h-[200px] object-cover"
+                        />
+                        <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-3">
+                          <h4 className="text-sm font-black text-white">03. 차로이동</h4>
+                        </div>
+                      </div>
+
+                      {/* 04 폐기물처리장 */}
+                      <div className="relative overflow-hidden rounded-xl shadow-lg group">
+                        <img
+                          src="/services/waste-04.jpg"
+                          alt="폐기물처리장"
+                          className="w-full h-[200px] object-cover"
+                        />
+                        <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-3">
+                          <h4 className="text-sm font-black text-white">04. 폐기물처리장</h4>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* 다양한 폐기물처리 */}
+                    <div className="mb-8">
+                      <h3 className="text-xl font-black text-gray-900 mb-4">다양한 폐기물처리</h3>
+                      <div className="bg-orange-50 p-6 rounded-xl mb-4">
+                        <p className="text-gray-700 leading-relaxed">
+                          <strong className="text-orange-500 font-black">폐기물처리</strong>는 "처리"란 폐기물의 수집, 운반, 보관, 재활용, 처분을 말합니다. "처분"이란 폐기물의 소각(燒却)·중화(中和)·파쇄(破碎)·고형화(固形化) 등의 중간처분과 매립하거나 해역(海域)으로 배출하는 등의 최종처분을 말합니다.
+                        </p>
+                      </div>
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div className="relative overflow-hidden rounded-xl shadow-lg">
+                          <img
+                            src="/services/waste-05.jpg"
+                            alt="건축폐기물"
+                            className="w-full h-[250px] object-cover"
+                          />
+                          <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+                            <h4 className="text-lg font-black text-white">건축폐기물</h4>
+                          </div>
+                        </div>
+                        <div className="relative overflow-hidden rounded-xl shadow-lg">
+                          <img
+                            src="/services/waste-06.jpg"
+                            alt="사업장폐기물"
+                            className="w-full h-[250px] object-cover"
+                          />
+                          <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+                            <h4 className="text-lg font-black text-white">사업장폐기물</h4>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* 건축물폐기물 */}
+                    <div className="mb-8">
+                      <h3 className="text-xl font-black text-gray-900 mb-4">건축물폐기물</h3>
+                      <div className="bg-gray-50 p-6 rounded-xl">
+                        <ul className="space-y-3">
+                          <li className="flex items-start gap-3">
+                            <span className="text-orange-500 font-black text-xl">•</span>
+                            <span className="text-gray-700">건설공사의 착공일까지 구청에 배출자신고를 하여야 하고</span>
+                          </li>
+                          <li className="flex items-start gap-3">
+                            <span className="text-orange-500 font-black text-xl">•</span>
+                            <span className="text-gray-700">수집·운반, 중간처리 등 행위시마다 폐기물간이인계서를 작성, 3년간 보관하여야 되며</span>
+                          </li>
+                          <li className="flex items-start gap-3">
+                            <span className="text-orange-500 font-black text-xl">•</span>
+                            <span className="text-gray-700">폐기물관리대장을 작성하여 최종기재한 날부터 3년간 보존하고</span>
+                          </li>
+                          <li className="flex items-start gap-3">
+                            <span className="text-orange-500 font-black text-xl">•</span>
+                            <span className="text-gray-700">기물 배출이 종료되면 15일 이내에 인터넷 "올바로시스템(www.allbaro.or.kr)"에 건설폐기물 및 처리실적 보고서를 제출</span>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    {/* 사업장폐기물 */}
+                    <div className="mb-8">
+                      <h3 className="text-xl font-black text-gray-900 mb-4">사업장폐기물</h3>
+                      <div className="bg-gray-50 p-6 rounded-xl">
+                        <p className="text-gray-700 leading-relaxed">
+                          사업장 폐기물은 사업 활동 과정에서 발생하는 폐기물로, 생활 폐기물과 구분됩니다. 사업장 폐기물은 종류에 따라 지정 폐기물과 사업장 일반 폐기물로 나뉘며, 각각 다른 방식으로 관리됩니다. 폐기물 관리법에 따라 적절하게 처리해야 하며, 위반 시 벌금 또는 형사처벌을 받을 수 있습니다.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                )}
+
                 {/* Service Details - Only for 원상복구 */}
                 {selectedService.id === 5 && (
                   <div className="border-t border-gray-200 pt-6 mb-8">
