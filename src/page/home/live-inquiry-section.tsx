@@ -16,7 +16,7 @@ const liveInquiries = [
     type: '주택',
     location: '전북특별자치도 임실군',
     date: '2026.02.20',
-    image: '/assets/images/construction-case/sites/22.jpeg',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1771483550970_%EC%9E%A5%EB%AF%B8%EC%84%A0-1.jpg',
   },
   {
     id: 2,
@@ -25,7 +25,7 @@ const liveInquiries = [
     type: '주택',
     location: '강원특별자치도 횡성군',
     date: '2026.02.20',
-    image: '/assets/images/construction-case/sites/10.jpeg',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1771480744184_%EC%B5%9C%EC%A3%BC%EC%9D%80-6.jpg',
   },
   {
     id: 3,
@@ -43,7 +43,7 @@ const liveInquiries = [
     type: '축사',
     location: '충북 증평군',
     date: '2026.02.19',
-    image: '/assets/images/construction-case/sites/27.jpeg',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1771469109645_%EB%B0%95%EC%9D%80%EC%A3%BC.png',
   },
   {
     id: 5,
@@ -61,7 +61,7 @@ const liveInquiries = [
     type: '주택 내 창고',
     location: '세종특별자치시',
     date: '2026.02.19',
-    image: '/assets/images/construction-case/sites/3.jpeg',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1771464708509_%EC%98%A4%EC%84%9D%ED%98%95-2.jpg',
   },
   {
     id: 7,
@@ -70,7 +70,7 @@ const liveInquiries = [
     type: '주택',
     location: '전남 함평군',
     date: '2026.02.19',
-    image: '/assets/images/construction-case/sites/2.jpeg',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1771463815515_%EA%B9%80%ED%98%84%ED%83%9C.png',
   },
   {
     id: 8,
@@ -160,7 +160,7 @@ const liveInquiries = [
     type: '아파트',
     location: '강원특별자치도 춘천시',
     date: '2026.02.11',
-    image: '/assets/images/construction-case/sites/27.jpeg',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1771483550970_%EC%9E%A5%EB%AF%B8%EC%84%A0-1.jpg',
   },
   {
     id: 18,
@@ -169,7 +169,7 @@ const liveInquiries = [
     type: '상가',
     location: '충남 홍성군',
     date: '2026.02.11',
-    image: '/assets/images/construction-case/sites/23.jpeg',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1770773370786_%EB%B0%95%EC%A7%84%EC%95%84-2.jpg',
   },
   {
     id: 19,
@@ -223,7 +223,7 @@ const liveInquiries = [
     type: '아파트',
     location: '강원특별자치도 원주시',
     date: '2026.02.08',
-    image: '/assets/images/construction-case/sites/17.jpeg',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1771459025369_%EA%B9%80%EC%98%81%ED%99%94.jpg',
   },
   {
     id: 25,
@@ -232,7 +232,7 @@ const liveInquiries = [
     type: '주택',
     location: '경북 문경시',
     date: '2026.02.08',
-    image: '/assets/images/construction-case/sites/15.jpeg',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1771377839017_%EC%9D%B4%EC%9D%80%EC%9A%A9.jpg',
   },
   {
     id: 26,
@@ -241,7 +241,7 @@ const liveInquiries = [
     type: '주택',
     location: '충남 아산시',
     date: '2026.02.08',
-    image: '/assets/images/construction-case/sites/6.jpeg',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1770950003430_%EA%B9%80%EB%AF%BC%EC%84%A0-4.jpg',
   },
   {
     id: 27,
@@ -259,7 +259,7 @@ const liveInquiries = [
     type: '주택 및 축사',
     location: '충남 청양군',
     date: '2026.02.06',
-    image: '/assets/images/construction-case/sites/27.jpeg',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1770341592773_%EA%B9%80%EC%8A%B9%EC%A3%BC.png',
   },
   {
     id: 29,
