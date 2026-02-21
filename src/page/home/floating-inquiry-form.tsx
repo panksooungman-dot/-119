@@ -7,6 +7,7 @@ export default function FloatingInquiryForm() {
   const [isOpen, setIsOpen] = useState(false)
   const [isMinimized, setIsMinimized] = useState(false)
   const [isVisible, setIsVisible] = useState(false)
+  const [isSubmitting, setIsSubmitting] = useState(false)
 
   useEffect(() => {
     // Show button after page loads
@@ -87,10 +88,37 @@ export default function FloatingInquiryForm() {
                 </p>
 
                 <form
-                  onSubmit={(e) => {
+                  onSubmit={async (e) => {
                     e.preventDefault()
-                    alert('문의가 접수되었습니다. 빠른 시간 내에 연락드리겠습니다.')
-                    setIsOpen(false)
+                    setIsSubmitting(true)
+
+                    const formData = new FormData(e.currentTarget)
+                    const data = {
+                      name: formData.get('name') as string,
+                      phone: formData.get('phone') as string,
+                      serviceType: formData.get('serviceType') as string,
+                      detail: formData.get('detail') as string,
+                    }
+
+                    try {
+                      const response = await fetch('/api/inquiries', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(data),
+                      })
+
+                      if (response.ok) {
+                        alert('문의가 접수되었습니다. 빠른 시간 내에 연락드리겠습니다.')
+                        setIsOpen(false)
+                      } else {
+                        alert('문의 접수에 실패했습니다. 다시 시도해주세요.')
+                      }
+                    } catch (error) {
+                      console.error('Failed to submit inquiry:', error)
+                      alert('문의 접수에 실패했습니다. 다시 시도해주세요.')
+                    } finally {
+                      setIsSubmitting(false)
+                    }
                   }}
                   className="space-y-4"
                 >
@@ -100,6 +128,7 @@ export default function FloatingInquiryForm() {
                     </label>
                     <input
                       type="text"
+                      name="name"
                       required
                       placeholder="성함을 입력해주세요"
                       className="w-full border-2 border-gray-200 px-4 py-3 rounded-lg text-sm focus:outline-none focus:border-orange-500 transition-colors"
@@ -112,6 +141,7 @@ export default function FloatingInquiryForm() {
                     </label>
                     <input
                       type="tel"
+                      name="phone"
                       required
                       placeholder="010-0000-0000"
                       className="w-full border-2 border-gray-200 px-4 py-3 rounded-lg text-sm focus:outline-none focus:border-orange-500 transition-colors"
@@ -122,7 +152,10 @@ export default function FloatingInquiryForm() {
                     <label className="block text-gray-900 text-sm font-bold mb-2">
                       철거 종류
                     </label>
-                    <select className="w-full border-2 border-gray-200 px-4 py-3 rounded-lg text-sm focus:outline-none focus:border-orange-500 transition-colors">
+                    <select
+                      name="serviceType"
+                      className="w-full border-2 border-gray-200 px-4 py-3 rounded-lg text-sm focus:outline-none focus:border-orange-500 transition-colors"
+                    >
                       <option value="">선택해주세요</option>
                       <option>건물 완전 철거</option>
                       <option>인테리어 철거</option>
@@ -138,6 +171,7 @@ export default function FloatingInquiryForm() {
                       상세 내용
                     </label>
                     <textarea
+                      name="detail"
                       rows={3}
                       placeholder="현장 위치와 작업 내용을 간단히 알려주세요"
                       className="w-full border-2 border-gray-200 px-4 py-3 rounded-lg text-sm focus:outline-none focus:border-orange-500 transition-colors resize-none"
@@ -146,9 +180,10 @@ export default function FloatingInquiryForm() {
 
                   <button
                     type="submit"
-                    className="w-full bg-orange-500 hover:bg-orange-600 text-white font-black py-4 text-base rounded-lg transition-all duration-200 hover:scale-105 shadow-lg"
+                    disabled={isSubmitting}
+                    className="w-full bg-orange-500 hover:bg-orange-600 disabled:bg-gray-400 disabled:cursor-not-allowed text-white font-black py-4 text-base rounded-lg transition-all duration-200 hover:scale-105 shadow-lg"
                   >
-                    무료 견적 신청하기
+                    {isSubmitting ? '제출 중...' : '무료 견적 신청하기'}
                   </button>
 
                   <p className="text-gray-400 text-xs text-center">
