@@ -122,7 +122,9 @@ export default function PortfolioSection() {
           </div>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+        {/* Portfolio Grid - Only show when category is not '전체' */}
+        {activeCategory !== '전체' && (
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
           {filtered.slice(0, 20).map((item) => (
             <div
               key={item.id}
@@ -170,7 +172,8 @@ export default function PortfolioSection() {
               </div>
             </div>
           ))}
-        </div>
+          </div>
+        )}
 
         {/* Modal */}
         {selectedPortfolio && (
