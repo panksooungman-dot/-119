@@ -122,6 +122,38 @@ export default function PortfolioSection() {
           </div>
         </div>
 
+        {/* Guide Message - Show when no category is selected */}
+        {!activeCategory && (
+          <div className="text-center py-20 bg-gradient-to-br from-orange-50 to-white rounded-2xl border-2 border-orange-200">
+            <div className="max-w-2xl mx-auto px-6">
+              <div className="mb-6">
+                <span className="text-6xl">👆</span>
+              </div>
+              <h3 className="text-3xl md:text-4xl font-black text-gray-900 mb-4">
+                시공사례를 확인하세요
+              </h3>
+              <p className="text-lg md:text-xl text-gray-600 font-semibold mb-8">
+                위의 카테고리를 클릭하시면<br className="md:hidden" />
+                <span className="text-orange-500 font-black"> 실제 시공사례</span>를 확인하실 수 있습니다
+              </p>
+              <div className="flex flex-wrap justify-center gap-3">
+                <div className="flex items-center gap-2 px-4 py-2 bg-white rounded-lg shadow-md">
+                  <span className="text-2xl">🏗️</span>
+                  <span className="font-bold text-gray-700">건물 완전 철거</span>
+                </div>
+                <div className="flex items-center gap-2 px-4 py-2 bg-white rounded-lg shadow-md">
+                  <span className="text-2xl">🔨</span>
+                  <span className="font-bold text-gray-700">인테리어 철거</span>
+                </div>
+                <div className="flex items-center gap-2 px-4 py-2 bg-white rounded-lg shadow-md">
+                  <span className="text-2xl">♻️</span>
+                  <span className="font-bold text-gray-700">금속·스크랩</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
+
         {/* Portfolio Grid - Only show when category is selected */}
         {activeCategory && (
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
