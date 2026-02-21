@@ -23,6 +23,7 @@ export default function ServicesSection() {
   const [activeIndex, setActiveIndex] = useState(0)
   const [canScrollLeft, setCanScrollLeft] = useState(false)
   const [canScrollRight, setCanScrollRight] = useState(true)
+  const [selectedService, setSelectedService] = useState<typeof services[0] | null>(null)
 
   const scrollTo = (direction: 'left' | 'right') => {
     const container = scrollContainerRef.current
@@ -168,6 +169,7 @@ export default function ServicesSection() {
 
                   {/* VIEW Button */}
                   <button
+                    onClick={() => setSelectedService(service)}
                     className={`w-full py-2.5 rounded-lg text-xs font-bold uppercase transition-all duration-200 ${
                       index === 3
                         ? 'bg-orange-500 text-white hover:bg-orange-600'
@@ -203,6 +205,148 @@ export default function ServicesSection() {
             무료 견적 문의하기 <ArrowRight size={20} />
           </a>
         </div>
+
+        {/* Service Detail Modal */}
+        {selectedService && (
+          <div
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4"
+            onClick={() => setSelectedService(null)}
+          >
+            <div
+              className="relative bg-white rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto"
+              onClick={(e) => e.stopPropagation()}
+            >
+              {/* Close Button */}
+              <button
+                onClick={() => setSelectedService(null)}
+                className="absolute top-4 right-4 z-10 bg-white/90 hover:bg-white rounded-full p-2 transition-all duration-200 hover:scale-110"
+              >
+                <svg className="w-6 h-6 text-gray-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
+
+              {/* Image */}
+              <div className="relative h-[400px] overflow-hidden rounded-t-2xl">
+                <img
+                  src={selectedService.image}
+                  alt={selectedService.title}
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+
+                {/* Icon Badge */}
+                <div className="absolute top-6 left-6">
+                  <div className="inline-flex items-center gap-2 px-4 py-2 bg-orange-500 text-white font-black rounded-lg shadow-lg">
+                    {(() => {
+                      const Icon = iconMap[selectedService.icon]
+                      return <Icon size={20} />
+                    })()}
+                    <span>{selectedService.title}</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Content */}
+              <div className="p-8">
+                <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-6">
+                  {selectedService.title}
+                </h2>
+
+                <p className="text-gray-700 text-lg leading-relaxed mb-8">
+                  {selectedService.description}
+                </p>
+
+                {/* Features */}
+                <div className="border-t border-gray-200 pt-6 mb-8">
+                  <h3 className="text-xl font-black text-gray-900 mb-4">주요 서비스 내용</h3>
+                  <ul className="space-y-3">
+                    {selectedService.features.map((feature) => (
+                      <li key={feature} className="flex items-start gap-3">
+                        <span className="text-orange-500 font-black text-xl">•</span>
+                        <span className="text-gray-700 font-semibold">{feature}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                {/* Process Steps */}
+                <div className="border-t border-gray-200 pt-6 mb-8">
+                  <h3 className="text-xl font-black text-gray-900 mb-4">작업 프로세스</h3>
+                  <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div className="p-4 bg-orange-50 rounded-xl">
+                      <div className="text-3xl font-black text-orange-500 mb-2">01</div>
+                      <h4 className="font-black text-gray-900 mb-1">현장 조사</h4>
+                      <p className="text-sm text-gray-600">현장 방문 및 상세 견적</p>
+                    </div>
+                    <div className="p-4 bg-orange-50 rounded-xl">
+                      <div className="text-3xl font-black text-orange-500 mb-2">02</div>
+                      <h4 className="font-black text-gray-900 mb-1">안전 작업</h4>
+                      <p className="text-sm text-gray-600">전문 장비와 인력 투입</p>
+                    </div>
+                    <div className="p-4 bg-orange-50 rounded-xl">
+                      <div className="text-3xl font-black text-orange-500 mb-2">03</div>
+                      <h4 className="font-black text-gray-900 mb-1">완료 정리</h4>
+                      <p className="text-sm text-gray-600">폐기물 처리 및 현장 정리</p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Benefits */}
+                <div className="border-t border-gray-200 pt-6 mb-8">
+                  <h3 className="text-xl font-black text-gray-900 mb-4">경기금속.철거를 선택해야 하는 이유</h3>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div className="flex items-start gap-3 p-4 bg-gray-50 rounded-lg">
+                      <span className="text-2xl">✅</span>
+                      <div>
+                        <h4 className="font-black text-gray-900 mb-1">20년 경력</h4>
+                        <p className="text-sm text-gray-600">3,800건 이상의 시공 경험</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start gap-3 p-4 bg-gray-50 rounded-lg">
+                      <span className="text-2xl">✅</span>
+                      <div>
+                        <h4 className="font-black text-gray-900 mb-1">합리적 가격</h4>
+                        <p className="text-sm text-gray-600">투명한 견적, 숨은 비용 없음</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start gap-3 p-4 bg-gray-50 rounded-lg">
+                      <span className="text-2xl">✅</span>
+                      <div>
+                        <h4 className="font-black text-gray-900 mb-1">신속한 처리</h4>
+                        <p className="text-sm text-gray-600">당일 견적, 빠른 착공</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start gap-3 p-4 bg-gray-50 rounded-lg">
+                      <span className="text-2xl">✅</span>
+                      <div>
+                        <h4 className="font-black text-gray-900 mb-1">안전 최우선</h4>
+                        <p className="text-sm text-gray-600">보험 가입 완료, 안전 관리</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* CTA Buttons */}
+                <div className="flex flex-col md:flex-row gap-4 pt-6 border-t border-gray-200">
+                  <a
+                    href="#contact"
+                    onClick={() => setSelectedService(null)}
+                    className="flex-1 bg-orange-500 hover:bg-orange-600 text-white font-black px-8 py-4 text-lg rounded-lg transition-all duration-200 hover:scale-105 shadow-xl shadow-orange-500/30 text-center"
+                  >
+                    무료 견적 문의하기
+                  </a>
+                  <a
+                    href="tel:010-1234-5678"
+                    className="flex-1 bg-gray-900 hover:bg-gray-800 text-white font-black px-8 py-4 text-lg rounded-lg transition-all duration-200 hover:scale-105 shadow-xl text-center"
+                  >
+                    전화 상담하기
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
       </div>
     </section>
   )
