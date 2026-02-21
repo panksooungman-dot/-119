@@ -270,6 +270,102 @@ export default function ServicesSection() {
                   </ul>
                 </div>
 
+                {/* Service Details - Only for 인테리어 철거 */}
+                {selectedService.id === 2 && (
+                  <div className="border-t border-gray-200 pt-6 mb-8">
+                    <h3 className="text-xl font-black text-gray-900 mb-6">세부 서비스 안내</h3>
+                    <div className="space-y-8">
+                      {/* 01 인테리어 철거 */}
+                      <div className="flex flex-col md:flex-row gap-6 items-start">
+                        <div className="flex-shrink-0 w-full md:w-[400px]">
+                          <img
+                            src="http://samho79.com/theme/samho79/html/business/image/04_1.jpg"
+                            alt="인테리어 철거"
+                            className="w-full h-[250px] object-cover rounded-xl shadow-lg"
+                          />
+                        </div>
+                        <div className="flex-1">
+                          <div className="flex items-center gap-3 mb-3">
+                            <span className="text-4xl font-black text-orange-500">01</span>
+                            <h4 className="text-2xl font-black text-gray-900">
+                              <span className="text-orange-500">인테리어</span> 철거
+                            </h4>
+                          </div>
+                          <p className="text-gray-700 leading-relaxed">
+                            인테리어 철거란 : 천장재, 바닥재, 칸막이, 벽면 마감재, 주방, 화장실 등 용도에 맞게 시설되어 있는 인테리어를 철거하는 작업입니다
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* 02 매장 철거 */}
+                      <div className="flex flex-col md:flex-row gap-6 items-start">
+                        <div className="flex-shrink-0 w-full md:w-[400px]">
+                          <img
+                            src="http://samho79.com/theme/samho79/html/business/image/04_2.jpg"
+                            alt="매장 철거"
+                            className="w-full h-[250px] object-cover rounded-xl shadow-lg"
+                          />
+                        </div>
+                        <div className="flex-1">
+                          <div className="flex items-center gap-3 mb-3">
+                            <span className="text-4xl font-black text-orange-500">02</span>
+                            <h4 className="text-2xl font-black text-gray-900">
+                              <span className="text-orange-500">매장</span> 철거
+                            </h4>
+                          </div>
+                          <p className="text-gray-700 leading-relaxed">
+                            매장 철거는 폐업하거나 매장 공간을 변경할 때 필요한 작업으로, 내부 시설 및 구조물 등을 철거하고 원상 복구하는 것을 포함합니다. 철거 범위는 가벽, 바닥, 천장, 전기 설비, 간판, 시트지 등 다양하며, 필요에 따라 폐기물 처리까지 진행됩니다.
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* 03 노래방 철거 */}
+                      <div className="flex flex-col md:flex-row gap-6 items-start">
+                        <div className="flex-shrink-0 w-full md:w-[400px]">
+                          <img
+                            src="http://samho79.com/theme/samho79/html/business/image/04_3.jpg"
+                            alt="노래방 철거"
+                            className="w-full h-[250px] object-cover rounded-xl shadow-lg"
+                          />
+                        </div>
+                        <div className="flex-1">
+                          <div className="flex items-center gap-3 mb-3">
+                            <span className="text-4xl font-black text-orange-500">03</span>
+                            <h4 className="text-2xl font-black text-gray-900">
+                              <span className="text-orange-500">노래방</span> 철거
+                            </h4>
+                          </div>
+                          <p className="text-gray-700 leading-relaxed">
+                            노래방 철거는 노래방 기기 및 내부 시설 전체를 제거하는 작업으로, 철거 비용은 평수, 철거 범위, 폐기물 처리 방식 등에 따라 달라집니다. 일반적으로 평당 10만원 이상의 비용이 발생할 수 있으며, 전문 철거 업체를 통해 안전하고 신속하게 진행하는 것이 좋습니다.
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* 04 아파트 인테리어철거 */}
+                      <div className="flex flex-col md:flex-row gap-6 items-start">
+                        <div className="flex-shrink-0 w-full md:w-[400px]">
+                          <img
+                            src="http://samho79.com/theme/samho79/html/business/image/04_4.jpg"
+                            alt="아파트 인테리어철거"
+                            className="w-full h-[250px] object-cover rounded-xl shadow-lg"
+                          />
+                        </div>
+                        <div className="flex-1">
+                          <div className="flex items-center gap-3 mb-3">
+                            <span className="text-4xl font-black text-orange-500">04</span>
+                            <h4 className="text-2xl font-black text-gray-900">
+                              <span className="text-orange-500">아파트</span> 인테리어철거
+                            </h4>
+                          </div>
+                          <p className="text-gray-700 leading-relaxed">
+                            아파트 인테리어 철거는 기존 마감재(벽지, 바닥재, 타일, 샷시 등)와 설비(배관, 전기 등)를 제거하는 작업입니다. 철거는 인테리어 공사에서 중요한 첫 단계이며, 철거 범위와 방식에 따라 비용과 시간이 달라집니다. 일반적으로 평당 5만원~15만원 정도의 비용이 발생하며, 철거 범위와 난이도에 따라 비용은 더 늘어날 수 있습니다.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                )}
+
                 {/* Process Steps */}
                 <div className="border-t border-gray-200 pt-6 mb-8">
                   <h3 className="text-xl font-black text-gray-900 mb-4">작업 프로세스</h3>
