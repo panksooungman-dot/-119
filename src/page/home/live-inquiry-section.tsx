@@ -1,9 +1,8 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import { Clock } from 'lucide-react'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -49,15 +48,6 @@ const liveInquiries = [
 
 export default function LiveInquirySection() {
   const sectionRef = useRef<HTMLDivElement>(null)
-  const [currentTime, setCurrentTime] = useState(new Date())
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setCurrentTime(new Date())
-    }, 60000) // Update every minute
-
-    return () => clearInterval(timer)
-  }, [])
 
   useEffect(() => {
     const cards = sectionRef.current?.querySelectorAll('.live-card')
@@ -81,22 +71,13 @@ export default function LiveInquirySection() {
   }, [])
 
   return (
-    <section className="py-24 px-6 bg-gradient-to-b from-gray-900 to-black">
+    <section className="py-24 px-6 bg-white">
       <div className="max-w-7xl mx-auto" ref={sectionRef}>
         {/* Header */}
         <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-3 mb-6 px-6 py-3 bg-blue-500/20 rounded-full border-2 border-blue-400">
-            <Clock className="text-blue-400" size={20} />
-            <p className="text-blue-400 text-sm font-bold tracking-wider uppercase">
-              LIVE UPDATE
-            </p>
-          </div>
-          <h2 className="text-5xl md:text-7xl font-black text-white mb-6 leading-tight">
-            실시간 <span className="text-blue-400">철거 접수 현황</span>
+          <h2 className="text-5xl md:text-7xl font-black text-gray-900 mb-6 leading-tight">
+            실시간 <span className="text-blue-600">철거 접수 현황</span>
           </h2>
-          <p className="text-gray-400 text-xl md:text-2xl font-semibold">
-            지금 이 순간에도 진행되는 철거 프로젝트
-          </p>
         </div>
 
         {/* Cards Grid */}
@@ -104,60 +85,43 @@ export default function LiveInquirySection() {
           {liveInquiries.map((inquiry) => (
             <div
               key={inquiry.id}
-              className="live-card group relative overflow-hidden bg-gray-800/50 rounded-2xl border-2 border-gray-700 hover:border-blue-500 transition-all duration-300 hover:shadow-2xl hover:shadow-blue-500/20"
+              className="live-card group relative overflow-hidden bg-white rounded-xl border border-gray-200 hover:border-blue-500 transition-all duration-300 hover:shadow-xl"
             >
               {/* Time Badge */}
-              <div className="absolute top-4 left-4 z-10">
-                <span className="inline-block px-3 py-1.5 text-xs bg-blue-500 text-white font-black rounded-lg shadow-lg">
+              <div className="absolute top-3 left-3 z-10">
+                <span className="inline-block px-3 py-1 text-xs bg-blue-600 text-white font-bold rounded-md">
                   {inquiry.badge}
                 </span>
               </div>
 
               {/* Image */}
-              <div className="relative h-48 overflow-hidden">
+              <div className="relative h-44 overflow-hidden">
                 <img
                   src={inquiry.image}
                   alt={inquiry.type}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/40 to-transparent"></div>
               </div>
 
               {/* Content */}
-              <div className="p-5">
-                <div className="mb-3">
-                  <span className="inline-block px-3 py-1 text-xs bg-gray-700 text-gray-300 font-bold rounded-full">
+              <div className="p-4 bg-gray-50">
+                <div className="mb-2">
+                  <span className="inline-block px-2 py-1 text-xs bg-white text-gray-700 font-bold rounded border border-gray-200">
                     {inquiry.category}
                   </span>
                 </div>
-                <h3 className="text-xl font-black text-white mb-3">{inquiry.type}</h3>
-                <div className="space-y-2">
-                  <p className="text-sm text-gray-400 font-semibold">
-                    📍 {inquiry.location}
+                <h3 className="text-lg font-black text-gray-900 mb-2">{inquiry.type}</h3>
+                <div className="space-y-1">
+                  <p className="text-sm text-gray-600 font-medium">
+                    {inquiry.location}
                   </p>
-                  <p className="text-sm text-blue-400 font-bold">
+                  <p className="text-sm text-blue-600 font-bold">
                     {inquiry.date}
                   </p>
                 </div>
               </div>
-
-              {/* Hover Effect */}
-              <div className="absolute inset-0 bg-gradient-to-t from-blue-600/20 via-blue-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             </div>
           ))}
-        </div>
-
-        {/* Bottom CTA */}
-        <div className="mt-12 text-center">
-          <p className="text-gray-400 text-base mb-6">
-            매일 <span className="text-blue-400 font-black">50+</span> 건의 새로운 철거 문의가 접수되고 있습니다
-          </p>
-          <a
-            href="#contact"
-            className="inline-block bg-blue-500 hover:bg-blue-600 text-white font-black px-8 py-4 text-lg rounded-lg transition-all duration-200 hover:scale-105 shadow-xl shadow-blue-500/30"
-          >
-            지금 바로 무료 견적 받기
-          </a>
         </div>
       </div>
     </section>
