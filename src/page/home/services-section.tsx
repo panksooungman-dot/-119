@@ -375,6 +375,105 @@ export default function ServicesSection() {
                   </div>
                 )}
 
+                {/* Service Details - Only for 부분 철거 */}
+                {selectedService.id === 3 && (
+                  <div className="border-t border-gray-200 pt-6 mb-8">
+                    <h3 className="text-xl font-black text-gray-900 mb-6">세부 서비스 안내</h3>
+                    <div className="space-y-8">
+                      {/* 01 사무실 철거 */}
+                      <div className="flex flex-col md:flex-row gap-6 items-start">
+                        <div className="flex-shrink-0 w-full md:w-[400px]">
+                          <img
+                            src="/services/partial-01.jpg"
+                            alt="사무실 철거"
+                            className="w-full h-[250px] object-cover rounded-xl shadow-lg"
+                          />
+                        </div>
+                        <div className="flex-1">
+                          <div className="flex items-center gap-3 mb-3">
+                            <span className="text-4xl font-black text-orange-500">01</span>
+                            <h4 className="text-2xl font-black text-gray-900">
+                              <span className="text-orange-500">사무실</span> 철거
+                            </h4>
+                          </div>
+                          <p className="text-gray-700 leading-relaxed mb-3">
+                            사무실 철거는 사무 공간을 비우고 원래 상태로 되돌리는 작업으로, 크게 철거와 원상복구로 나눌 수 있습니다. 철거는 사무실 내부의 모든 설비, 비품, 가구 등을 제거하는 과정이고, 원상복구는 철거 후 임대 계약 조건에 따라 사무실을 원래 상태로 복구하는 것을 의미합니다.
+                          </p>
+                          <p className="text-gray-700 leading-relaxed">
+                            폐기물철거 깔끔하게 처리하여 드립니다.
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* 02 칸막이 철거 */}
+                      <div className="flex flex-col md:flex-row gap-6 items-start">
+                        <div className="flex-shrink-0 w-full md:w-[400px]">
+                          <img
+                            src="/services/partial-02.jpg"
+                            alt="칸막이 철거"
+                            className="w-full h-[250px] object-cover rounded-xl shadow-lg"
+                          />
+                        </div>
+                        <div className="flex-1">
+                          <div className="flex items-center gap-3 mb-3">
+                            <span className="text-4xl font-black text-orange-500">02</span>
+                            <h4 className="text-2xl font-black text-gray-900">
+                              <span className="text-orange-500">칸막이</span> 철거
+                            </h4>
+                          </div>
+                          <p className="text-gray-700 leading-relaxed">
+                            칸막이 철거란 건물이나 공간 내부의 칸막이 벽을 허물거나 제거하는 작업을 말합니다. 사무실, 상가, 주택 등 다양한 공간에서 공간 분할을 위해 설치된 칸막이를 제거하여 공간을 넓히거나 용도를 변경하기 위해 실시됩니다.
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* 03 학원 철거 */}
+                      <div className="flex flex-col md:flex-row gap-6 items-start">
+                        <div className="flex-shrink-0 w-full md:w-[400px]">
+                          <img
+                            src="/services/partial-03.jpg"
+                            alt="학원 철거"
+                            className="w-full h-[250px] object-cover rounded-xl shadow-lg"
+                          />
+                        </div>
+                        <div className="flex-1">
+                          <div className="flex items-center gap-3 mb-3">
+                            <span className="text-4xl font-black text-orange-500">03</span>
+                            <h4 className="text-2xl font-black text-gray-900">
+                              <span className="text-orange-500">학원</span> 철거
+                            </h4>
+                          </div>
+                          <p className="text-gray-700 leading-relaxed">
+                            학원철거란 학원 시설이나 내부 인테리어를 철거하고 원래의 상태로 되돌리는 작업을 의미합니다. 학원 운영 종료 후 원상 복구를 위해 진행되거나, 다른 용도로 공간을 변경하기 위해 필요합니다.
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* 04 내부 철거 */}
+                      <div className="flex flex-col md:flex-row gap-6 items-start">
+                        <div className="flex-shrink-0 w-full md:w-[400px]">
+                          <img
+                            src="/services/partial-04.jpg"
+                            alt="내부 철거"
+                            className="w-full h-[250px] object-cover rounded-xl shadow-lg"
+                          />
+                        </div>
+                        <div className="flex-1">
+                          <div className="flex items-center gap-3 mb-3">
+                            <span className="text-4xl font-black text-orange-500">04</span>
+                            <h4 className="text-2xl font-black text-gray-900">
+                              <span className="text-orange-500">내부</span> 철거
+                            </h4>
+                          </div>
+                          <p className="text-gray-700 leading-relaxed">
+                            내부철거란 건물이나 시설의 내부 구조물을 철거하는 작업을 의미합니다. 여기에는 벽, 천장, 바닥, 칸막이, 설비, 마감재 등을 철거하는 작업이 포함됩니다. 특히 인테리어 변경이나 리모델링, 또는 원상복구 과정에서 주로 진행됩니다.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                )}
+
                 {/* Service Details - Only for 인테리어 철거 */}
                 {selectedService.id === 2 && (
                   <div className="border-t border-gray-200 pt-6 mb-8">
