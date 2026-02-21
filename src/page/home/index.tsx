@@ -5,7 +5,6 @@ import StatsSection from './stats-section'
 import ServicesSection from './services-section'
 import PortfolioSection from './portfolio-section'
 import ProcessSection from './process-section'
-import CtaBanner from './cta-banner'
 import ContactSection from './contact-section'
 import FloatingMenu from './floating-menu'
 import ClosureSection from './closure-section'
@@ -20,7 +19,6 @@ export default function HomePage() {
       <PortfolioSection />
       <ProcessSection />
       <ClosureSection />
-      <CtaBanner />
       <ContactSection />
     </>
   )
