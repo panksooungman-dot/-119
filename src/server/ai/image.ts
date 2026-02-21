@@ -304,14 +304,13 @@ export async function generateText(
                 mimeType: img.mimeType,
                 data: img.data,
               },
-              mediaResolution: {
-                level: mediaResolution,
-              },
             })),
           ]
         : prompt;
 
-    const config: Record<string, unknown> = {};
+    const config: Record<string, unknown> = {
+      mediaResolution,
+    };
 
     if (thinkingLevel) {
       config.thinkingLevel = thinkingLevel;

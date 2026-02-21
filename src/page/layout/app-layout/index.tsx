@@ -31,8 +31,11 @@ function Header() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-        <Link href="/" className={`text-xl font-black tracking-tight transition-colors ${scrolled ? 'text-gray-900' : 'text-white'}`}>
-          {companyInfo.name}
+        <Link href="/" className="flex items-center gap-3">
+          <img src="/logo.svg" alt={companyInfo.name} className="h-10 w-10" />
+          <span className={`text-xl font-black tracking-tight transition-colors ${scrolled ? 'text-gray-900' : 'text-white'}`}>
+            {companyInfo.name}
+          </span>
         </Link>
 
         {/* Desktop Nav */}
@@ -133,7 +136,10 @@ function Footer() {
       <div className="max-w-7xl mx-auto">
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           <div>
-            <h3 className="text-white text-xl font-black mb-3">{companyInfo.name}</h3>
+            <div className="flex items-center gap-3 mb-3">
+              <img src="/logo.svg" alt={companyInfo.name} className="h-12 w-12" />
+              <h3 className="text-white text-xl font-black">{companyInfo.name}</h3>
+            </div>
             <p className="text-sm leading-relaxed">{companyInfo.slogan}</p>
           </div>
           <div>
