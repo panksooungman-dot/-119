@@ -1,36 +1,48 @@
 <svg width="280" height="70" viewBox="0 0 280 70" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Orange to dark gradient -->
-    <linearGradient id="mainGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+    <!-- Gradient for metal effect -->
+    <linearGradient id="metalGradient" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" style="stop-color:#f97316;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#c2410c;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#fb923c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ea580c;stop-opacity:1" />
     </linearGradient>
-
-    <!-- Text shadow -->
-    <filter id="textShadow">
-      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#000000" flood-opacity="0.25"/>
-    </filter>
   </defs>
 
   <!-- Background -->
   <rect width="280" height="70" fill="transparent"/>
 
-  <!-- Left icon element: Abstract geometric demolition symbol -->
-  <g transform="translate(8, 10)">
-    <!-- Outer square frame -->
-    <rect x="0" y="0" width="50" height="50" fill="none" stroke="#f97316" stroke-width="3" rx="2"/>
+  <!-- Left icon: Wrecking ball and building demolition -->
+  <g transform="translate(5, 8)">
+    <!-- Building structure being demolished -->
+    <rect x="25" y="25" width="28" height="30" fill="#4a4a4a" opacity="0.6"/>
 
-    <!-- Inner diagonal elements representing breaking/demolition -->
-    <line x1="10" y1="10" x2="40" y2="40" stroke="#f97316" stroke-width="4" stroke-linecap="round"/>
-    <line x1="40" y1="10" x2="10" y2="40" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"/>
+    <!-- Building windows -->
+    <rect x="28" y="28" width="5" height="5" fill="#666"/>
+    <rect x="36" y="28" width="5" height="5" fill="#666"/>
+    <rect x="45" y="28" width="5" height="5" fill="#666"/>
+    <rect x="28" y="37" width="5" height="5" fill="#666"/>
+    <rect x="36" y="37" width="5" height="5" fill="#666"/>
+    <rect x="45" y="37" width="5" height="5" fill="#666"/>
 
-    <!-- Small accent squares -->
-    <rect x="5" y="5" width="8" height="8" fill="#f97316"/>
-    <rect x="37" y="37" width="8" height="8" fill="#f97316"/>
+    <!-- Cracks in building (demolition effect) -->
+    <line x1="32" y1="25" x2="32" y2="55" stroke="#1a1a1a" stroke-width="2" opacity="0.3"/>
+    <line x1="43" y1="25" x2="43" y2="55" stroke="#1a1a1a" stroke-width="2" opacity="0.3"/>
+
+    <!-- Crane cable -->
+    <line x1="10" y1="0" x2="10" y2="15" stroke="#f97316" stroke-width="2.5"/>
+
+    <!-- Wrecking ball -->
+    <circle cx="10" cy="20" r="8" fill="url(#metalGradient)"/>
+    <circle cx="10" cy="20" r="6" fill="#f97316" opacity="0.3"/>
+
+    <!-- Impact/demolition particles -->
+    <circle cx="20" cy="28" r="2" fill="#f97316" opacity="0.7"/>
+    <circle cx="18" cy="32" r="1.5" fill="#f97316" opacity="0.5"/>
+    <circle cx="22" cy="25" r="1.5" fill="#f97316" opacity="0.5"/>
   </g>
 
   <!-- Main company name -->
-  <text x="70" y="32"
+  <text x="68" y="32"
         font-family="'Arial Black', 'Arial', sans-serif"
         font-size="26"
         font-weight="900"
@@ -38,10 +50,10 @@
         letter-spacing="0">경기금속</text>
 
   <!-- Orange accent dot -->
-  <circle cx="176" cy="28" r="3" fill="#f97316"/>
+  <circle cx="174" cy="28" r="3" fill="#f97316"/>
 
   <!-- Subtitle -->
-  <text x="185" y="32"
+  <text x="183" y="32"
         font-family="Arial, sans-serif"
         font-size="22"
         font-weight="700"
@@ -49,10 +61,10 @@
         letter-spacing="2">철거</text>
 
   <!-- Divider line -->
-  <line x1="70" y1="42" x2="250" y2="42" stroke="#e5e5e5" stroke-width="1.5"/>
+  <line x1="68" y1="42" x2="250" y2="42" stroke="#e5e5e5" stroke-width="1.5"/>
 
   <!-- English tagline -->
-  <text x="70" y="56"
+  <text x="68" y="56"
         font-family="Arial, sans-serif"
         font-size="10"
         font-weight="600"
