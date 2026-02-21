@@ -55,7 +55,7 @@ export const services = [
     title: '원상복구',
     description: '임대 만료, 폐업 시 원상복구 공사. 세입자 원상복구부터 대규모 상업시설까지 경험이 풍부합니다.',
     icon: 'refresh',
-    image: 'https://dm.geongi.net/data/editor/2307/thumb-a09028d56c6abe12aa686a2ae0026a4d_1689677385_7334_450x400.png',
+    image: '/services/restoration-main.jpg',
     features: ['임대차 원상복구 전문', '폐업 지원 일괄 처리', '사진 기록 제공'],
   },
   {
