@@ -25,7 +25,7 @@ import {
 // ============================================================================
 // Get your free API key from: https://aistudio.google.com/apikey
 // If the API key is empty, the LLM agent will guide you to obtain one
-const GEMINI_API_KEY = "";
+const GEMINI_API_KEY = "AIzaSyDYG-cxmrQA-gJwMpo7iEkJXg_7clDNdos";
 
 // Cloudflare AI Gateway URL - prevents WAF blocking issues
 const CF_AI_GATEWAY_URL = 'https://gateway.ai.cloudflare.com/v1/ff1dfe20db3018a1883f08d1174be09d/virtual-fit/google-ai-studio';

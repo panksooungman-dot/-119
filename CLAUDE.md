@@ -75,9 +75,16 @@ src/
   state/              - State management
     ㄴ .ai.md          - Read before working here
   lib/                - Shared components, hooks, utilities
-  server/db/          - D1 database with Drizzle ORM
-    - getDb(): returns DB instance
-    - schema.ts: table schema definitions
+  server/
+    db/               - D1 database with Drizzle ORM
+      - getDb(): returns DB instance
+      - schema.ts: table schema definitions
+    ai/image.ts       - Gemini AI image generation & understanding
+      - generateImage(options): generate image from prompt
+      - generateText(prompt, images?): text generation with optional images
+      - captionImage(base64, mimeType): generate image caption
+      - analyzeImage(base64, prompt): analyze image with custom prompt
+      - detectObjects(base64): detect objects with bounding boxes
 ```
 
 ## Critical Rules
