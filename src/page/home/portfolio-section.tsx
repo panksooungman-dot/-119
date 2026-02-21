@@ -11,7 +11,7 @@ gsap.registerPlugin(ScrollTrigger)
 const categories = ['전체', '건물 완전 철거', '인테리어 철거', '원상복구', '금속·스크랩 처리']
 
 export default function PortfolioSection() {
-  const [activeCategory, setActiveCategory] = useState('전체')
+  const [activeCategory, setActiveCategory] = useState('')
   const sectionRef = useRef<HTMLDivElement>(null)
   const scrollContainerRef = useRef<HTMLDivElement>(null)
   const [activeIndex, setActiveIndex] = useState(0)
@@ -122,8 +122,8 @@ export default function PortfolioSection() {
           </div>
         </div>
 
-        {/* Portfolio Grid - Only show when category is not '전체' */}
-        {activeCategory !== '전체' && (
+        {/* Portfolio Grid - Only show when category is selected */}
+        {activeCategory && (
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
           {filtered.slice(0, 20).map((item) => (
             <div
