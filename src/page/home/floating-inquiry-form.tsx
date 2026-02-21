@@ -2,12 +2,14 @@
 
 import { useState, useEffect } from 'react'
 import { X, ChevronUp, Phone, MessageCircle } from 'lucide-react'
+import { useInquiry } from '@/state/inquiry'
 
 export default function FloatingInquiryForm() {
   const [isOpen, setIsOpen] = useState(false)
   const [isMinimized, setIsMinimized] = useState(false)
   const [isVisible, setIsVisible] = useState(false)
   const [isSubmitting, setIsSubmitting] = useState(false)
+  const create = useInquiry(s => s.actions.create)
 
   useEffect(() => {
     // Show button after page loads
@@ -93,26 +95,19 @@ export default function FloatingInquiryForm() {
                     setIsSubmitting(true)
 
                     const formData = new FormData(e.currentTarget)
-                    const data = {
-                      name: formData.get('name') as string,
-                      phone: formData.get('phone') as string,
-                      serviceType: formData.get('serviceType') as string,
-                      detail: formData.get('detail') as string,
-                    }
 
                     try {
-                      const response = await fetch('/api/inquiries', {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify(data),
+                      await create({
+                        name: formData.get('name') as string,
+                        phone: formData.get('phone') as string,
+                        serviceType: formData.get('serviceType') as string || '미선택',
+                        address: '',
+                        detail: formData.get('detail') as string || '',
                       })
 
-                      if (response.ok) {
-                        alert('문의가 접수되었습니다. 빠른 시간 내에 연락드리겠습니다.')
-                        setIsOpen(false)
-                      } else {
-                        alert('문의 접수에 실패했습니다. 다시 시도해주세요.')
-                      }
+                      alert('문의가 접수되었습니다. 빠른 시간 내에 연락드리겠습니다.')
+                      setIsOpen(false)
+                      e.currentTarget.reset()
                     } catch (error) {
                       console.error('Failed to submit inquiry:', error)
                       alert('문의 접수에 실패했습니다. 다시 시도해주세요.')

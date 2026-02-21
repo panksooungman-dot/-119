@@ -1,15 +1,18 @@
 'use client'
 
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { Phone, MapPin, Clock, MessageCircle } from 'lucide-react'
 import { companyInfo } from '@/state/company'
+import { useInquiry } from '@/state/inquiry'
 
 gsap.registerPlugin(ScrollTrigger)
 
 export default function ContactSection() {
   const sectionRef = useRef<HTMLDivElement>(null)
+  const [isSubmitting, setIsSubmitting] = useState(false)
+  const create = useInquiry(s => s.actions.create)
 
   useEffect(() => {
     const els = sectionRef.current?.querySelectorAll('.contact-anim')
@@ -130,9 +133,33 @@ export default function ContactSection() {
             </div>
 
             <form
-              onSubmit={(e) => {
+              onSubmit={async (e) => {
                 e.preventDefault()
-                alert('문의가 접수되었습니다. 빠른 시간 내에 연락드리겠습니다.')
+                setIsSubmitting(true)
+
+                const formData = new FormData(e.currentTarget)
+                const selectedTypes: string[] = []
+                formData.getAll('serviceType').forEach((type) => {
+                  selectedTypes.push(type as string)
+                })
+
+                try {
+                  await create({
+                    name: formData.get('name') as string,
+                    phone: formData.get('phone') as string,
+                    serviceType: selectedTypes.join(', ') || '미선택',
+                    address: formData.get('address') as string || '',
+                    detail: formData.get('detail') as string || '',
+                  })
+
+                  alert('문의가 접수되었습니다. 빠른 시간 내에 연락드리겠습니다.')
+                  e.currentTarget.reset()
+                } catch (error) {
+                  console.error('Failed to submit inquiry:', error)
+                  alert('문의 접수에 실패했습니다. 다시 시도해주세요.')
+                } finally {
+                  setIsSubmitting(false)
+                }
               }}
               className="space-y-6"
             >
@@ -143,6 +170,7 @@ export default function ContactSection() {
                   </label>
                   <input
                     type="text"
+                    name="name"
                     required
                     placeholder="성함을 입력해주세요"
                     className="w-full bg-white/10 border-2 border-white/20 text-white placeholder-gray-400 px-5 py-4 rounded-lg text-base focus:outline-none focus:border-orange-500 transition-colors"
@@ -155,6 +183,7 @@ export default function ContactSection() {
                   </label>
                   <input
                     type="tel"
+                    name="phone"
                     required
                     placeholder="010-0000-0000"
                     className="w-full bg-white/10 border-2 border-white/20 text-white placeholder-gray-400 px-5 py-4 rounded-lg text-base focus:outline-none focus:border-orange-500 transition-colors"
@@ -171,6 +200,8 @@ export default function ContactSection() {
                     <label key={type} className="relative">
                       <input
                         type="checkbox"
+                        name="serviceType"
+                        value={type}
                         className="peer sr-only"
                       />
                       <div className="cursor-pointer bg-white/10 border-2 border-white/20 text-white px-4 py-3 rounded-lg text-sm font-bold text-center transition-all hover:bg-white/20 peer-checked:bg-orange-500 peer-checked:border-orange-500">
@@ -183,20 +214,34 @@ export default function ContactSection() {
 
               <div>
                 <label className="block text-white text-sm font-bold mb-3">
-                  현장 주소 및 상세 내용
+                  현장 주소
+                </label>
+                <input
+                  type="text"
+                  name="address"
+                  placeholder="현장 주소를 입력해주세요"
+                  className="w-full bg-white/10 border-2 border-white/20 text-white placeholder-gray-400 px-5 py-4 rounded-lg text-base focus:outline-none focus:border-orange-500 transition-colors"
+                />
+              </div>
+
+              <div>
+                <label className="block text-white text-sm font-bold mb-3">
+                  상세 내용
                 </label>
                 <textarea
+                  name="detail"
                   rows={5}
-                  placeholder="현장 위치와 작업 내용을 간단히 알려주세요"
+                  placeholder="작업 내용을 간단히 알려주세요"
                   className="w-full bg-white/10 border-2 border-white/20 text-white placeholder-gray-400 px-5 py-4 rounded-lg text-base focus:outline-none focus:border-orange-500 transition-colors resize-none"
                 />
               </div>
 
               <button
                 type="submit"
-                className="w-full bg-orange-500 hover:bg-orange-600 text-white font-black py-5 text-xl rounded-lg transition-all duration-200 hover:scale-105 shadow-xl"
+                disabled={isSubmitting}
+                className="w-full bg-orange-500 hover:bg-orange-600 text-white font-black py-5 text-xl rounded-lg transition-all duration-200 hover:scale-105 shadow-xl disabled:opacity-50 disabled:cursor-not-allowed"
               >
-                무료 견적 신청하기
+                {isSubmitting ? '접수 중...' : '무료 견적 신청하기'}
               </button>
 
               <p className="text-gray-400 text-sm text-center">

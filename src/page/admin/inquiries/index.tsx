@@ -1,40 +1,17 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import { Phone, Mail, Calendar, FileText } from 'lucide-react'
-
-interface Inquiry {
-  id: number
-  name: string
-  phone: string
-  serviceType: string
-  address: string
-  detail: string
-  status: string
-  createdAt: string
-}
+import { useInquiry } from '@/state/inquiry'
 
 export default function AdminInquiriesPage() {
-  const [inquiries, setInquiries] = useState<Inquiry[]>([])
-  const [loading, setLoading] = useState(true)
+  const inquiries = useInquiry(s => s.inquiries)
+  const isLoading = useInquiry(s => s.isLoading)
+  const load = useInquiry(s => s.actions.load)
 
   useEffect(() => {
-    fetchInquiries()
-  }, [])
-
-  const fetchInquiries = async () => {
-    try {
-      const response = await fetch('/api/inquiries')
-      const result = await response.json() as { success: boolean; data: Inquiry[] }
-      if (result.success) {
-        setInquiries(result.data)
-      }
-    } catch (error) {
-      console.error('Failed to fetch inquiries:', error)
-    } finally {
-      setLoading(false)
-    }
-  }
+    void load()
+  }, [load])
 
   const formatDate = (dateString: string) => {
     const date = new Date(dateString)
@@ -61,7 +38,7 @@ export default function AdminInquiriesPage() {
     )
   }
 
-  if (loading) {
+  if (isLoading) {
     return (
       <div className="min-h-screen flex items-center justify-center">
         <div className="text-center">
