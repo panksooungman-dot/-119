@@ -8,21 +8,22 @@ export default function FloatingInquiryForm() {
   const [isMinimized, setIsMinimized] = useState(false)
 
   return (
-    <>
+    <div className="floating-form-container">
       {/* Floating Button */}
       {!isOpen && (
         <button
           onClick={() => setIsOpen(true)}
-          className="fixed bottom-6 right-6 z-50 bg-orange-500 hover:bg-orange-600 text-white font-black px-8 py-4 rounded-full shadow-2xl transition-all duration-300 hover:scale-110 flex items-center gap-3 animate-bounce"
+          className="fixed bottom-8 right-8 z-[100] bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-black px-6 py-4 rounded-full shadow-2xl transition-all duration-300 hover:scale-110 flex items-center gap-3"
+          style={{ animation: 'bounce 2s infinite' }}
         >
           <MessageCircle size={24} />
-          <span className="text-lg">빠른 견적 문의</span>
+          <span className="text-base md:text-lg">빠른 견적 문의</span>
         </button>
       )}
 
       {/* Floating Form */}
       {isOpen && (
-        <div className="fixed bottom-0 right-0 md:bottom-6 md:right-6 z-50 w-full md:w-[450px] shadow-2xl">
+        <div className="fixed bottom-0 right-0 md:bottom-8 md:right-8 z-[100] w-full md:w-[450px] shadow-2xl">
           {isMinimized ? (
             // Minimized Bar
             <div className="bg-gradient-to-r from-orange-500 to-orange-600 text-white px-6 py-4 rounded-t-2xl md:rounded-2xl flex items-center justify-between cursor-pointer hover:from-orange-600 hover:to-orange-700 transition-all"
@@ -174,6 +175,6 @@ export default function FloatingInquiryForm() {
           )}
         </div>
       )}
-    </>
+    </div>
   )
 }
