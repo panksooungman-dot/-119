@@ -134,7 +134,7 @@ function Footer() {
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           <div>
             <div className="mb-3">
-              <img src="/logo.svg" alt={companyInfo.name} className="h-20" />
+              <img src="/logo-light.svg" alt={companyInfo.name} className="h-20" />
             </div>
             <p className="text-sm leading-relaxed">{companyInfo.slogan}</p>
           </div>
