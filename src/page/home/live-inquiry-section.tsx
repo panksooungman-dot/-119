@@ -458,18 +458,6 @@ export default function LiveInquirySection() {
           </div>
         </div>
 
-        {/* Bottom CTA */}
-        <div className="mt-12 text-center">
-          <p className="text-gray-400 text-base mb-6">
-            매일 <span className="text-blue-400 font-black">50+</span> 건의 새로운 철거 문의가 접수되고 있습니다
-          </p>
-          <a
-            href="#contact"
-            className="inline-block bg-blue-500 hover:bg-blue-600 text-white font-black px-8 py-4 text-lg rounded-lg transition-all duration-200 hover:scale-105 shadow-xl shadow-blue-500/30"
-          >
-            지금 바로 무료 견적 받기
-          </a>
-        </div>
       </div>
     </section>
   )
