@@ -65,39 +65,39 @@ export default function HeroSection() {
       {/* Orange accent line */}
       <div className="absolute left-0 top-0 bottom-0 w-1.5 bg-orange-500" />
 
-      <div className="relative z-10 text-center text-white px-6 max-w-5xl mx-auto">
-        <div className="inline-block bg-orange-500 text-white text-xs font-bold tracking-widest px-4 py-1.5 mb-6 uppercase">
+      <div className="relative z-10 text-center text-white px-6 max-w-6xl mx-auto">
+        <div className="inline-block bg-orange-500 text-white text-sm font-bold tracking-widest px-5 py-2 mb-8 uppercase rounded">
           전문 철거 · 금속 처리
         </div>
 
         <h1
           ref={headlineRef}
-          className="text-4xl md:text-6xl lg:text-7xl font-black leading-tight mb-6"
+          className="text-5xl md:text-7xl lg:text-8xl font-black leading-tight mb-8"
           style={{ textShadow: '0 4px 20px rgba(0,0,0,0.5)' }}
         >
           안전하고 신속한 철거,
           <br />
-          <span className="text-orange-400">{companyInfo.name}</span>
+          <span className="text-orange-500">{companyInfo.name}</span>
         </h1>
 
         <p
           ref={subRef}
-          className="text-lg md:text-xl text-gray-300 mb-10 max-w-2xl mx-auto leading-relaxed"
+          className="text-xl md:text-2xl text-gray-200 mb-12 max-w-3xl mx-auto leading-relaxed font-medium"
         >
           {companyInfo.subSlogan}
         </p>
 
-        <div ref={ctaRef} className="flex flex-col sm:flex-row gap-4 justify-center">
+        <div ref={ctaRef} className="flex flex-col sm:flex-row gap-5 justify-center">
           <Link
             href="/application"
-            className="flex items-center justify-center gap-2 bg-orange-500 hover:bg-orange-600 text-white font-bold px-8 py-4 text-base transition-all duration-200 hover:scale-105"
+            className="flex items-center justify-center gap-3 bg-orange-500 hover:bg-orange-600 text-white font-black px-10 py-5 text-lg transition-all duration-200 hover:scale-105 shadow-xl rounded-lg"
           >
-            <Phone size={18} />
+            <Phone size={22} />
             3초만에 견적문의
           </Link>
           <a
             href="#contact"
-            className="flex items-center justify-center gap-2 border-2 border-white text-white hover:bg-white hover:text-gray-900 font-bold px-8 py-4 text-base transition-all duration-200"
+            className="flex items-center justify-center gap-3 border-2 border-white text-white hover:bg-white hover:text-gray-900 font-bold px-10 py-5 text-lg transition-all duration-200 rounded-lg"
           >
             무료 견적 문의
           </a>

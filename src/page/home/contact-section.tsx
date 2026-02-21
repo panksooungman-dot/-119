@@ -35,65 +35,65 @@ export default function ContactSection() {
   return (
     <section id="contact" className="py-24 px-6 bg-white">
       <div className="max-w-7xl mx-auto" ref={sectionRef}>
-        <div className="text-center mb-14">
-          <p className="contact-anim text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">문의하기</p>
-          <h2 className="contact-anim text-3xl md:text-5xl font-black text-gray-900 mb-4">
-            지금 바로 문의하세요
+        <div className="text-center mb-16">
+          <p className="contact-anim text-orange-500 text-sm font-bold tracking-widest uppercase mb-4">문의하기</p>
+          <h2 className="contact-anim text-4xl md:text-6xl font-black text-gray-900 mb-6">
+            지금 바로 <span className="text-orange-500">문의하세요</span>
           </h2>
-          <p className="contact-anim text-gray-500 text-base max-w-xl mx-auto">
+          <p className="contact-anim text-gray-600 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
             현장 방문 견적은 무료입니다. 부담 없이 연락주세요.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-8">
           {/* Contact Info */}
-          <div className="contact-anim space-y-4">
-            <div className="bg-orange-500 p-8 text-white">
-              <h3 className="text-xl font-black mb-6">연락처 정보</h3>
-              <div className="space-y-5">
+          <div className="contact-anim space-y-5">
+            <div className="bg-orange-500 p-10 text-white rounded-lg">
+              <h3 className="text-2xl font-black mb-8">연락처 정보</h3>
+              <div className="space-y-6">
                 <div className="flex items-start gap-4">
-                  <Phone size={20} className="flex-shrink-0 mt-0.5" />
+                  <Phone size={24} className="flex-shrink-0 mt-1" />
                   <div>
-                    <p className="text-xs font-bold text-orange-200 mb-1">전화 문의</p>
-                    <p className="text-xl font-black">{companyInfo.phone}</p>
-                    <p className="text-xs text-orange-200 mt-1">전화 연결 즉시 상담 가능</p>
+                    <p className="text-sm font-bold text-orange-200 mb-2">전화 문의</p>
+                    <p className="text-2xl font-black">{companyInfo.phone}</p>
+                    <p className="text-sm text-orange-200 mt-2">전화 연결 즉시 상담 가능</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
-                  <MapPin size={20} className="flex-shrink-0 mt-0.5" />
+                  <MapPin size={24} className="flex-shrink-0 mt-1" />
                   <div>
-                    <p className="text-xs font-bold text-orange-200 mb-1">주소</p>
-                    <p className="font-bold leading-relaxed">{companyInfo.address}</p>
+                    <p className="text-sm font-bold text-orange-200 mb-2">주소</p>
+                    <p className="text-base font-bold leading-relaxed">{companyInfo.address}</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
-                  <Clock size={20} className="flex-shrink-0 mt-0.5" />
+                  <Clock size={24} className="flex-shrink-0 mt-1" />
                   <div>
-                    <p className="text-xs font-bold text-orange-200 mb-1">운영시간</p>
-                    <p className="font-bold">{companyInfo.businessHours}</p>
-                    <p className="text-xs text-orange-200 mt-1">긴급 철거는 24시간 대응</p>
+                    <p className="text-sm font-bold text-orange-200 mb-2">운영시간</p>
+                    <p className="text-base font-bold">{companyInfo.businessHours}</p>
+                    <p className="text-sm text-orange-200 mt-2">긴급 철거는 24시간 대응</p>
                   </div>
                 </div>
               </div>
             </div>
 
             {/* CTA Buttons */}
-            <div className="grid grid-cols-2 gap-3">
+            <div className="grid grid-cols-2 gap-4">
               <a
                 href={`tel:${companyInfo.phone}`}
-                className="flex flex-col items-center justify-center gap-2 bg-gray-900 text-white py-5 font-bold hover:bg-gray-800 transition-colors"
+                className="flex flex-col items-center justify-center gap-3 bg-gray-900 text-white py-6 font-black hover:bg-gray-800 transition-colors rounded-lg shadow-lg hover:scale-105 duration-200"
               >
-                <Phone size={22} />
-                <span className="text-sm">전화 문의</span>
+                <Phone size={24} />
+                <span className="text-base">전화 문의</span>
               </a>
               <a
                 href="https://open.kakao.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex flex-col items-center justify-center gap-2 bg-yellow-400 text-gray-900 py-5 font-bold hover:bg-yellow-500 transition-colors"
+                className="flex flex-col items-center justify-center gap-3 bg-yellow-400 text-gray-900 py-6 font-black hover:bg-yellow-500 transition-colors rounded-lg shadow-lg hover:scale-105 duration-200"
               >
-                <MessageCircle size={22} />
-                <span className="text-sm">카카오톡 문의</span>
+                <MessageCircle size={24} />
+                <span className="text-base">카카오톡 문의</span>
               </a>
             </div>
           </div>

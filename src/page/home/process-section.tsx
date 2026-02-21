@@ -81,11 +81,9 @@ export default function ProcessSection() {
 
           {/* Right: Process steps */}
           <div ref={sectionRef}>
-            <p className="text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">진행절차</p>
-            <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-10 leading-tight">
-              4단계로 완성되는
-              <br />
-              안심 철거 서비스
+            <p className="text-orange-500 text-sm font-bold tracking-widest uppercase mb-4">진행절차</p>
+            <h2 className="text-4xl md:text-5xl font-black text-gray-900 mb-12 leading-tight">
+              4단계로 완성되는 <span className="text-orange-500">안심 철거 서비스</span>
             </h2>
 
             <div className="relative">
@@ -104,11 +102,11 @@ export default function ProcessSection() {
                         <Icon size={18} className="text-white" />
                       </div>
                       <div className="pt-1.5">
-                        <div className="flex items-center gap-2 mb-1">
-                          <span className="text-xs font-black text-orange-500">STEP {step.step}</span>
+                        <div className="flex items-center gap-2 mb-2">
+                          <span className="text-sm font-black text-orange-500">STEP {step.step}</span>
                         </div>
-                        <h3 className="text-lg font-black text-gray-900 mb-1">{step.title}</h3>
-                        <p className="text-gray-600 text-sm leading-relaxed">{step.description}</p>
+                        <h3 className="text-xl font-black text-gray-900 mb-2">{step.title}</h3>
+                        <p className="text-gray-600 text-base leading-relaxed">{step.description}</p>
                       </div>
                     </div>
                   )

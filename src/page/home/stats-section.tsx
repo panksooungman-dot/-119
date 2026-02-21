@@ -68,19 +68,19 @@ export default function StatsSection() {
   }, [])
 
   return (
-    <section className="bg-gray-900 py-20 px-6">
+    <section className="bg-gray-900 py-24 px-6">
       <div ref={sectionRef} className="max-w-7xl mx-auto">
-        <div className="text-center mb-12">
-          <p className="text-orange-400 text-sm font-bold tracking-widest uppercase mb-2">숫자로 증명하는 실력</p>
-          <h2 className="text-3xl md:text-4xl font-black text-white">
-            신뢰할 수 있는 경기금속.철거
+        <div className="text-center mb-16">
+          <p className="text-orange-500 text-sm font-bold tracking-widest uppercase mb-4">숫자로 증명하는 실력</p>
+          <h2 className="text-4xl md:text-5xl font-black text-white">
+            신뢰할 수 있는 <span className="text-orange-500">경기금속.철거</span>
           </h2>
         </div>
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-10 md:gap-12">
           {stats.map((stat) => (
             <div key={stat.label} className="stat-card text-center">
               <CountUp target={stat.value} suffix={stat.suffix} duration={stat.duration} />
-              <p className="text-gray-400 text-sm mt-2 font-medium">{stat.label}</p>
+              <p className="text-gray-300 text-base mt-3 font-semibold">{stat.label}</p>
             </div>
           ))}
         </div>

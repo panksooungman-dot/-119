@@ -81,14 +81,12 @@ export default function ServicesSection() {
   return (
     <section id="services" className="py-24 px-6 bg-white">
       <div className="max-w-7xl mx-auto">
-        <div className="mb-14 text-center">
-          <p className="text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">서비스</p>
-          <h2 className="text-3xl md:text-5xl font-black text-gray-900 leading-tight mb-4">
-            전문 철거 서비스
-            <br />
-            <span className="text-orange-500">6가지 분야</span>
+        <div className="mb-16 text-center">
+          <p className="text-orange-500 text-sm font-bold tracking-widest uppercase mb-4">서비스</p>
+          <h2 className="text-4xl md:text-6xl font-black text-gray-900 leading-tight mb-6">
+            전문 철거 서비스 <span className="text-orange-500">6가지 분야</span>
           </h2>
-          <p className="text-gray-500 text-base leading-relaxed max-w-2xl mx-auto">
+          <p className="text-gray-600 text-lg md:text-xl leading-relaxed max-w-3xl mx-auto">
             건물 철거부터 금속 처리, 원상복구까지 모든 철거 관련 업무를 원스톱으로 처리합니다.
           </p>
         </div>
@@ -197,12 +195,12 @@ export default function ServicesSection() {
           ))}
         </div>
 
-        <div className="mt-10 text-center">
+        <div className="mt-12 text-center">
           <a
             href="#contact"
-            className="inline-flex items-center gap-2 border-2 border-gray-900 text-gray-900 hover:bg-gray-900 hover:text-white font-bold px-8 py-4 transition-all duration-200"
+            className="inline-flex items-center gap-3 bg-gray-900 text-white hover:bg-orange-500 font-black px-10 py-5 text-lg transition-all duration-200 hover:scale-105 shadow-lg rounded-lg"
           >
-            무료 견적 문의하기 <ArrowRight size={16} />
+            무료 견적 문의하기 <ArrowRight size={20} />
           </a>
         </div>
       </div>

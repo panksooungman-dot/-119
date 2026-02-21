@@ -62,15 +62,15 @@ export default function ClosureSection() {
       <div className="max-w-7xl mx-auto" ref={sectionRef}>
 
         {/* Header */}
-        <div className="closure-anim mb-14 text-center">
-          <div className="inline-flex items-center gap-2 bg-orange-50 border border-orange-200 rounded-full px-4 py-1.5 mb-4">
-            <AlertCircle size={14} className="text-orange-500" />
-            <span className="text-orange-600 text-xs font-bold">폐업을 고민 중이시라면</span>
+        <div className="closure-anim mb-16 text-center">
+          <div className="inline-flex items-center gap-2 bg-orange-50 border-2 border-orange-200 rounded-full px-5 py-2 mb-6">
+            <AlertCircle size={16} className="text-orange-500" />
+            <span className="text-orange-600 text-sm font-bold">폐업을 고민 중이시라면</span>
           </div>
-          <h2 className="text-3xl md:text-5xl font-black text-gray-900 leading-tight mb-4">
+          <h2 className="text-4xl md:text-6xl font-black text-gray-900 leading-tight mb-6">
             폐업지원금 + <span className="text-orange-500">철거 비용 절감</span> 한 번에 해결
           </h2>
-          <p className="text-gray-500 text-base leading-relaxed max-w-2xl mx-auto">
+          <p className="text-gray-600 text-lg md:text-xl leading-relaxed max-w-3xl mx-auto">
             폐업 시 받을 수 있는 정부 지원금을 놓치지 마세요. 경기금속.철거가 지원금 안내부터 철거까지 원스톱으로 도와드립니다.
           </p>
         </div>
@@ -94,13 +94,13 @@ export default function ClosureSection() {
           </div>
 
           {/* Benefits */}
-          <div className="closure-anim space-y-4">
+          <div className="closure-anim space-y-5">
             {benefits.map((b) => (
-              <div key={b.title} className="flex gap-4 p-4 rounded-xl bg-gray-50 hover:bg-orange-50 transition-colors group">
-                <CheckCircle2 size={20} className="text-orange-500 flex-shrink-0 mt-0.5" />
+              <div key={b.title} className="flex gap-4 p-5 rounded-xl bg-gray-50 hover:bg-orange-50 transition-colors group border-2 border-transparent hover:border-orange-200">
+                <CheckCircle2 size={24} className="text-orange-500 flex-shrink-0 mt-0.5" />
                 <div>
-                  <h3 className="text-sm font-black text-gray-900 mb-1 group-hover:text-orange-600 transition-colors">{b.title}</h3>
-                  <p className="text-xs text-gray-500 leading-relaxed">{b.description}</p>
+                  <h3 className="text-base font-black text-gray-900 mb-2 group-hover:text-orange-600 transition-colors">{b.title}</h3>
+                  <p className="text-sm text-gray-600 leading-relaxed">{b.description}</p>
                 </div>
               </div>
             ))}
@@ -131,14 +131,14 @@ export default function ClosureSection() {
         </div>
 
         {/* CTA */}
-        <div className="closure-anim mt-8 text-center">
+        <div className="closure-anim mt-10 text-center">
           <a
             href="/closure-fund"
-            className="inline-flex items-center gap-2 bg-orange-500 hover:bg-orange-600 text-white font-black px-10 py-4 rounded-full text-base transition-all duration-200 hover:scale-105 shadow-lg shadow-orange-200"
+            className="inline-flex items-center gap-3 bg-orange-500 hover:bg-orange-600 text-white font-black px-12 py-5 rounded-lg text-lg transition-all duration-200 hover:scale-105 shadow-xl"
           >
-            폐업지원금 자세히 보기 <ArrowRight size={16} />
+            폐업지원금 자세히 보기 <ArrowRight size={20} />
           </a>
-          <p className="text-gray-400 text-xs mt-3">상담 후 지원 가능한 금액을 안내해드립니다</p>
+          <p className="text-gray-500 text-sm mt-4">상담 후 지원 가능한 금액을 안내해드립니다</p>
         </div>
 
       </div>
