@@ -32,7 +32,11 @@ function Header() {
     >
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
         <Link href="/" className="flex items-center">
-          <img src="/logo.svg" alt={companyInfo.name} className="h-12 md:h-14" />
+          <img
+            src={scrolled ? "/logo.svg" : "/logo-light.svg"}
+            alt={companyInfo.name}
+            className="h-12 md:h-14 transition-opacity duration-300"
+          />
         </Link>
 
         {/* Desktop Nav */}
