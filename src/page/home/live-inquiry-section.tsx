@@ -204,6 +204,7 @@ const liveInquiries = [
 export default function LiveInquirySection() {
   const sectionRef = useRef<HTMLDivElement>(null)
   const scrollRef = useRef<HTMLDivElement>(null)
+  const animationRef = useRef<number | null>(null)
 
   useEffect(() => {
     const cards = sectionRef.current?.querySelectorAll('.live-card')
@@ -224,6 +225,53 @@ export default function LiveInquirySection() {
         },
       }
     )
+  }, [])
+
+  // Auto scroll effect
+  useEffect(() => {
+    const scrollContainer = scrollRef.current
+    if (!scrollContainer) return
+
+    let scrollPosition = 0
+    const scrollSpeed = 0.5 // pixels per frame
+
+    const autoScroll = () => {
+      scrollPosition += scrollSpeed
+
+      // Reset scroll position when reaching end
+      const maxScroll = scrollContainer.scrollWidth - scrollContainer.clientWidth
+      if (scrollPosition >= maxScroll) {
+        scrollPosition = 0
+      }
+
+      scrollContainer.scrollLeft = scrollPosition
+      animationRef.current = requestAnimationFrame(autoScroll)
+    }
+
+    // Start auto scroll
+    animationRef.current = requestAnimationFrame(autoScroll)
+
+    // Pause on hover
+    const handleMouseEnter = () => {
+      if (animationRef.current) {
+        cancelAnimationFrame(animationRef.current)
+      }
+    }
+
+    const handleMouseLeave = () => {
+      animationRef.current = requestAnimationFrame(autoScroll)
+    }
+
+    scrollContainer.addEventListener('mouseenter', handleMouseEnter)
+    scrollContainer.addEventListener('mouseleave', handleMouseLeave)
+
+    return () => {
+      if (animationRef.current) {
+        cancelAnimationFrame(animationRef.current)
+      }
+      scrollContainer.removeEventListener('mouseenter', handleMouseEnter)
+      scrollContainer.removeEventListener('mouseleave', handleMouseLeave)
+    }
   }, [])
 
   const scroll = (direction: 'left' | 'right') => {
@@ -279,12 +327,13 @@ export default function LiveInquirySection() {
           {/* Cards Scroll Container */}
           <div
             ref={scrollRef}
-            className="flex gap-6 overflow-x-auto scrollbar-hide scroll-smooth pb-4"
+            className="flex gap-6 overflow-x-auto scrollbar-hide pb-4"
             style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
           >
-            {liveInquiries.map((inquiry) => (
+            {/* Duplicate items for infinite scroll effect */}
+            {[...liveInquiries, ...liveInquiries].map((inquiry, index) => (
               <div
-                key={inquiry.id}
+                key={`${inquiry.id}-${index}`}
                 className="live-card group relative flex-shrink-0 w-[280px] md:w-[320px] overflow-hidden bg-gray-800/50 rounded-2xl border-2 border-gray-700 hover:border-blue-500 transition-all duration-300 hover:shadow-2xl hover:shadow-blue-500/20"
               >
                 {/* Time Badge */}
