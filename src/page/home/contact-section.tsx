@@ -89,7 +89,7 @@ export default function ContactSection() {
         </div>
 
         {/* Contact Info Cards */}
-        <div className="contact-anim grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <div className="contact-anim grid md:grid-cols-3 gap-6 max-w-6xl mx-auto mb-20">
           <div className="bg-white p-8 rounded-xl shadow-lg border-2 border-gray-100 hover:border-orange-200 transition-colors">
             <div className="w-14 h-14 bg-orange-100 rounded-full flex items-center justify-center mb-6">
               <Phone size={28} className="text-orange-500" />
@@ -114,6 +114,95 @@ export default function ContactSection() {
             <h3 className="text-sm font-bold text-orange-500 mb-2">운영시간</h3>
             <p className="text-base font-bold text-gray-900 mb-2">{companyInfo.businessHours}</p>
             <p className="text-sm text-gray-600">긴급 철거 24시간 대응</p>
+          </div>
+        </div>
+
+        {/* Quick Inquiry Form */}
+        <div className="contact-anim max-w-4xl mx-auto">
+          <div className="bg-gradient-to-br from-gray-900 to-gray-800 rounded-3xl p-10 md:p-12 shadow-2xl">
+            <div className="text-center mb-10">
+              <h3 className="text-3xl md:text-4xl font-black text-white mb-4">
+                온라인으로 <span className="text-orange-500">빠른 문의</span>
+              </h3>
+              <p className="text-gray-300 text-lg">
+                간단한 정보만 남겨주시면 빠르게 연락드리겠습니다
+              </p>
+            </div>
+
+            <form
+              onSubmit={(e) => {
+                e.preventDefault()
+                alert('문의가 접수되었습니다. 빠른 시간 내에 연락드리겠습니다.')
+              }}
+              className="space-y-6"
+            >
+              <div className="grid md:grid-cols-2 gap-6">
+                <div>
+                  <label className="block text-white text-sm font-bold mb-3">
+                    이름 <span className="text-orange-500">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    required
+                    placeholder="성함을 입력해주세요"
+                    className="w-full bg-white/10 border-2 border-white/20 text-white placeholder-gray-400 px-5 py-4 rounded-lg text-base focus:outline-none focus:border-orange-500 transition-colors"
+                  />
+                </div>
+
+                <div>
+                  <label className="block text-white text-sm font-bold mb-3">
+                    연락처 <span className="text-orange-500">*</span>
+                  </label>
+                  <input
+                    type="tel"
+                    required
+                    placeholder="010-0000-0000"
+                    className="w-full bg-white/10 border-2 border-white/20 text-white placeholder-gray-400 px-5 py-4 rounded-lg text-base focus:outline-none focus:border-orange-500 transition-colors"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label className="block text-white text-sm font-bold mb-3">
+                  철거 종류
+                </label>
+                <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+                  {['건물 완전 철거', '인테리어 철거', '부분 철거', '금속·스크랩', '원상복구', '폐기물 처리'].map((type) => (
+                    <label key={type} className="relative">
+                      <input
+                        type="checkbox"
+                        className="peer sr-only"
+                      />
+                      <div className="cursor-pointer bg-white/10 border-2 border-white/20 text-white px-4 py-3 rounded-lg text-sm font-bold text-center transition-all hover:bg-white/20 peer-checked:bg-orange-500 peer-checked:border-orange-500">
+                        {type}
+                      </div>
+                    </label>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <label className="block text-white text-sm font-bold mb-3">
+                  현장 주소 및 상세 내용
+                </label>
+                <textarea
+                  rows={5}
+                  placeholder="현장 위치와 작업 내용을 간단히 알려주세요"
+                  className="w-full bg-white/10 border-2 border-white/20 text-white placeholder-gray-400 px-5 py-4 rounded-lg text-base focus:outline-none focus:border-orange-500 transition-colors resize-none"
+                />
+              </div>
+
+              <button
+                type="submit"
+                className="w-full bg-orange-500 hover:bg-orange-600 text-white font-black py-5 text-xl rounded-lg transition-all duration-200 hover:scale-105 shadow-xl"
+              >
+                무료 견적 신청하기
+              </button>
+
+              <p className="text-gray-400 text-sm text-center">
+                ✓ 개인정보는 견적 상담 목적으로만 사용되며 안전하게 보호됩니다
+              </p>
+            </form>
           </div>
         </div>
       </div>
