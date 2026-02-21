@@ -570,6 +570,135 @@ export default function ServicesSection() {
                   </div>
                 )}
 
+                {/* Service Details - Only for 금속·스크랩 처리 */}
+                {selectedService.id === 4 && (
+                  <div className="border-t border-gray-200 pt-6 mb-8">
+                    <h3 className="text-xl font-black text-gray-900 mb-6">무한하게 재활용 가능한 친환경 소재 '철스크랩'</h3>
+
+                    {/* 철, 인류의 역사를 바꾸다 */}
+                    <div className="mb-8">
+                      <img
+                        src="/services/scrap-01.jpg"
+                        alt="철스크랩"
+                        className="w-full h-[400px] object-cover rounded-xl shadow-lg mb-4"
+                      />
+                      <h4 className="text-lg font-black text-blue-600 mb-3">철, 인류의 역사를 바꾸다</h4>
+                      <p className="text-gray-700 leading-relaxed mb-4">
+                        철은 인류의 역사에서 가장 중요하고 많은 비중을 차지하는 금속입니다. 청동기 시대를 지나 철을 다루는 기술이 발전하며 많은 변화가 일어났는데요. 철로 더 단단하고 날카로운 무기를 만들 수 있게 되자 영토와 세력을 확장하려는 부족간의 대결이 늘어났고, 힘이 센 부족들이 지배력을 넓히며 국가의 형태가 나타나기 시작했습니다.
+                      </p>
+                      <img
+                        src="/services/scrap-02.jpg"
+                        alt="철기구"
+                        className="w-full h-[400px] object-cover rounded-xl shadow-lg mb-4"
+                      />
+                      <p className="text-gray-700 leading-relaxed mb-4">
+                        인류 역사에 많은 영향을 미친 철은 오늘날에도 가장 많이 사용되고 있는 금속이기도 합니다. 하지만 아무리 매장량이 많은 흔한 금속이라 해도 <strong>지구의 자원은 유한</strong>합니다. 따라서 업계에서도 철을 무작정 채굴하지 않고, <strong className="text-orange-500">기존의 철을 재활용하여 환경과 경제를 모두 위하는 방법을 실천</strong>하는데요. 바로 '<strong className="text-orange-500">철스크랩</strong>' 입니다.
+                      </p>
+                    </div>
+
+                    {/* 철스크랩, 환경과 경제를 모두 지키는 방법 */}
+                    <div className="mb-8">
+                      <h4 className="text-lg font-black text-blue-600 mb-3">철스크랩, 환경과 경제를 모두 지키는 방법</h4>
+                      <img
+                        src="/services/scrap-03.jpg"
+                        alt="철스크랩 처리"
+                        className="w-full h-[400px] object-cover rounded-xl shadow-lg mb-4"
+                      />
+                      <p className="text-gray-700 leading-relaxed mb-4">
+                        철스크랩은 철과 스크랩의 합성어입니다. 수거된 물건 중 재활용이 가능한 고철과 폐자동차 등은 <strong>길로틴</strong>, <strong>슈레더</strong> 등의 가공·정제 설비를 거쳐 제강사의 원료로 새롭게 태어나게 됩니다.
+                      </p>
+                      <p className="text-gray-700 leading-relaxed mb-4">
+                        철스크랩은 자동차, 기계, 선박 등 크기나 부피가 거대한 폐기물만 해체하여 활용하는 것이 아닙니다. 건축물 철거시 발생되는 철근, 형강 등도 모두 철스크랩의 대상이 되죠. 거의 무한하게 재활용이 가능한 친환경 소재입니다.
+                      </p>
+                    </div>
+
+                    {/* 철스크랩의 종류 */}
+                    <div className="mb-8">
+                      <h4 className="text-lg font-black text-blue-600 mb-3">철스크랩의 종류</h4>
+                      <div className="bg-gray-50 p-6 rounded-xl">
+                        <ul className="space-y-4">
+                          <li className="flex items-start gap-3">
+                            <span className="text-orange-500 font-black text-xl">•</span>
+                            <div>
+                              <strong className="text-gray-900">가공스크랩</strong>
+                              <p className="text-gray-700 mt-1">철강 제품을 가공하는 과정에서 발생됩니다. 자동차 외장을 생산하기 위해 철판을 프레스 작업하고 남은 자투리 철판이 해당됩니다.</p>
+                            </div>
+                          </li>
+                          <li className="flex items-start gap-3">
+                            <span className="text-orange-500 font-black text-xl">•</span>
+                            <div>
+                              <strong className="text-gray-900">노폐스크랩</strong>
+                              <p className="text-gray-700 mt-1">용도를 다한 철강 제품을 폐기할 때 발생됩니다. 건물 철거 시 발생되는 폐철근, 폐형강류, 폐기계 등을 해체할 때 발생되는 폐철강류가 이에 해당됩니다.</p>
+                            </div>
+                          </li>
+                          <li className="flex items-start gap-3">
+                            <span className="text-orange-500 font-black text-xl">•</span>
+                            <div>
+                              <strong className="text-gray-900">자가 발생스크랩</strong>
+                              <p className="text-gray-700 mt-1">고로, 전기로 등 철강재 생산과정에서 제품화에 부합되지 않거나, 생산 공정 중 발생되는 자투리 스크랩입니다.</p>
+                            </div>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    {/* 철스크랩 대표 가공 설비 */}
+                    <div className="mb-8">
+                      <h4 className="text-lg font-black text-blue-600 mb-3">철스크랩 대표 가공 설비</h4>
+                      <img
+                        src="/services/scrap-04.jpg"
+                        alt="슈레더와 길로틴"
+                        className="w-full h-auto object-cover rounded-xl shadow-lg mb-4"
+                      />
+                      <div className="space-y-6">
+                        <div className="bg-orange-50 p-6 rounded-xl">
+                          <h5 className="text-md font-black text-orange-500 mb-2">슈레더</h5>
+                          <p className="text-gray-700 leading-relaxed">
+                            <strong>폐자동차에 포함된 철스크랩, 비철 등의 유가품을 선별하기 위해 만들어진 설비</strong>입니다. 폐자동차는 철판, 비철, 고무, 유리, 시트, 플라스틱 등이 혼재되어 있어 그대로는 재활용할 수 없으므로, 슈레더 설비에 투입하여 잘게 파쇄한 후 풍력으로 폐기물을 선별하고, 자력선별로 철스크랩을 구분하고, 와류선별로 비철류를 골라낸 후 중액선별기와 수선별을 통해 알루미늄, 스텐, 구리 등 세부 선별하여 자원화하고 있습니다.
+                          </p>
+                        </div>
+                        <div className="bg-orange-50 p-6 rounded-xl">
+                          <h5 className="text-md font-black text-orange-500 mb-2">길로틴</h5>
+                          <p className="text-gray-700 leading-relaxed">
+                            <strong>길로틴은 철스크랩을 압축/절단하는 설비</strong>입니다. 철거현장 등에서 발생되는 철스크랩의 경우 형상과 치수가 제각각이기에 적재와 보관이 어려운 문제점들이 발생됩니다. 길로틴은 부피와 모양이 다른 철스크랩을 1㎥이내 크기의 사각형태로 만들어 철스크랩 운반 시 물류비를 절감하고 제강사에서 원료 투입 시 장입성을 높입니다.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* 미래를 위한 친환경 자원 */}
+                    <div className="mb-8">
+                      <h4 className="text-lg font-black text-blue-600 mb-3">미래를 위한 친환경 자원</h4>
+                      <img
+                        src="/services/scrap-05.jpg"
+                        alt="제철소"
+                        className="w-full h-[400px] object-cover rounded-xl shadow-lg mb-4"
+                      />
+                      <div className="bg-blue-50 p-6 rounded-xl">
+                        <p className="text-gray-700 leading-relaxed mb-4">
+                          <strong>분리/정제된 철스크랩은 다시 철강의 원료로 쓰이며 지속가능한 발전에 기여하는 중요한 순환 자원으로 변신</strong>합니다. 철스크랩으로 새롭게 만들어진 철판, 철근, H빔 등의 철강 제품은 자동차, 가전, 조선, 건설 등 다양한 산업의 소재로 사용되고 일정 시간이 지나 수명이 다하면 또 다시 철스크랩으로 재활용될 겁니다.
+                        </p>
+                        <p className="text-gray-700 leading-relaxed">
+                          또한 철스크랩은 분진, 침출수 발생이 적어 환경 오염 유발 가능성을 낮추고, 형상이나 특성의 변화 없이 간단한 분류 및 정제만으로 철강원료로 사용이 가능합니다. 이는 <strong className="text-orange-500">철광석을 원료로 사용하는 것보다 CO2배출 75% 감축 효과</strong>가 있습니다.
+                        </p>
+                      </div>
+                    </div>
+
+                    {/* 우리나라의 철스크랩 현황 */}
+                    <div className="mb-8">
+                      <h4 className="text-lg font-black text-blue-600 mb-3">우리나라의 철스크랩 현황</h4>
+                      <div className="bg-gray-50 p-6 rounded-xl">
+                        <p className="text-gray-700 leading-relaxed mb-4">
+                          우리나라의 조강생산량(쇳물생산량)은 약 7천만톤으로 세계 5~6위를 할 정도로 철강을 많이 생산하는 국가입니다. 또한 인당 철강소비량도 약 1,100Kg으로 세계 1위를 차지합니다.
+                        </p>
+                        <p className="text-gray-700 leading-relaxed">
+                          철강산업의 3대 원료 중 철광석, 원료탄은 많은 부분을 수입에 의존하고 있으나 <strong className="text-orange-500">철스크랩은 국내에서 공급 가능한 유일한 철강자원으로 국내 자급율이 80%를 상회</strong>하고 있습니다. 따라서 비교적 안정적으로 공급이 가능합니다.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                )}
+
                 {/* Service Details - Only for 폐기물 처리 */}
                 {selectedService.id === 6 && (
                   <div className="border-t border-gray-200 pt-6 mb-8">
