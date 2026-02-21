@@ -62,23 +62,17 @@ export default function ClosureSection() {
       <div className="max-w-7xl mx-auto" ref={sectionRef}>
 
         {/* Header */}
-        <div className="closure-anim mb-14">
+        <div className="closure-anim mb-14 text-center">
           <div className="inline-flex items-center gap-2 bg-orange-50 border border-orange-200 rounded-full px-4 py-1.5 mb-4">
             <AlertCircle size={14} className="text-orange-500" />
             <span className="text-orange-600 text-xs font-bold">폐업을 고민 중이시라면</span>
           </div>
-          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
-            <h2 className="text-3xl md:text-5xl font-black text-gray-900 leading-tight">
-              폐업지원금 +<br />
-              <span className="text-orange-500">철거 비용 절감</span>
-              <br />
-              한 번에 해결
-            </h2>
-            <p className="text-gray-500 text-base max-w-sm leading-relaxed">
-              폐업 시 받을 수 있는 정부 지원금을 놓치지 마세요.
-              경기금속.철거가 지원금 안내부터 철거까지 원스톱으로 도와드립니다.
-            </p>
-          </div>
+          <h2 className="text-3xl md:text-5xl font-black text-gray-900 leading-tight mb-4">
+            폐업지원금 + <span className="text-orange-500">철거 비용 절감</span> 한 번에 해결
+          </h2>
+          <p className="text-gray-500 text-base leading-relaxed max-w-2xl mx-auto">
+            폐업 시 받을 수 있는 정부 지원금을 놓치지 마세요. 경기금속.철거가 지원금 안내부터 철거까지 원스톱으로 도와드립니다.
+          </p>
         </div>
 
         {/* Main content grid */}

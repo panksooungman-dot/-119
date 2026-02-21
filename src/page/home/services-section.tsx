@@ -81,18 +81,16 @@ export default function ServicesSection() {
   return (
     <section id="services" className="py-24 px-6 bg-white">
       <div className="max-w-7xl mx-auto">
-        <div className="mb-14">
+        <div className="mb-14 text-center">
           <p className="text-orange-500 text-sm font-bold tracking-widest uppercase mb-3">서비스</p>
-          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
-            <h2 className="text-3xl md:text-5xl font-black text-gray-900 leading-tight">
-              전문 철거 서비스
-              <br />
-              <span className="text-orange-500">6가지 분야</span>
-            </h2>
-            <p className="text-gray-500 text-base max-w-sm leading-relaxed">
-              건물 철거부터 금속 처리, 원상복구까지 <br />모든 철거 관련 업무를 원스톱으로 처리합니다.
-            </p>
-          </div>
+          <h2 className="text-3xl md:text-5xl font-black text-gray-900 leading-tight mb-4">
+            전문 철거 서비스
+            <br />
+            <span className="text-orange-500">6가지 분야</span>
+          </h2>
+          <p className="text-gray-500 text-base leading-relaxed max-w-2xl mx-auto">
+            건물 철거부터 금속 처리, 원상복구까지 모든 철거 관련 업무를 원스톱으로 처리합니다.
+          </p>
         </div>
 
         <div className="relative">
