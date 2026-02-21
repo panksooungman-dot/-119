@@ -65,14 +65,14 @@ export default function HeroSection() {
       {/* Orange accent line */}
       <div className="absolute left-0 top-0 bottom-0 w-1.5 bg-orange-500" />
 
-      <div className="relative z-10 text-center text-white px-6 max-w-6xl mx-auto">
-        <div className="inline-block bg-orange-500 text-white text-sm font-bold tracking-widest px-5 py-2 mb-8 uppercase rounded">
+      <div className="relative z-10 text-center text-white px-4 md:px-6 max-w-6xl mx-auto">
+        <div className="inline-block bg-orange-500 text-white text-xs md:text-sm font-bold tracking-widest px-3 md:px-5 py-1.5 md:py-2 mb-4 md:mb-8 uppercase rounded">
           전문 철거 · 금속 처리
         </div>
 
         <h1
           ref={headlineRef}
-          className="text-5xl md:text-7xl lg:text-8xl font-black leading-tight mb-8"
+          className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl xl:text-8xl font-black leading-tight mb-4 md:mb-8"
           style={{ textShadow: '0 4px 20px rgba(0,0,0,0.5)' }}
         >
           안전하고 신속한 철거,
@@ -82,22 +82,22 @@ export default function HeroSection() {
 
         <p
           ref={subRef}
-          className="text-xl md:text-2xl text-gray-200 mb-12 max-w-3xl mx-auto leading-relaxed font-medium"
+          className="text-base md:text-xl lg:text-2xl text-gray-200 mb-6 md:mb-12 max-w-3xl mx-auto leading-relaxed font-medium px-2"
         >
           {companyInfo.subSlogan}
         </p>
 
-        <div ref={ctaRef} className="flex flex-col sm:flex-row gap-5 justify-center">
+        <div ref={ctaRef} className="flex flex-col sm:flex-row gap-3 md:gap-5 justify-center">
           <Link
             href="/application"
-            className="flex items-center justify-center gap-3 bg-orange-500 hover:bg-orange-600 text-white font-black px-10 py-5 text-lg transition-all duration-200 hover:scale-105 shadow-xl rounded-lg"
+            className="flex items-center justify-center gap-2 md:gap-3 bg-orange-500 hover:bg-orange-600 text-white font-black px-6 md:px-10 py-3 md:py-5 text-base md:text-lg transition-all duration-200 hover:scale-105 shadow-xl rounded-lg"
           >
-            <Phone size={22} />
+            <Phone size={18} className="md:w-[22px] md:h-[22px]" />
             3초만에 견적문의
           </Link>
           <a
             href="#contact"
-            className="flex items-center justify-center gap-3 border-2 border-white text-white hover:bg-white hover:text-gray-900 font-bold px-10 py-5 text-lg transition-all duration-200 rounded-lg"
+            className="flex items-center justify-center gap-2 md:gap-3 border-2 border-white text-white hover:bg-white hover:text-gray-900 font-bold px-6 md:px-10 py-3 md:py-5 text-base md:text-lg transition-all duration-200 rounded-lg"
           >
             무료 견적 문의
           </a>
@@ -105,8 +105,8 @@ export default function HeroSection() {
       </div>
 
       {/* Scroll indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 text-white opacity-60 animate-bounce">
-        <ChevronDown size={28} />
+      <div className="absolute bottom-4 md:bottom-8 left-1/2 -translate-x-1/2 text-white opacity-60 animate-bounce">
+        <ChevronDown size={24} className="md:w-7 md:h-7" />
       </div>
     </section>
   )
