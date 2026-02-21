@@ -570,6 +570,38 @@ export default function ServicesSection() {
                   </div>
                 )}
 
+                {/* Service Details - Only for 원상복구 */}
+                {selectedService.id === 5 && (
+                  <div className="border-t border-gray-200 pt-6 mb-8">
+                    <h3 className="text-xl font-black text-gray-900 mb-6">적용 사례</h3>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                      {/* Before */}
+                      <div className="relative overflow-hidden rounded-xl shadow-lg">
+                        <img
+                          src="/services/restoration-before.jpg"
+                          alt="철거 원상복구 전"
+                          className="w-full h-[300px] object-cover"
+                        />
+                        <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+                          <h4 className="text-xl font-black text-white">철거 원상복구 전</h4>
+                        </div>
+                      </div>
+
+                      {/* After */}
+                      <div className="relative overflow-hidden rounded-xl shadow-lg">
+                        <img
+                          src="/services/restoration-after.jpg"
+                          alt="철거 후 원상복구"
+                          className="w-full h-[300px] object-cover"
+                        />
+                        <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+                          <h4 className="text-xl font-black text-white">철거 후 원상복구</h4>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                )}
+
                 {/* Process Steps */}
                 <div className="border-t border-gray-200 pt-6 mb-8">
                   <h3 className="text-xl font-black text-gray-900 mb-4">작업 프로세스</h3>
