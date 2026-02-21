@@ -292,7 +292,7 @@ export default function ServicesSection() {
                             </h4>
                           </div>
                           <p className="text-gray-700 leading-relaxed mb-3">
-                            "건물 완파"는 건물을 완전히 철거하거나 파괴하는 것을 의미합니다. 이는 일반적으로 건축물의 수명이 다했거나, 재건축, 안전 문제 등으로 인해 진행됩니다. 철거 과정은 내부 철거, 외장재 해체, 골조 해체, 기초 해체 등의 단계를 거치며, 마지막에는 폐기물 처리까지 완료해야 합니다.
+                            &ldquo;건물 완파&rdquo;는 건물을 완전히 철거하거나 파괴하는 것을 의미합니다. 이는 일반적으로 건축물의 수명이 다했거나, 재건축, 안전 문제 등으로 인해 진행됩니다. 철거 과정은 내부 철거, 외장재 해체, 골조 해체, 기초 해체 등의 단계를 거치며, 마지막에는 폐기물 처리까지 완료해야 합니다.
                           </p>
                           <p className="text-gray-700 leading-relaxed">
                             각종 폐기물 처리를 깔끔하게 수거하여 드립니다.
@@ -573,7 +573,7 @@ export default function ServicesSection() {
                 {/* Service Details - Only for 금속·스크랩 처리 */}
                 {selectedService.id === 4 && (
                   <div className="border-t border-gray-200 pt-6 mb-8">
-                    <h3 className="text-xl font-black text-gray-900 mb-6">무한하게 재활용 가능한 친환경 소재 '철스크랩'</h3>
+                    <h3 className="text-xl font-black text-gray-900 mb-6">무한하게 재활용 가능한 친환경 소재 &lsquo;철스크랩&rsquo;</h3>
 
                     {/* 철, 인류의 역사를 바꾸다 */}
                     <div className="mb-8">
@@ -592,7 +592,7 @@ export default function ServicesSection() {
                         className="w-full h-[400px] object-cover rounded-xl shadow-lg mb-4"
                       />
                       <p className="text-gray-700 leading-relaxed mb-4">
-                        인류 역사에 많은 영향을 미친 철은 오늘날에도 가장 많이 사용되고 있는 금속이기도 합니다. 하지만 아무리 매장량이 많은 흔한 금속이라 해도 <strong>지구의 자원은 유한</strong>합니다. 따라서 업계에서도 철을 무작정 채굴하지 않고, <strong className="text-orange-500">기존의 철을 재활용하여 환경과 경제를 모두 위하는 방법을 실천</strong>하는데요. 바로 '<strong className="text-orange-500">철스크랩</strong>' 입니다.
+                        인류 역사에 많은 영향을 미친 철은 오늘날에도 가장 많이 사용되고 있는 금속이기도 합니다. 하지만 아무리 매장량이 많은 흔한 금속이라 해도 <strong>지구의 자원은 유한</strong>합니다. 따라서 업계에서도 철을 무작정 채굴하지 않고, <strong className="text-orange-500">기존의 철을 재활용하여 환경과 경제를 모두 위하는 방법을 실천</strong>하는데요. 바로 &lsquo;<strong className="text-orange-500">철스크랩</strong>&rsquo; 입니다.
                       </p>
                     </div>
 
@@ -758,7 +758,7 @@ export default function ServicesSection() {
                       <h3 className="text-xl font-black text-gray-900 mb-4">다양한 폐기물처리</h3>
                       <div className="bg-orange-50 p-6 rounded-xl mb-4">
                         <p className="text-gray-700 leading-relaxed">
-                          <strong className="text-orange-500 font-black">폐기물처리</strong>는 "처리"란 폐기물의 수집, 운반, 보관, 재활용, 처분을 말합니다. "처분"이란 폐기물의 소각(燒却)·중화(中和)·파쇄(破碎)·고형화(固形化) 등의 중간처분과 매립하거나 해역(海域)으로 배출하는 등의 최종처분을 말합니다.
+                          <strong className="text-orange-500 font-black">폐기물처리</strong>는 &ldquo;처리&rdquo;란 폐기물의 수집, 운반, 보관, 재활용, 처분을 말합니다. &ldquo;처분&rdquo;이란 폐기물의 소각(燒却)·중화(中和)·파쇄(破碎)·고형화(固形化) 등의 중간처분과 매립하거나 해역(海域)으로 배출하는 등의 최종처분을 말합니다.
                         </p>
                       </div>
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -804,7 +804,7 @@ export default function ServicesSection() {
                           </li>
                           <li className="flex items-start gap-3">
                             <span className="text-orange-500 font-black text-xl">•</span>
-                            <span className="text-gray-700">기물 배출이 종료되면 15일 이내에 인터넷 "올바로시스템(www.allbaro.or.kr)"에 건설폐기물 및 처리실적 보고서를 제출</span>
+                            <span className="text-gray-700">기물 배출이 종료되면 15일 이내에 인터넷 &ldquo;올바로시스템(www.allbaro.or.kr)&rdquo;에 건설폐기물 및 처리실적 보고서를 제출</span>
                           </li>
                         </ul>
                       </div>
