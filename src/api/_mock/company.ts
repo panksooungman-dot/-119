@@ -23,7 +23,7 @@ export const services = [
     title: '건물 완전 철거',
     description: '노후 건물, 공장, 창고 등 모든 규모의 건물 완전 철거. 안전 관리 철저히 준수하며 신속하게 진행합니다.',
     icon: 'building',
-    image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&q=80',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1771483550970_%EC%9E%A5%EB%AF%B8%EC%84%A0-1.jpg',
     features: ['건물 구조 안전 분석', '폐기물 처리 일괄 진행', '인허가 서류 대행'],
   },
   {
@@ -31,7 +31,7 @@ export const services = [
     title: '인테리어 철거',
     description: '사무실, 상가, 주택 내부 인테리어 철거. 재개발·리모델링 전 단계를 빠르고 깔끔하게 처리합니다.',
     icon: 'hammer',
-    image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+    image: 'https://dm.geongi.net/data/editor/2507/thumb-7902b830e9087f38ef5a30c4c92ccab0_1752214462_3845_450x400.png',
     features: ['최소 분진·소음 작업', '당일 폐기물 반출', '청소 마무리 서비스'],
   },
   {
@@ -39,7 +39,7 @@ export const services = [
     title: '부분 철거',
     description: '특정 구역만 선택적으로 철거. 구조물 훼손 없이 원하는 부분만 정밀하게 해체합니다.',
     icon: 'wrench',
-    image: 'https://images.unsplash.com/photo-1590496793929-36417d3117de?w=600&q=80',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1770773370786_%EB%B0%95%EC%A7%84%EC%95%84-2.jpg',
     features: ['정밀 선택 철거', '인접 구조물 보호', '최소 공기 진행'],
   },
   {
@@ -47,7 +47,7 @@ export const services = [
     title: '금속·스크랩 처리',
     description: '철거 시 발생하는 금속 스크랩을 전문적으로 분리 수거·처리합니다. 재활용 가능 금속은 정산해드립니다.',
     icon: 'recycle',
-    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1770341592773_%EA%B9%80%EC%8A%B9%EC%A3%BC.png',
     features: ['금속 자원 재활용', '스크랩 정산 서비스', '친환경 처리'],
   },
   {
@@ -55,7 +55,7 @@ export const services = [
     title: '원상복구',
     description: '임대 만료, 폐업 시 원상복구 공사. 세입자 원상복구부터 대규모 상업시설까지 경험이 풍부합니다.',
     icon: 'refresh',
-    image: 'https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=600&q=80',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1771469109645_%EB%B0%95%EC%9D%80%EC%A3%BC.png',
     features: ['임대차 원상복구 전문', '폐업 지원 일괄 처리', '사진 기록 제공'],
   },
   {
@@ -63,7 +63,7 @@ export const services = [
     title: '폐기물 처리',
     description: '건설 폐기물, 대형 폐기물 전문 처리. 법규에 맞는 적법한 폐기물 처리로 고객 부담을 덜어드립니다.',
     icon: 'trash',
-    image: 'https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=600&q=80',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1000012700-1770873000208.jpg',
     features: ['건설폐기물 처리 허가', '적법 처리 증빙 제공', '대용량 처리 가능'],
   },
 ]
