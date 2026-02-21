@@ -16,7 +16,7 @@ const liveInquiries = [
     type: '주택',
     location: '경북 충주시',
     date: '2026.02.12',
-    image: '/reference-sidebar.jpg',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/songpa-building-demolition-90py-complete-removal-1771484190856.jpg',
   },
   {
     id: 2,
@@ -25,7 +25,7 @@ const liveInquiries = [
     type: '상가',
     location: '경북 성주군',
     date: '2026.02.11',
-    image: '/closure-fund-hero.webp',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/songpa-building-demolition-90py-complete-removal-1771484190856.jpg',
   },
   {
     id: 3,
@@ -34,7 +34,7 @@ const liveInquiries = [
     type: '아파트',
     location: '강원특별자치도 춘천시',
     date: '2026.02.11',
-    image: '/reference-2.webp',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/songpa-building-demolition-90py-complete-removal-1771484190856.jpg',
   },
   {
     id: 4,
@@ -43,7 +43,7 @@ const liveInquiries = [
     type: '상가',
     location: '충남 홍성군',
     date: '2026.02.11',
-    image: '/closure-bg.jpg',
+    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/songpa-building-demolition-90py-complete-removal-1771484190856.jpg',
   },
 ]
 
