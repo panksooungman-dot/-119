@@ -63,7 +63,7 @@ export const services = [
     title: '폐기물 처리',
     description: '건설 폐기물, 대형 폐기물 전문 처리. 법규에 맞는 적법한 폐기물 처리로 고객 부담을 덜어드립니다.',
     icon: 'trash',
-    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1770617635275_%EA%B0%95%ED%98%81-4.jpg',
+    image: '/services/waste-main.jpg',
     features: ['건설폐기물 처리 허가', '적법 처리 증빙 제공', '대용량 처리 가능'],
   },
 ]
