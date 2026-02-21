@@ -62,7 +62,7 @@ export default function FloatingMenu() {
   return (
     <div
       ref={containerRef}
-      className="fixed right-4 top-1/2 -translate-y-1/2 z-50 flex flex-col gap-3"
+      className="fixed right-6 top-1/2 -translate-y-1/2 z-[9998] flex flex-col gap-3"
     >
       {menuItems.map((item) => {
         const Icon = item.icon
@@ -71,19 +71,19 @@ export default function FloatingMenu() {
           <a
             key={item.id}
             href={item.href}
-            className={`float-btn group flex flex-col items-center justify-center gap-1 w-14 h-14 rounded-full shadow-lg transition-all duration-200 hover:scale-110 hover:shadow-xl opacity-0 translate-x-16 ${
+            className={`float-btn group flex flex-col items-center justify-center gap-1 w-16 h-16 rounded-full shadow-xl transition-all duration-200 hover:scale-110 hover:shadow-2xl opacity-0 translate-x-16 ${
               item.highlight
                 ? 'bg-orange-500 hover:bg-orange-600'
-                : 'bg-white hover:bg-orange-50 border border-gray-100'
+                : 'bg-white hover:bg-orange-50 border-2 border-gray-200'
             }`}
           >
             <Icon
-              size={20}
+              size={22}
               className={item.highlight ? 'text-white' : 'text-orange-500'}
             />
             <span
-              className={`text-[9px] font-black leading-tight text-center ${
-                item.highlight ? 'text-white' : 'text-gray-600'
+              className={`text-[10px] font-black leading-tight text-center ${
+                item.highlight ? 'text-white' : 'text-gray-700'
               }`}
             >
               {item.label}

@@ -8,10 +8,12 @@ import ProcessSection from './process-section'
 import ContactSection from './contact-section'
 import ClosureSection from './closure-section'
 import FloatingInquiryForm from './floating-inquiry-form'
+import FloatingMenu from './floating-menu'
 
 export default function HomePage() {
   return (
     <>
+      <FloatingMenu />
       <HeroSection />
       <StatsSection />
       <ServicesSection />
