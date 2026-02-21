@@ -1,24 +1,37 @@
-<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-  <!-- Background -->
-  <rect width="400" height="400" fill="#1a1a1a"/>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="#1a1a1a"/>
 
-  <!-- Orange accent circle -->
-  <circle cx="200" cy="140" r="80" fill="none" stroke="#f97316" stroke-width="8"/>
+  <!-- Orange accent ring -->
+  <circle cx="100" cy="100" r="85" fill="none" stroke="#f97316" stroke-width="4"/>
 
-  <!-- Wrecking ball icon -->
-  <circle cx="200" cy="140" r="35" fill="#f97316"/>
-  <line x1="200" y1="105" x2="200" y2="40" stroke="#f97316" stroke-width="4"/>
+  <!-- Wrecking ball and chain -->
+  <line x1="100" y1="50" x2="100" y2="80" stroke="#f97316" stroke-width="3"/>
+  <circle cx="100" cy="90" r="18" fill="#f97316"/>
 
-  <!-- Building silhouette -->
-  <rect x="80" y="120" width="35" height="100" fill="#4a4a4a" opacity="0.8"/>
-  <rect x="285" y="120" width="35" height="100" fill="#4a4a4a" opacity="0.8"/>
+  <!-- Building silhouette - left -->
+  <rect x="40" y="100" width="20" height="60" fill="#4a4a4a" opacity="0.7"/>
+  <rect x="42" y="105" width="4" height="4" fill="#666" opacity="0.5"/>
+  <rect x="48" y="105" width="4" height="4" fill="#666" opacity="0.5"/>
+  <rect x="54" y="105" width="4" height="4" fill="#666" opacity="0.5"/>
+  <rect x="42" y="115" width="4" height="4" fill="#666" opacity="0.5"/>
+  <rect x="48" y="115" width="4" height="4" fill="#666" opacity="0.5"/>
+  <rect x="54" y="115" width="4" height="4" fill="#666" opacity="0.5"/>
 
-  <!-- Company name in Korean -->
-  <text x="200" y="270" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#ffffff" text-anchor="middle">경기금속</text>
+  <!-- Building silhouette - right -->
+  <rect x="140" y="90" width="20" height="70" fill="#4a4a4a" opacity="0.7"/>
+  <rect x="142" y="95" width="4" height="4" fill="#666" opacity="0.5"/>
+  <rect x="148" y="95" width="4" height="4" fill="#666" opacity="0.5"/>
+  <rect x="154" y="95" width="4" height="4" fill="#666" opacity="0.5"/>
+  <rect x="142" y="105" width="4" height="4" fill="#666" opacity="0.5"/>
+  <rect x="148" y="105" width="4" height="4" fill="#666" opacity="0.5"/>
+  <rect x="154" y="105" width="4" height="4" fill="#666" opacity="0.5"/>
 
-  <!-- English subtitle -->
-  <text x="200" y="310" font-family="Arial, sans-serif" font-size="20" font-weight="600" fill="#f97316" text-anchor="middle" letter-spacing="2">DEMOLITION &amp; METAL</text>
+  <!-- Center crane tower -->
+  <rect x="95" y="70" width="10" height="50" fill="#666" opacity="0.8"/>
+  <rect x="85" y="65" width="30" height="5" fill="#f97316"/>
 
-  <!-- Bottom accent line -->
-  <line x1="100" y1="340" x2="300" y2="340" stroke="#f97316" stroke-width="3"/>
+  <!-- Company initial "경" stylized -->
+  <text x="100" y="145" font-family="Arial, sans-serif" font-size="32" font-weight="900" fill="#ffffff" text-anchor="middle">경기</text>
+  <text x="100" y="170" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#f97316" text-anchor="middle">金屬</text>
 </svg>
