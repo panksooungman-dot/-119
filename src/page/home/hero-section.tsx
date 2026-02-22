@@ -38,24 +38,23 @@ export default function HeroSection() {
 
   return (
     <section className="relative h-screen flex items-center justify-center overflow-hidden">
-      {/* Background YouTube Video */}
+      {/* Background Video */}
       <div className="absolute inset-0 overflow-hidden">
-        <iframe
-          src="https://www.youtube.com/embed/JeI7UO-jw-o?autoplay=1&mute=1&loop=1&playlist=JeI7UO-jw-o&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&cc_load_policy=0&iv_load_policy=3"
-          allow="autoplay; encrypted-media"
-          className="absolute pointer-events-none"
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          className="absolute pointer-events-none object-cover"
           style={{
-            width: '177.77vh',
-            height: '56.25vw',
-            minHeight: '100%',
-            minWidth: '100%',
-            position: 'absolute',
-            top: '50%',
-            left: '50%',
-            transform: 'translate(-50%, -58%) scale(1.3)',
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
           }}
-        />
-        {/* Bottom gradient to hide subtitles */}
+        >
+          <source src="/hero-video.mp4" type="video/mp4" />
+        </video>
+        {/* Bottom gradient */}
         <div className="absolute bottom-0 left-0 right-0 h-50 bg-gradient-to-t from-gray-950 via-gray-950/80 to-transparent pointer-events-none" />
       </div>
 
