@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { gsap } from 'gsap'
 import { Phone, ChevronDown } from 'lucide-react'
@@ -12,8 +12,12 @@ export default function HeroSection() {
   const ctaRef = useRef<HTMLDivElement>(null)
   const overlayRef = useRef<HTMLDivElement>(null)
   const videoRef = useRef<HTMLVideoElement>(null)
+  const [isMobile, setIsMobile] = useState(false)
 
   useEffect(() => {
+    // Detect mobile device
+    setIsMobile(/iPhone|iPad|iPod|Android/i.test(navigator.userAgent))
+
     const tl = gsap.timeline({ defaults: { ease: 'power3.out' } })
 
     tl.fromTo(overlayRef.current, { opacity: 1 }, { opacity: 0.55, duration: 1.2 })
@@ -37,7 +41,7 @@ export default function HeroSection() {
       )
 
     // Force video play on mobile
-    if (videoRef.current) {
+    if (videoRef.current && !isMobile) {
       videoRef.current.play().catch(() => {
         // Autoplay blocked, will try again on user interaction
       })
@@ -48,20 +52,40 @@ export default function HeroSection() {
     <section className="relative h-screen flex items-center justify-center overflow-hidden">
       {/* Background Video */}
       <div className="absolute inset-0 overflow-hidden">
-        <video
-          ref={videoRef}
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="auto"
-          className="absolute pointer-events-none object-cover w-full h-full"
-          style={{
-            objectFit: 'cover',
-          }}
-        >
-          <source src="/hero-video.mp4" type="video/mp4" />
-        </video>
+        {isMobile ? (
+          // Mobile: Use YouTube iframe
+          <iframe
+            src="https://www.youtube.com/embed/JeI7UO-jw-o?autoplay=1&mute=1&loop=1&playlist=JeI7UO-jw-o&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&cc_load_policy=0&iv_load_policy=3"
+            allow="autoplay; encrypted-media"
+            className="absolute pointer-events-none"
+            style={{
+              width: '177.77vh',
+              height: '56.25vw',
+              minHeight: '100%',
+              minWidth: '100%',
+              position: 'absolute',
+              top: '50%',
+              left: '50%',
+              transform: 'translate(-50%, -58%) scale(1.3)',
+            }}
+          />
+        ) : (
+          // Desktop: Use local video file
+          <video
+            ref={videoRef}
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            className="absolute pointer-events-none object-cover w-full h-full"
+            style={{
+              objectFit: 'cover',
+            }}
+          >
+            <source src="/hero-video.mp4" type="video/mp4" />
+          </video>
+        )}
         {/* Bottom gradient */}
         <div className="absolute bottom-0 left-0 right-0 h-50 bg-gradient-to-t from-gray-950 via-gray-950/80 to-transparent pointer-events-none" />
       </div>
