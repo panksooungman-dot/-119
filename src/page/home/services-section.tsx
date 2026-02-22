@@ -279,7 +279,7 @@ export default function ServicesSection() {
                       <div className="flex flex-col md:flex-row gap-4 md:gap-6 items-start">
                         <div className="flex-shrink-0 w-full md:w-[300px] lg:w-[400px]">
                           <img
-                            src="/services/building-01.jpg"
+                            src="/services/mechanical-parking.jpg"
                             alt="기계식 주차기 철거"
                             className="w-full h-[200px] md:h-[250px] object-cover rounded-lg md:rounded-xl shadow-lg"
                           />
