@@ -285,20 +285,44 @@ export default function ServicesSection() {
                           />
                         </div>
                         <div className="flex-1">
-                          <div className="flex items-center gap-2 md:gap-3 mb-2 md:mb-3">
+                          <div className="flex items-center gap-2 md:gap-3 mb-3 md:mb-4">
                             <span className="text-3xl md:text-4xl font-black text-orange-500">01</span>
                             <h4 className="text-xl md:text-2xl font-black text-gray-900">
-                              <span className="text-orange-500">기계식 주차기</span> 철거
+                              기계식 주차기 철거
                             </h4>
                           </div>
-                          <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-2 md:mb-3">
-                            노후화된 기계식 주차설비의 안전한 철거를 전문으로 합니다. 복잡한 기계 구조와 전기 시스템에 대한 전문 지식을 바탕으로, 체계적인 해체 계획을 수립하여 작업을 진행합니다.
+                          <h5 className="text-base md:text-lg font-bold text-gray-900 mb-2 md:mb-3">
+                            안전하고 신속한 기계식 주차기 철거 전문
+                          </h5>
+                          <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-3 md:mb-4">
+                            노후화되거나 고장난 기계식 주차기, 더 이상 방치하지 마세요.
                           </p>
+                          <div className="mb-3 md:mb-4">
+                            <p className="font-bold text-gray-900 text-sm md:text-base mb-2">우리의 전문 서비스</p>
+                            <ul className="space-y-1.5 md:space-y-2 text-gray-700 text-sm md:text-base">
+                              <li className="flex items-start gap-2">
+                                <span className="text-orange-500 font-bold flex-shrink-0">•</span>
+                                <span><strong>정밀 해체 시스템:</strong> 복잡한 기계식 주차설비를 안전하게 분해·철거합니다</span>
+                              </li>
+                              <li className="flex items-start gap-2">
+                                <span className="text-orange-500 font-bold flex-shrink-0">•</span>
+                                <span><strong>현장 맞춤 솔루션:</strong> 지하식, 타워식, 승강식 등 모든 유형의 기계식 주차기 철거 가능</span>
+                              </li>
+                              <li className="flex items-start gap-2">
+                                <span className="text-orange-500 font-bold flex-shrink-0">•</span>
+                                <span><strong>폐기물 처리 원스톱:</strong> 철거부터 폐자재 수거, 적법한 폐기물 처리까지 책임집니다</span>
+                              </li>
+                              <li className="flex items-start gap-2">
+                                <span className="text-orange-500 font-bold flex-shrink-0">•</span>
+                                <span><strong>빠른 공사 기간:</strong> 체계적인 공정 관리로 건물 운영 지장 최소화</span>
+                              </li>
+                            </ul>
+                          </div>
                           <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-2 md:mb-3">
-                            전기 차단부터 구동장치 분리, 프레임 해체까지 단계별 안전 절차를 준수하며, 유압 장치 및 전기 배선의 안전한 처리를 보장합니다.
+                            20년 이상의 철거 경험과 전문 장비, 안전관리 시스템으로 귀사의 주차시설 리모델링을 완벽하게 지원합니다.
                           </p>
-                          <p className="text-gray-700 text-sm md:text-base leading-relaxed">
-                            철거 후 발생하는 금속 폐기물은 분류하여 재활용하고, 현장 정리까지 책임지고 완료합니다.
+                          <p className="text-orange-600 font-bold text-sm md:text-base">
+                            공사 전 무료 현장 조사 및 견적 상담 제공
                           </p>
                         </div>
                       </div>
@@ -313,20 +337,44 @@ export default function ServicesSection() {
                           />
                         </div>
                         <div className="flex-1">
-                          <div className="flex items-center gap-2 md:gap-3 mb-2 md:mb-3">
+                          <div className="flex items-center gap-2 md:gap-3 mb-3 md:mb-4">
                             <span className="text-3xl md:text-4xl font-black text-orange-500">02</span>
                             <h4 className="text-xl md:text-2xl font-black text-gray-900">
-                              <span className="text-orange-500">주차타워</span> 철거
+                              주차타워 철거
                             </h4>
                           </div>
-                          <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-2 md:mb-3">
-                            대형 주차타워 구조물의 해체는 높은 기술력과 전문 장비가 필요한 고난도 작업입니다. 구조 안전 진단을 선행하여 붕괴 위험을 사전에 차단하고, 인근 건물과 시설물의 안전을 최우선으로 고려합니다.
+                          <h5 className="text-base md:text-lg font-bold text-gray-900 mb-2 md:mb-3">
+                            대형 주차타워 해체, 안전이 최우선입니다
+                          </h5>
+                          <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-3 md:mb-4">
+                            높이 수십 미터의 주차타워 철거, 전문가에게 맡기세요.
                           </p>
+                          <div className="mb-3 md:mb-4">
+                            <p className="font-bold text-gray-900 text-sm md:text-base mb-2">차별화된 철거 기술</p>
+                            <ul className="space-y-1.5 md:space-y-2 text-gray-700 text-sm md:text-base">
+                              <li className="flex items-start gap-2">
+                                <span className="text-orange-500 font-bold flex-shrink-0">•</span>
+                                <span><strong>고층 구조물 해체 전문:</strong> 다층 주차타워의 안전한 단계별 해체</span>
+                              </li>
+                              <li className="flex items-start gap-2">
+                                <span className="text-orange-500 font-bold flex-shrink-0">•</span>
+                                <span><strong>중장비 운용 노하우:</strong> 크레인, 브레이커 등 대형 장비를 활용한 효율적 작업</span>
+                              </li>
+                              <li className="flex items-start gap-2">
+                                <span className="text-orange-500 font-bold flex-shrink-0">•</span>
+                                <span><strong>주변 안전 확보:</strong> 낙하물 방지망, 방음·방진 시설 설치로 인근 피해 제로화</span>
+                              </li>
+                              <li className="flex items-start gap-2">
+                                <span className="text-orange-500 font-bold flex-shrink-0">•</span>
+                                <span><strong>구조 안전 검토:</strong> 철거 전 구조 전문가의 정밀 분석으로 붕괴 위험 사전 차단</span>
+                              </li>
+                            </ul>
+                          </div>
                           <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-2 md:mb-3">
-                            층별 하향식 해체 방식을 적용하여 안전성을 확보하며, 대형 크레인과 전문 절단 장비를 활용한 체계적인 해체 작업을 수행합니다.
+                            대규모 주차타워부터 소형 기계식 주차설비까지, 어떤 규모든 안전하고 깨끗하게 철거합니다.
                           </p>
-                          <p className="text-gray-700 text-sm md:text-base leading-relaxed">
-                            철골 구조물의 재활용 가능 자재는 분류 수거하여 처리 비용을 절감하고, 환경 보호에도 기여합니다.
+                          <p className="text-orange-600 font-bold text-sm md:text-base">
+                            건설폐기물 처리 인허가 완비 | 안전사고 Zero 기록 보유
                           </p>
                         </div>
                       </div>
@@ -341,20 +389,44 @@ export default function ServicesSection() {
                           />
                         </div>
                         <div className="flex-1">
-                          <div className="flex items-center gap-2 md:gap-3 mb-2 md:mb-3">
+                          <div className="flex items-center gap-2 md:gap-3 mb-3 md:mb-4">
                             <span className="text-3xl md:text-4xl font-black text-orange-500">03</span>
                             <h4 className="text-xl md:text-2xl font-black text-gray-900">
-                              <span className="text-orange-500">공장철거</span> 및 정리
+                              공장철거 및 정리
                             </h4>
                           </div>
-                          <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-2 md:mb-3">
-                            공장 이전이나 폐업 시 발생하는 대규모 철거 및 정리 작업을 원스톱으로 처리합니다. 생산설비, 기계장치, 배관 시스템, 전기 설비 등 공장 내 모든 시설물의 철거와 반출을 체계적으로 진행합니다.
+                          <h5 className="text-base md:text-lg font-bold text-gray-900 mb-2 md:mb-3">
+                            공장 이전·폐쇄 시 완벽한 철거 정리 솔루션
+                          </h5>
+                          <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-3 md:mb-4">
+                            오래된 공장 설비와 건물, 깔끔하게 정리해드립니다.
                           </p>
+                          <div className="mb-3 md:mb-4">
+                            <p className="font-bold text-gray-900 text-sm md:text-base mb-2">통합 철거 서비스</p>
+                            <ul className="space-y-1.5 md:space-y-2 text-gray-700 text-sm md:text-base">
+                              <li className="flex items-start gap-2">
+                                <span className="text-orange-500 font-bold flex-shrink-0">•</span>
+                                <span><strong>설비 해체 전문:</strong> 생산라인, 대형 기계설비, 배관·덕트 등 산업설비 철거</span>
+                              </li>
+                              <li className="flex items-start gap-2">
+                                <span className="text-orange-500 font-bold flex-shrink-0">•</span>
+                                <span><strong>건물 철거:</strong> 공장 건물, 부속 건물, 위험 구조물의 안전한 해체</span>
+                              </li>
+                              <li className="flex items-start gap-2">
+                                <span className="text-orange-500 font-bold flex-shrink-0">•</span>
+                                <span><strong>토지 정리:</strong> 철거 후 폐자재 수거, 토지 정지 작업까지 원스톱 처리</span>
+                              </li>
+                              <li className="flex items-start gap-2">
+                                <span className="text-orange-500 font-bold flex-shrink-0">•</span>
+                                <span><strong>유가물 회수:</strong> 고철, 비철금속 등 유가물 분리로 철거 비용 절감 효과</span>
+                              </li>
+                            </ul>
+                          </div>
                           <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-2 md:mb-3">
-                            작업환경, 장비 사용 여부, 폐기물 종류와 양에 따라 정확한 견적을 산출하며, 산업폐기물 처리 허가를 보유하여 합법적이고 안전한 폐기물 처리를 보장합니다.
+                            환경 법규를 준수하며, 석면·유해물질 처리도 안전하게 진행합니다. 공장 부지를 새로운 가능성의 공간으로 되돌려드립니다.
                           </p>
-                          <p className="text-gray-700 text-sm md:text-base leading-relaxed">
-                            대형 중장비와 전문 인력을 투입하여 신속하게 작업을 완료하고, 부지 정리까지 깔끔하게 마무리합니다.
+                          <p className="text-orange-600 font-bold text-sm md:text-base">
+                            환경부 인증 폐기물 처리 | 대형 공장 철거 다수 실적 보유
                           </p>
                         </div>
                       </div>
@@ -369,20 +441,44 @@ export default function ServicesSection() {
                           />
                         </div>
                         <div className="flex-1">
-                          <div className="flex items-center gap-2 md:gap-3 mb-2 md:mb-3">
+                          <div className="flex items-center gap-2 md:gap-3 mb-3 md:mb-4">
                             <span className="text-3xl md:text-4xl font-black text-orange-500">04</span>
                             <h4 className="text-xl md:text-2xl font-black text-gray-900">
-                              <span className="text-orange-500">노후 호이스트·승강기·엘리베이터</span> 철거
+                              노후 호이스트·승강기·엘리베이터 철거
                             </h4>
                           </div>
-                          <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-2 md:mb-3">
-                            안전사고 위험이 높은 노후 승강설비의 전문 철거 서비스를 제공합니다. 호이스트, 화물용 승강기, 노후 엘리베이터 등 수직 이동 장치의 해체는 고소작업과 중량물 취급 기술이 필수적입니다.
+                          <h5 className="text-base md:text-lg font-bold text-gray-900 mb-2 md:mb-3">
+                            위험한 노후 승강설비, 전문 철거로 안전 확보
+                          </h5>
+                          <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-3 md:mb-4">
+                            수명을 다한 승강설비, 방치는 곧 대형 사고로 이어집니다.
                           </p>
+                          <div className="mb-3 md:mb-4">
+                            <p className="font-bold text-gray-900 text-sm md:text-base mb-2">승강설비 철거 전문 서비스</p>
+                            <ul className="space-y-1.5 md:space-y-2 text-gray-700 text-sm md:text-base">
+                              <li className="flex items-start gap-2">
+                                <span className="text-orange-500 font-bold flex-shrink-0">•</span>
+                                <span><strong>호이스트 철거:</strong> 건설용 호이스트, 화물용 호이스트의 안전한 해체 및 철거</span>
+                              </li>
+                              <li className="flex items-start gap-2">
+                                <span className="text-orange-500 font-bold flex-shrink-0">•</span>
+                                <span><strong>노후 승강기 교체:</strong> 기존 승강기 완전 철거 후 신규 설치 준비 지원</span>
+                              </li>
+                              <li className="flex items-start gap-2">
+                                <span className="text-orange-500 font-bold flex-shrink-0">•</span>
+                                <span><strong>엘리베이터 리모델링:</strong> 구형 엘리베이터 철거부터 샤프트 정리까지 일괄 시공</span>
+                              </li>
+                              <li className="flex items-start gap-2">
+                                <span className="text-orange-500 font-bold flex-shrink-0">•</span>
+                                <span><strong>안전 인증 작업:</strong> 승강기 철거 시 관련 법규와 안전기준 완벽 준수</span>
+                              </li>
+                            </ul>
+                          </div>
                           <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-2 md:mb-3">
-                            권상기계실부터 승강로 내부 가이드레일, 카, 카운터웨이트까지 모든 구성품을 안전하게 해체하며, 승강로 내부의 좁은 공간에서도 정밀한 작업이 가능합니다.
+                            승강설비는 안전이 생명입니다. 철거 전문 기술진과 특수 장비로 무사고 철거를 약속드립니다.
                           </p>
-                          <p className="text-gray-700 text-sm md:text-base leading-relaxed">
-                            전기 안전 조치를 최우선으로 하고, 추락 방지 안전장치를 완비한 전문 인력이 작업하여 무사고 철거를 실현합니다.
+                          <p className="text-orange-600 font-bold text-sm md:text-base">
+                            승강기 철거 자격 보유 | 긴급 철거 24시간 대응 가능
                           </p>
                         </div>
                       </div>
