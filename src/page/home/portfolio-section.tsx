@@ -18,7 +18,13 @@ export default function PortfolioSection() {
   const [canScrollLeft, setCanScrollLeft] = useState(false)
   const [canScrollRight, setCanScrollRight] = useState(true)
   const [selectedPortfolio, setSelectedPortfolio] = useState<typeof portfolios[0] | null>(null)
-  const [displayCount, setDisplayCount] = useState(12)
+  const [displayCounts, setDisplayCounts] = useState<Record<string, number>>({
+    '전체': 12,
+    '건물 완전 철거': 12,
+    '인테리어 철거': 12,
+    '원상복구': 12,
+    '금속·스크랩 처리': 12,
+  })
 
   const filtered = activeCategory === '전체'
     ? portfolios
@@ -79,17 +85,21 @@ export default function PortfolioSection() {
   }, [])
 
   useEffect(() => {
-    // Reset scroll position and display count when category changes
+    // Reset scroll position when category changes
     if (scrollContainerRef.current) {
       scrollContainerRef.current.scrollLeft = 0
       setActiveIndex(0)
     }
-    setDisplayCount(12)
   }, [activeCategory])
 
   const handleLoadMore = () => {
-    setDisplayCount((prev) => prev + 12)
+    setDisplayCounts((prev) => ({
+      ...prev,
+      [activeCategory]: prev[activeCategory] + 12,
+    }))
   }
+
+  const currentDisplayCount = displayCounts[activeCategory] || 12
 
   return (
     <section id="portfolio" className="py-12 md:py-24 px-4 md:px-6 bg-gray-50">
@@ -164,7 +174,7 @@ export default function PortfolioSection() {
         {activeCategory && (
           <>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4 lg:gap-6">
-          {filtered.slice(0, displayCount).map((item) => (
+          {filtered.slice(0, currentDisplayCount).map((item) => (
             <div
               key={item.id}
               onClick={() => setSelectedPortfolio(item)}
@@ -214,7 +224,7 @@ export default function PortfolioSection() {
           </div>
 
           {/* Load More Button */}
-          {displayCount < filtered.length && (
+          {currentDisplayCount < filtered.length && (
             <div className="text-center mt-8 md:mt-12">
               <button
                 onClick={handleLoadMore}
@@ -223,7 +233,7 @@ export default function PortfolioSection() {
                 <span>더보기</span>
                 <ChevronRight size={20} className="md:w-6 md:h-6" />
                 <span className="text-sm md:text-base font-semibold">
-                  ({displayCount}/{filtered.length})
+                  ({currentDisplayCount}/{filtered.length})
                 </span>
               </button>
             </div>
