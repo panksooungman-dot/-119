@@ -102,7 +102,7 @@ export const portfolios = [
     category: '건물 완전 철거',
     area: '660㎡',
     duration: '5일',
-    image: '/portfolio-building-demo.jpg',
+    image: '/portfolio-building-demo-2.jpg',
   },
   {
     id: 2,
