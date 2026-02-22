@@ -6,7 +6,7 @@ import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import {
   CheckCircle2, ArrowRight, Phone, AlertTriangle,
-  BadgeCheck, TrendingDown, Clock, ShieldCheck, ChevronDown
+  BadgeCheck, TrendingDown, Clock, ShieldCheck, ChevronDown, ArrowLeft, Home
 } from 'lucide-react'
 import { companyInfo } from '@/state/company'
 
@@ -149,6 +149,23 @@ export default function ClosureFundPage() {
 
   return (
     <div className="pt-16">
+      {/* Navigation Buttons */}
+      <div className="fixed top-20 left-4 md:left-6 z-40 flex gap-2">
+        <button
+          onClick={() => window.history.back()}
+          className="flex items-center gap-2 bg-white/90 hover:bg-white text-gray-900 font-bold px-4 py-2 rounded-lg shadow-lg transition-all duration-200 hover:scale-105 backdrop-blur-sm"
+        >
+          <ArrowLeft size={18} />
+          <span className="hidden sm:inline">뒤로가기</span>
+        </button>
+        <Link
+          href="/"
+          className="flex items-center gap-2 bg-orange-500/90 hover:bg-orange-500 text-white font-bold px-4 py-2 rounded-lg shadow-lg transition-all duration-200 hover:scale-105 backdrop-blur-sm"
+        >
+          <Home size={18} />
+          <span className="hidden sm:inline">홈으로</span>
+        </Link>
+      </div>
 
       {/* Hero */}
       <section className="relative min-h-[85vh] flex items-center overflow-hidden">
