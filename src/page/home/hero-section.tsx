@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
 import Link from 'next/link'
 import { gsap } from 'gsap'
 import { Phone, ChevronDown } from 'lucide-react'
@@ -12,12 +12,8 @@ export default function HeroSection() {
   const ctaRef = useRef<HTMLDivElement>(null)
   const overlayRef = useRef<HTMLDivElement>(null)
   const videoRef = useRef<HTMLVideoElement>(null)
-  const [isMobile, setIsMobile] = useState(false)
 
   useEffect(() => {
-    // Detect mobile device
-    setIsMobile(/iPhone|iPad|iPod|Android/i.test(navigator.userAgent))
-
     const tl = gsap.timeline({ defaults: { ease: 'power3.out' } })
 
     tl.fromTo(overlayRef.current, { opacity: 1 }, { opacity: 0.55, duration: 1.2 })
