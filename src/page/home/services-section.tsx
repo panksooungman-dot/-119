@@ -275,12 +275,12 @@ export default function ServicesSection() {
                   <div className="border-t border-gray-200 pt-4 md:pt-6 mb-6 md:mb-8">
                     <h3 className="text-lg md:text-xl font-black text-gray-900 mb-4 md:mb-6">세부 서비스 안내</h3>
                     <div className="space-y-6 md:space-y-8">
-                      {/* 01 건축물 완파 */}
+                      {/* 01 기계식 주차기 철거 */}
                       <div className="flex flex-col md:flex-row gap-4 md:gap-6 items-start">
                         <div className="flex-shrink-0 w-full md:w-[300px] lg:w-[400px]">
                           <img
                             src="/services/building-01.jpg"
-                            alt="건축물 완파"
+                            alt="기계식 주차기 철거"
                             className="w-full h-[200px] md:h-[250px] object-cover rounded-lg md:rounded-xl shadow-lg"
                           />
                         </div>
@@ -288,24 +288,27 @@ export default function ServicesSection() {
                           <div className="flex items-center gap-2 md:gap-3 mb-2 md:mb-3">
                             <span className="text-3xl md:text-4xl font-black text-orange-500">01</span>
                             <h4 className="text-xl md:text-2xl font-black text-gray-900">
-                              <span className="text-orange-500">건축물</span> 완파
+                              <span className="text-orange-500">기계식 주차기</span> 철거
                             </h4>
                           </div>
                           <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-2 md:mb-3">
-                            &ldquo;건물 완파&rdquo;는 건물을 완전히 철거하거나 파괴하는 것을 의미합니다. 이는 일반적으로 건축물의 수명이 다했거나, 재건축, 안전 문제 등으로 인해 진행됩니다. 철거 과정은 내부 철거, 외장재 해체, 골조 해체, 기초 해체 등의 단계를 거치며, 마지막에는 폐기물 처리까지 완료해야 합니다.
+                            노후화된 기계식 주차설비의 안전한 철거를 전문으로 합니다. 복잡한 기계 구조와 전기 시스템에 대한 전문 지식을 바탕으로, 체계적인 해체 계획을 수립하여 작업을 진행합니다.
                           </p>
-                          <p className="text-gray-700 leading-relaxed">
-                            각종 폐기물 처리를 깔끔하게 수거하여 드립니다.
+                          <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-2 md:mb-3">
+                            전기 차단부터 구동장치 분리, 프레임 해체까지 단계별 안전 절차를 준수하며, 유압 장치 및 전기 배선의 안전한 처리를 보장합니다.
+                          </p>
+                          <p className="text-gray-700 text-sm md:text-base leading-relaxed">
+                            철거 후 발생하는 금속 폐기물은 분류하여 재활용하고, 현장 정리까지 책임지고 완료합니다.
                           </p>
                         </div>
                       </div>
 
-                      {/* 02 공장 철거 */}
+                      {/* 02 주차타워 철거 */}
                       <div className="flex flex-col md:flex-row gap-4 md:gap-6 items-start">
                         <div className="flex-shrink-0 w-full md:w-[300px] lg:w-[400px]">
                           <img
                             src="/services/building-02.jpg"
-                            alt="공장 철거"
+                            alt="주차타워 철거"
                             className="w-full h-[200px] md:h-[250px] object-cover rounded-lg md:rounded-xl shadow-lg"
                           />
                         </div>
@@ -313,24 +316,27 @@ export default function ServicesSection() {
                           <div className="flex items-center gap-2 md:gap-3 mb-2 md:mb-3">
                             <span className="text-3xl md:text-4xl font-black text-orange-500">02</span>
                             <h4 className="text-xl md:text-2xl font-black text-gray-900">
-                              <span className="text-orange-500">공장</span> 철거
+                              <span className="text-orange-500">주차타워</span> 철거
                             </h4>
                           </div>
                           <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-2 md:mb-3">
-                            철거비용을 책정할때 작업환경, 장비사용여부, 인건비, 폐기물처리비 등 작업의 현태 및 난이도 등 여러가지 조건에 따라서 견적이 책정됩니다
+                            대형 주차타워 구조물의 해체는 높은 기술력과 전문 장비가 필요한 고난도 작업입니다. 구조 안전 진단을 선행하여 붕괴 위험을 사전에 차단하고, 인근 건물과 시설물의 안전을 최우선으로 고려합니다.
+                          </p>
+                          <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-2 md:mb-3">
+                            층별 하향식 해체 방식을 적용하여 안전성을 확보하며, 대형 크레인과 전문 절단 장비를 활용한 체계적인 해체 작업을 수행합니다.
                           </p>
                           <p className="text-gray-700 text-sm md:text-base leading-relaxed">
-                            여기에 따른 폐기물 처리까지 완벽하게 처리하여드립니다.
+                            철골 구조물의 재활용 가능 자재는 분류 수거하여 처리 비용을 절감하고, 환경 보호에도 기여합니다.
                           </p>
                         </div>
                       </div>
 
-                      {/* 03 아파트 철거 */}
+                      {/* 03 공장철거 및 정리 */}
                       <div className="flex flex-col md:flex-row gap-4 md:gap-6 items-start">
                         <div className="flex-shrink-0 w-full md:w-[300px] lg:w-[400px]">
                           <img
                             src="/services/building-03.jpg"
-                            alt="아파트 철거"
+                            alt="공장철거 및 정리"
                             className="w-full h-[200px] md:h-[250px] object-cover rounded-lg md:rounded-xl shadow-lg"
                           />
                         </div>
@@ -338,21 +344,27 @@ export default function ServicesSection() {
                           <div className="flex items-center gap-2 md:gap-3 mb-2 md:mb-3">
                             <span className="text-3xl md:text-4xl font-black text-orange-500">03</span>
                             <h4 className="text-xl md:text-2xl font-black text-gray-900">
-                              <span className="text-orange-500">아파트</span> 철거
+                              <span className="text-orange-500">공장철거</span> 및 정리
                             </h4>
                           </div>
+                          <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-2 md:mb-3">
+                            공장 이전이나 폐업 시 발생하는 대규모 철거 및 정리 작업을 원스톱으로 처리합니다. 생산설비, 기계장치, 배관 시스템, 전기 설비 등 공장 내 모든 시설물의 철거와 반출을 체계적으로 진행합니다.
+                          </p>
+                          <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-2 md:mb-3">
+                            작업환경, 장비 사용 여부, 폐기물 종류와 양에 따라 정확한 견적을 산출하며, 산업폐기물 처리 허가를 보유하여 합법적이고 안전한 폐기물 처리를 보장합니다.
+                          </p>
                           <p className="text-gray-700 text-sm md:text-base leading-relaxed">
-                            기계식 공법에 비해 철거 기간을 대폭 줄일 수 있고 비용도 30% 이상 절감되며 더 안전하다는 평가를 받습니다.
+                            대형 중장비와 전문 인력을 투입하여 신속하게 작업을 완료하고, 부지 정리까지 깔끔하게 마무리합니다.
                           </p>
                         </div>
                       </div>
 
-                      {/* 04 주택 철거 */}
+                      {/* 04 노후 호이스트 및 노후승강기·엘리베이터 철거 */}
                       <div className="flex flex-col md:flex-row gap-4 md:gap-6 items-start">
                         <div className="flex-shrink-0 w-full md:w-[300px] lg:w-[400px]">
                           <img
                             src="/services/building-04.jpg"
-                            alt="주택 철거"
+                            alt="노후 호이스트 및 승강기 철거"
                             className="w-full h-[200px] md:h-[250px] object-cover rounded-lg md:rounded-xl shadow-lg"
                           />
                         </div>
@@ -360,14 +372,17 @@ export default function ServicesSection() {
                           <div className="flex items-center gap-2 md:gap-3 mb-2 md:mb-3">
                             <span className="text-3xl md:text-4xl font-black text-orange-500">04</span>
                             <h4 className="text-xl md:text-2xl font-black text-gray-900">
-                              <span className="text-orange-500">주택</span> 철거
+                              <span className="text-orange-500">노후 호이스트·승강기·엘리베이터</span> 철거
                             </h4>
                           </div>
                           <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-2 md:mb-3">
-                            주택 철거는 건축물 해체 신고와 절차를 따라야 하며, 폐기물 처리와 안전 관리에 유의해야 합니다. 철거 비용은 건물의 규모, 구조, 폐기물 처리 등에 따라 달라질 수 있습니다.
+                            안전사고 위험이 높은 노후 승강설비의 전문 철거 서비스를 제공합니다. 호이스트, 화물용 승강기, 노후 엘리베이터 등 수직 이동 장치의 해체는 고소작업과 중량물 취급 기술이 필수적입니다.
+                          </p>
+                          <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-2 md:mb-3">
+                            권상기계실부터 승강로 내부 가이드레일, 카, 카운터웨이트까지 모든 구성품을 안전하게 해체하며, 승강로 내부의 좁은 공간에서도 정밀한 작업이 가능합니다.
                           </p>
                           <p className="text-gray-700 text-sm md:text-base leading-relaxed">
-                            각종 폐기물처리를 깔끔하게 처리하여 드립니다.
+                            전기 안전 조치를 최우선으로 하고, 추락 방지 안전장치를 완비한 전문 인력이 작업하여 무사고 철거를 실현합니다.
                           </p>
                         </div>
                       </div>
