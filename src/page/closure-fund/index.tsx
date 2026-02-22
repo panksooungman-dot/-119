@@ -278,7 +278,7 @@ export default function ClosureFundPage() {
             </div>
             <div className="scroll-anim relative">
               <img
-                src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80"
+                src="https://images.unsplash.com/photo-1590650153855-d9e808231d41?w=600&q=80"
                 alt="폐업 상가 철거"
                 className="w-full h-72 object-cover rounded-2xl"
               />
