@@ -24,6 +24,28 @@ function Header() {
     { href: '#contact', label: '문의하기' },
   ]
 
+  const handleSmoothScroll = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    if (href.startsWith('#')) {
+      e.preventDefault()
+      const targetId = href.substring(1)
+      const targetElement = document.getElementById(targetId)
+
+      if (targetElement) {
+        const headerOffset = 64 // Header height
+        const elementPosition = targetElement.getBoundingClientRect().top
+        const offsetPosition = elementPosition + window.pageYOffset - headerOffset
+
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: 'smooth'
+        })
+
+        // Close mobile menu if open
+        setMenuOpen(false)
+      }
+    }
+  }
+
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
@@ -42,12 +64,13 @@ function Header() {
         {/* Desktop Nav */}
         <nav className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => {
-            const isExternal = link.href.startsWith('#')
-            return isExternal ? (
+            const isHashLink = link.href.startsWith('#')
+            return isHashLink ? (
               <a
                 key={link.href}
                 href={link.href}
-                className={`text-sm font-medium transition-colors hover:opacity-70 ${
+                onClick={(e) => handleSmoothScroll(e, link.href)}
+                className={`text-sm font-medium transition-colors hover:opacity-70 cursor-pointer ${
                   scrolled ? 'text-gray-700' : 'text-white'
                 }`}
               >
@@ -94,15 +117,15 @@ function Header() {
 
       {/* Mobile Menu */}
       {menuOpen && (
-        <div className="md:hidden bg-white border-t">
+        <div className="md:hidden bg-white border-t shadow-lg">
           {navLinks.map((link) => {
-            const isExternal = link.href.startsWith('#')
-            return isExternal ? (
+            const isHashLink = link.href.startsWith('#')
+            return isHashLink ? (
               <a
                 key={link.href}
                 href={link.href}
-                onClick={() => setMenuOpen(false)}
-                className="block px-6 py-3 text-gray-700 text-sm font-medium border-b border-gray-100 hover:bg-gray-50"
+                onClick={(e) => handleSmoothScroll(e, link.href)}
+                className="block px-6 py-3 text-gray-700 text-sm font-medium border-b border-gray-100 hover:bg-gray-50 cursor-pointer"
               >
                 {link.label}
               </a>
