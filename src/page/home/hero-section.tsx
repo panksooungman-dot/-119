@@ -11,6 +11,7 @@ export default function HeroSection() {
   const subRef = useRef<HTMLParagraphElement>(null)
   const ctaRef = useRef<HTMLDivElement>(null)
   const overlayRef = useRef<HTMLDivElement>(null)
+  const videoRef = useRef<HTMLVideoElement>(null)
 
   useEffect(() => {
     const tl = gsap.timeline({ defaults: { ease: 'power3.out' } })
@@ -34,6 +35,13 @@ export default function HeroSection() {
         { y: 0, opacity: 1, duration: 0.7 },
         '-=0.4'
       )
+
+    // Force video play on mobile
+    if (videoRef.current) {
+      videoRef.current.play().catch(() => {
+        // Autoplay blocked, will try again on user interaction
+      })
+    }
   }, [])
 
   return (
@@ -41,14 +49,14 @@ export default function HeroSection() {
       {/* Background Video */}
       <div className="absolute inset-0 overflow-hidden">
         <video
+          ref={videoRef}
           autoPlay
           muted
           loop
           playsInline
-          className="absolute pointer-events-none object-cover"
+          preload="auto"
+          className="absolute pointer-events-none object-cover w-full h-full"
           style={{
-            width: '100%',
-            height: '100%',
             objectFit: 'cover',
           }}
         >
