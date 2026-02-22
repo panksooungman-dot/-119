@@ -41,7 +41,7 @@ export default function HeroSection() {
       {/* Background Video */}
       <div className="absolute inset-0 overflow-hidden">
         <iframe
-          src="https://www.youtube.com/embed/S95uqnd-7EU?autoplay=1&mute=1&loop=1&playlist=S95uqnd-7EU&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&cc_load_policy=0&iv_load_policy=3&start=23"
+          src="https://www.youtube.com/embed/S95uqnd-7EU?autoplay=1&mute=1&loop=1&playlist=S95uqnd-7EU&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&cc_load_policy=0&iv_load_policy=3&start=25"
           allow="autoplay; encrypted-media"
           className="absolute pointer-events-none"
           style={{
