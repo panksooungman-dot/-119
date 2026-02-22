@@ -11,13 +11,14 @@ gsap.registerPlugin(ScrollTrigger)
 const categories = ['전체', '건물 완전 철거', '인테리어 철거', '원상복구', '금속·스크랩 처리']
 
 export default function PortfolioSection() {
-  const [activeCategory, setActiveCategory] = useState('')
+  const [activeCategory, setActiveCategory] = useState('전체')
   const sectionRef = useRef<HTMLDivElement>(null)
   const scrollContainerRef = useRef<HTMLDivElement>(null)
   const [activeIndex, setActiveIndex] = useState(0)
   const [canScrollLeft, setCanScrollLeft] = useState(false)
   const [canScrollRight, setCanScrollRight] = useState(true)
   const [selectedPortfolio, setSelectedPortfolio] = useState<typeof portfolios[0] | null>(null)
+  const [displayCount, setDisplayCount] = useState(12)
 
   const filtered = activeCategory === '전체'
     ? portfolios
@@ -78,12 +79,17 @@ export default function PortfolioSection() {
   }, [])
 
   useEffect(() => {
-    // Reset scroll position when category changes
+    // Reset scroll position and display count when category changes
     if (scrollContainerRef.current) {
       scrollContainerRef.current.scrollLeft = 0
       setActiveIndex(0)
     }
+    setDisplayCount(12)
   }, [activeCategory])
+
+  const handleLoadMore = () => {
+    setDisplayCount((prev) => prev + 12)
+  }
 
   return (
     <section id="portfolio" className="py-12 md:py-24 px-4 md:px-6 bg-gray-50">
@@ -156,8 +162,9 @@ export default function PortfolioSection() {
 
         {/* Portfolio Grid - Only show when category is selected */}
         {activeCategory && (
+          <>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4 lg:gap-6">
-          {filtered.slice(0, 20).map((item) => (
+          {filtered.slice(0, displayCount).map((item) => (
             <div
               key={item.id}
               onClick={() => setSelectedPortfolio(item)}
@@ -205,6 +212,23 @@ export default function PortfolioSection() {
             </div>
           ))}
           </div>
+
+          {/* Load More Button */}
+          {displayCount < filtered.length && (
+            <div className="text-center mt-8 md:mt-12">
+              <button
+                onClick={handleLoadMore}
+                className="inline-flex items-center gap-2 md:gap-3 bg-orange-500 hover:bg-orange-600 text-white font-black px-8 md:px-12 py-4 md:py-5 text-base md:text-lg rounded-lg transition-all duration-200 hover:scale-105 shadow-xl"
+              >
+                <span>더보기</span>
+                <ChevronRight size={20} className="md:w-6 md:h-6" />
+                <span className="text-sm md:text-base font-semibold">
+                  ({displayCount}/{filtered.length})
+                </span>
+              </button>
+            </div>
+          )}
+          </>
         )}
 
         {/* Modal */}
