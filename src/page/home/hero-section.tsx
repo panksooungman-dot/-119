@@ -47,10 +47,11 @@ export default function HeroSection() {
             backgroundImage: 'url(https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80)',
           }}
         />
-        {/* YouTube video overlay for desktop */}
+        {/* YouTube video overlay */}
         <iframe
-          src="https://www.youtube.com/embed/JeI7UO-jw-o?autoplay=1&mute=1&loop=1&playlist=JeI7UO-jw-o&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&cc_load_policy=0&iv_load_policy=3"
-          allow="autoplay; encrypted-media"
+          src="https://www.youtube.com/embed/JeI7UO-jw-o?autoplay=1&mute=1&loop=1&playlist=JeI7UO-jw-o&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&cc_load_policy=0&iv_load_policy=3&disablekb=1&fs=0&origin=https://yourdomain.com"
+          allow="autoplay; encrypted-media; fullscreen"
+          title="Background Video"
           className="absolute pointer-events-none z-10"
           style={{
             width: '177.77vh',
