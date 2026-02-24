@@ -85,10 +85,10 @@ export default function ServicesSection() {
         <div className="mb-8 md:mb-16 text-center">
           <p className="text-orange-500 text-xs md:text-sm font-bold tracking-widest uppercase mb-2 md:mb-4">서비스</p>
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black text-gray-900 leading-tight mb-3 md:mb-6">
-            전문 철거 서비스 <span className="text-orange-500">6가지 분야</span>
+            전문 철거 서비스 <span className="text-orange-500">3가지 분야</span>
           </h2>
           <p className="text-gray-600 text-base md:text-lg lg:text-xl leading-relaxed max-w-3xl mx-auto px-2">
-            건물 철거부터 금속 처리, 원상복구까지 모든 철거 관련 업무를 원스톱으로 처리합니다.
+            건물 철거부터 금속 처리, 폐기물 처리까지 모든 철거 관련 업무를 원스톱으로 처리합니다.
           </p>
         </div>
 
