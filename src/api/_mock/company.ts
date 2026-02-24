@@ -20,7 +20,7 @@ export const stats = [
 export const services = [
   {
     id: 1,
-    title: '건물 완전 철거',
+    title: '금속 해체 철거',
     description: '노후 건물, 공장, 창고 등 모든 규모의 건물 완전 철거. 안전 관리 철저히 준수하며 신속하게 진행합니다.',
     icon: 'building',
     image: '/services/building-demolition.jpg',
