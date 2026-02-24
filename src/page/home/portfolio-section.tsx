@@ -8,7 +8,7 @@ import { portfolios } from '@/state/company'
 
 gsap.registerPlugin(ScrollTrigger)
 
-const categories = ['전체', '건물 완전 철거', '인테리어 철거', '원상복구', '금속·스크랩 처리']
+const categories = ['전체', '금속 해체 철거', '금속·스크랩 처리', '폐기물 처리']
 
 export default function PortfolioSection() {
   const [activeCategory, setActiveCategory] = useState('')
@@ -20,10 +20,9 @@ export default function PortfolioSection() {
   const [selectedPortfolio, setSelectedPortfolio] = useState<typeof portfolios[0] | null>(null)
   const [displayCounts, setDisplayCounts] = useState<Record<string, number>>({
     '전체': 12,
-    '건물 완전 철거': 12,
-    '인테리어 철거': 12,
-    '원상복구': 12,
+    '금속 해체 철거': 12,
     '금속·스크랩 처리': 12,
+    '폐기물 처리': 12,
   })
 
   const filtered = activeCategory === '전체'
