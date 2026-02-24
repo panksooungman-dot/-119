@@ -35,14 +35,6 @@ export const services = [
     features: ['금속 자원 재활용', '스크랩 정산 서비스', '친환경 처리'],
   },
   {
-    id: 5,
-    title: '원상복구',
-    description: '임대 만료, 폐업 시 원상복구 공사. 세입자 원상복구부터 대규모 상업시설까지 경험이 풍부합니다.',
-    icon: 'refresh',
-    image: '/services/restoration-main.jpg',
-    features: ['임대차 원상복구 전문', '폐업 지원 일괄 처리', '사진 기록 제공'],
-  },
-  {
     id: 6,
     title: '폐기물 처리',
     description: '건설 폐기물, 대형 폐기물 전문 처리. 법규에 맞는 적법한 폐기물 처리로 고객 부담을 덜어드립니다.',
