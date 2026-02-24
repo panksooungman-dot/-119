@@ -67,7 +67,7 @@ export default function HeroSection() {
 
       <div className="relative z-10 text-center text-white px-4 md:px-6 max-w-6xl mx-auto">
         <div className="inline-block bg-orange-500 text-white text-xs md:text-sm font-bold tracking-widest px-3 md:px-5 py-1.5 md:py-2 mb-4 md:mb-8 uppercase rounded">
-          전문 철거 · 금속 해체
+          전문철거 금속철거해체
         </div>
 
         <h1
