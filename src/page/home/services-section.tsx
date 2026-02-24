@@ -88,7 +88,7 @@ export default function ServicesSection() {
             전문 철거 서비스
           </h2>
           <p className="text-gray-600 text-base md:text-lg lg:text-xl leading-relaxed max-w-3xl mx-auto px-2">
-            건물 철거부터 금속 처리, 폐기물 처리까지 모든 철거 관련 업무를 원스톱으로 처리합니다.
+            금속철거 해체 부터 금속처리,폐기물 처리까지 모든 철거 관련 업무를 원스톱으로 처리합니다.
           </p>
         </div>
 
