@@ -27,22 +27,6 @@ export const services = [
     features: ['건물 구조 안전 분석', '폐기물 처리 일괄 진행', '인허가 서류 대행'],
   },
   {
-    id: 2,
-    title: '인테리어 철거',
-    description: '사무실, 상가, 주택 내부 인테리어 철거. 재개발·리모델링 전 단계를 빠르고 깔끔하게 처리합니다.',
-    icon: 'hammer',
-    image: 'https://dm.geongi.net/data/editor/2309/thumb-5eba2682d280602d830790f2223fc28e_1694094436_6678_450x400.png',
-    features: ['최소 분진·소음 작업', '당일 폐기물 반출', '청소 마무리 서비스'],
-  },
-  {
-    id: 3,
-    title: '부분 철거',
-    description: '특정 구역만 선택적으로 철거. 구조물 훼손 없이 원하는 부분만 정밀하게 해체합니다.',
-    icon: 'wrench',
-    image: 'https://dm.geongi.net/data/editor/2405/thumb-7cc55d55913ddacaf2ac815a40db62da_1716041938_0317_450x400.jpg',
-    features: ['정밀 선택 철거', '인접 구조물 보호', '최소 공기 진행'],
-  },
-  {
     id: 4,
     title: '금속·스크랩 처리',
     description: '철거 시 발생하는 금속 스크랩을 전문적으로 분리 수거·처리합니다. 재활용 가능 금속은 정산해드립니다.',
