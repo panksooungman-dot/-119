@@ -169,14 +169,6 @@ export const portfolios = [
     image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1770773370786_%EB%B0%95%EC%A7%84%EC%95%84-2.jpg',
   },
   {
-    id: 13,
-    title: '전남 나주시 축사 슬레이트 철거',
-    category: '금속·스크랩 처리',
-    area: '5,280㎡',
-    duration: '10일',
-    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1000012700-1770873000208.jpg',
-  },
-  {
     id: 14,
     title: '강원 평창군 주택 및 창고 완파',
     category: '건물 완전 철거',
@@ -207,14 +199,6 @@ export const portfolios = [
     area: '10,560㎡',
     duration: '25일',
     image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1770353009961_%ED%99%8D%EC%98%88%EC%9D%80-2.png',
-  },
-  {
-    id: 18,
-    title: '전남 완도군 조형물 철거',
-    category: '금속·스크랩 처리',
-    area: '150㎡',
-    duration: '2일',
-    image: 'https://muchon.s3.ap-northeast-2.amazonaws.com/demolition/images/1770341592773_%EA%B9%80%EC%8A%B9%EC%A3%BC.png',
   },
   {
     id: 19,
