@@ -52,12 +52,12 @@ function Header() {
         scrolled ? 'bg-white shadow-md' : 'bg-transparent'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
         <Link href="/" className="flex items-center">
           <img
             src={scrolled ? "/logo.svg" : "/logo-light.svg"}
             alt={companyInfo.name}
-            className="h-12 md:h-14 transition-opacity duration-300"
+            className="h-10 md:h-12 w-auto transition-opacity duration-300"
           />
         </Link>
 
