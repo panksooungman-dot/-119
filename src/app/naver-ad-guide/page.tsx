@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 
 export const metadata: Metadata = {
   title: '네이버 검색광고 가이드 - 경기금속.철거',
@@ -373,8 +374,8 @@ export default function NaverAdGuidePage() {
               <h3 className="text-lg font-bold text-gray-900 mb-3">제외 키워드 설정</h3>
               <p className="text-gray-600 mb-2">수익성 낮은 검색어 제외:</p>
               <ul className="list-disc ml-6 text-gray-600">
-                <li>"무료", "공짜", "DIY", "셀프" → 수익성 낮음</li>
-                <li>"학원", "교육", "자격증" → 업종 무관</li>
+                <li>&quot;무료&quot;, &quot;공짜&quot;, &quot;DIY&quot;, &quot;셀프&quot; → 수익성 낮음</li>
+                <li>&quot;학원&quot;, &quot;교육&quot;, &quot;자격증&quot; → 업종 무관</li>
               </ul>
             </div>
 
@@ -391,8 +392,8 @@ export default function NaverAdGuidePage() {
               <ul className="list-disc ml-6 text-gray-600">
                 <li><strong>URL:</strong> <a href="https://www.철거119.kr" className="text-orange-600 hover:underline">https://www.철거119.kr</a></li>
                 <li><strong>전화번호:</strong> 010-9820-1587 크게 노출</li>
-                <li><strong>상담 버튼:</strong> "무료 견적 받기" 버튼을 상단에 배치</li>
-                <li><strong>신뢰 요소:</strong> "20년 경력", "시공 3,800건" 등 실적 강조</li>
+                <li><strong>상담 버튼:</strong> &quot;무료 견적 받기&quot; 버튼을 상단에 배치</li>
+                <li><strong>신뢰 요소:</strong> &quot;20년 경력&quot;, &quot;시공 3,800건&quot; 등 실적 강조</li>
                 <li><strong>모바일 최적화:</strong> 클릭-to-call 버튼 (전화 바로 걸기)</li>
               </ul>
             </div>
@@ -410,12 +411,12 @@ export default function NaverAdGuidePage() {
           </div>
 
           <div className="mt-6 text-center">
-            <a
+            <Link
               href="/"
               className="inline-block bg-orange-500 text-white px-8 py-3 rounded-lg font-bold hover:bg-orange-600 transition-colors"
             >
               메인 페이지로 돌아가기
-            </a>
+            </Link>
           </div>
         </section>
 

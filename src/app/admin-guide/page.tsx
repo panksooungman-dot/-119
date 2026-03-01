@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 
 export const metadata: Metadata = {
   title: '웹사이트 관리자 가이드 - 경기금속.철거',
@@ -31,12 +32,12 @@ export default function AdminGuidePage() {
             >
               PDF로 저장 (Ctrl + P)
             </button>
-            <a
+            <Link
               href="/"
               className="bg-gray-800 text-white px-6 py-3 rounded-lg font-bold hover:bg-gray-900 transition-colors"
             >
               메인 페이지로
-            </a>
+            </Link>
           </div>
         </div>
 
@@ -275,9 +276,9 @@ pnpm run build`}
           <div className="bg-blue-50 p-6 rounded-lg">
             <h3 className="text-lg font-bold text-gray-900 mb-3">현재 사용 가능한 카테고리</h3>
             <ul className="list-disc ml-6 space-y-1 text-gray-700">
-              <li><code className="bg-white px-2 py-1 rounded">'금속 해체 철거'</code></li>
-              <li><code className="bg-white px-2 py-1 rounded">'금속·스크랩 처리'</code></li>
-              <li><code className="bg-white px-2 py-1 rounded">'폐기물 처리'</code></li>
+              <li><code className="bg-white px-2 py-1 rounded">&apos;금속 해체 철거&apos;</code></li>
+              <li><code className="bg-white px-2 py-1 rounded">&apos;금속·스크랩 처리&apos;</code></li>
+              <li><code className="bg-white px-2 py-1 rounded">&apos;폐기물 처리&apos;</code></li>
             </ul>
             <p className="mt-3 text-sm text-blue-900">
               ⚠️ 카테고리명을 정확히 입력해야 필터링이 작동합니다.
@@ -351,7 +352,7 @@ pnpm run build`}
               <ol className="list-decimal ml-6 space-y-2 text-gray-700">
                 <li>이미지 파일 준비 (사양 확인)</li>
                 <li>VSCode에서 <code>public/services/</code> 또는 <code>public/portfolio/</code> 폴더에 드래그 앤 드롭</li>
-                <li>코드에서 경로 참조: <code>image: '/services/new-service.jpg'</code></li>
+                <li>코드에서 경로 참조: <code>image: &apos;/services/new-service.jpg&apos;</code></li>
               </ol>
             </div>
           </div>
@@ -445,7 +446,7 @@ pnpm run dev`}
 
             <div className="border border-gray-200 rounded-lg p-6">
               <h3 className="text-lg font-bold text-gray-900 mb-3">❌ TypeScript 오류</h3>
-              <p className="text-gray-700 mb-3"><strong>증상:</strong> <code>Type 'string' is not assignable to type 'number'</code></p>
+              <p className="text-gray-700 mb-3"><strong>증상:</strong> <code>Type &apos;string&apos; is not assignable to type &apos;number&apos;</code></p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-3">
                 <div className="bg-red-50 p-4 rounded">
                   <p className="text-sm font-bold text-red-900 mb-2">❌ 잘못된 예</p>
@@ -533,12 +534,12 @@ pnpm run dev`}
             >
               PDF로 저장
             </button>
-            <a
+            <Link
               href="/"
               className="inline-block bg-gray-800 text-white px-8 py-3 rounded-lg font-bold hover:bg-gray-900 transition-colors"
             >
               메인 페이지로
-            </a>
+            </Link>
           </div>
         </section>
 
