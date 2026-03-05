@@ -47,26 +47,26 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: new URL(`${protocol}://${hostname}`),
 
     title: {
-      default: "MVPStar Template",
-      template: "%s | MVPStar Template", // Page titles will be "Page Title | MVPStar Template"
+      default: "철거119 - 전문 철거 및 해체 서비스",
+      template: "%s | 철거119", // Page titles will be "Page Title | 철거119"
     },
     description:
-      "MVPStar에서 제작한 빠른 MVP 개발 템플릿입니다. Next.js 15 기반으로 구축되어 아이디어를 신속하게 실현할 수 있습니다.",
+      "20년 경력의 전문 철거 업체. 건물 철거, 인테리어 철거, 금속 해체, 폐기물 처리까지. 안전하고 신속한 철거 서비스를 제공합니다.",
 
     // Open Graph metadata for social sharing
     openGraph: {
       type: "website",
       locale: "ko_KR",
-      title: "MVPStar Template",
+      title: "철거119 - 전문 철거 및 해체 서비스",
       description:
-        "MVPStar에서 제작한 빠른 MVP 개발 템플릿입니다. Next.js 15 기반으로 구축되어 아이디어를 신속하게 실현할 수 있습니다.",
-      siteName: "MVPStar Template",
+        "20년 경력의 전문 철거 업체. 건물 철거, 인테리어 철거, 금속 해체, 폐기물 처리까지. 안전하고 신속한 철거 서비스를 제공합니다.",
+      siteName: "철거119",
       images: [
         {
-          url: "/og.png", // 상대 경로 사용 - metadataBase가 절대 URL로 변환
+          url: "/og.png",
           width: 1200,
           height: 630,
-          alt: "MVPStar Template",
+          alt: "철거119 - 전문 철거 및 해체 서비스",
         },
       ],
     },
@@ -74,10 +74,10 @@ export async function generateMetadata(): Promise<Metadata> {
     // Twitter Card metadata
     twitter: {
       card: "summary_large_image",
-      title: "MVPStar Template",
+      title: "철거119 - 전문 철거 및 해체 서비스",
       description:
-        "MVPStar에서 제작한 빠른 MVP 개발 템플릿입니다. Next.js 15 기반으로 구축되어 아이디어를 신속하게 실현할 수 있습니다.",
-      images: ["/og.png"], // 상대 경로 사용
+        "20년 경력의 전문 철거 업체. 건물 철거, 인테리어 철거, 금속 해체, 폐기물 처리까지. 안전하고 신속한 철거 서비스를 제공합니다.",
+      images: ["/og.png"],
     },
 
     // Additional metadata
